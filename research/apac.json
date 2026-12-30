@@ -1,0 +1,673 @@
+{
+  "region": "apac",
+  "items": [
+    {
+      "id": "cn-guian-huawei",
+      "name": "Huawei Cloud Gui'an Data Center (Shangtun)",
+      "nameZh": "华为云贵安数据中心（华为云上屯）",
+      "operator": "华为云",
+      "country": "中国",
+      "countryCode": "CN",
+      "region": "east-asia",
+      "city": "贵州省贵安新区",
+      "lat": 26.365,
+      "lng": 106.477,
+      "status": "operating",
+      "scale": {
+        "headline": "100万台服务器（规划上限）",
+        "value": null,
+        "unit": null,
+        "note": "服务器容纳量口径：华为官方称全部建成后规划可容纳100万台服务器，并非IT负载或算力值；一期已投用（9栋机房），全部建成时间未披露。"
+      },
+      "area": "1521亩（约1.01 km²，园区）",
+      "completion": "一期已投运（不晚于2021年）；全部建成时间未披露",
+      "partners": [],
+      "summary": "华为云全球最大数据中心，位于贵州贵安新区，一期已投用，规划可容纳100万台服务器，年均PUE约1.1，承载华为云与消费者云等业务。",
+      "details": [
+        "园区位于贵安新区数谷大道1号，占地1521亩，2026年时一期已建成9栋机房。",
+        "华为云称全部建成后规划容纳100万台服务器，年均PUE约1.1，满负荷运行每年可节电约10.1亿度。"
+      ],
+      "sources": [
+        {
+          "title": "聚焦2026数博会丨这座藏在贵州山水间的数据中心 如何重新定义“绿色算力”",
+          "publisher": "贵阳网·贵阳新闻",
+          "date": "2026-08",
+          "url": "https://www.gywb.cn/pages/web/2026/08/27/7858fb2755e14b3fb51356ba51ec399a.html"
+        },
+        {
+          "title": "重新定义“绿色算力”",
+          "publisher": "贵州日报（新浪财经转载）",
+          "date": "2026-09",
+          "url": "https://finance.sina.com.cn/jjxw/2026-09-01/doc-iniqhmwc8383898.shtml"
+        },
+        {
+          "title": "探访华为云全球最大云数据中心，背后藏着这些“黑科技”",
+          "publisher": "华为云《CLOUD 云+》（InfoQ）",
+          "date": "2025-07",
+          "url": "https://www.huaweicloud.com/cloudplus/eleventhphase/detail03.html"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "cn-huailai-chindata",
+      "name": "Chindata Huailai Data Center Campus",
+      "nameZh": "秦淮数据怀来数据中心基地",
+      "operator": "秦淮数据集团（Chindata Group）",
+      "country": "中国",
+      "countryCode": "CN",
+      "region": "east-asia",
+      "city": "河北省张家口市怀来县",
+      "lat": 40.33,
+      "lng": 115.62,
+      "status": "operating",
+      "scale": {
+        "headline": "近500 MW（IT容量，建成）",
+        "value": 500,
+        "unit": "MW",
+        "note": "IT容量口径：河北省政府2026年2月稿称秦淮数据在怀来累计投资146亿元、IT容量从最初20MW发展到近500MW（建成）；另有2026年9月报道称其怀来投运、在建及谋划共15个项目，投运及在建算力设备规模近500MW。"
+      },
+      "area": "800余亩（约0.53 km²，基地规划）",
+      "completion": "2017年起分期建设投运；截至2026年9月投运12个、在建2个、谋划1个",
+      "partners": [],
+      "summary": "秦淮数据在河北怀来打造的京津冀超大规模数据中心集群，2017年落地，累计投资146亿元，IT容量从20MW增至近500MW，以绿色与液冷见长。",
+      "details": [
+        "2017年在怀来县东花园镇建成首个新媒体大数据产业基地，投资60亿元；此后累计投资达146亿元。",
+        "2026年7月桑园基地投运行业首个固态变压器；截至2026年9月，怀来基地已投运12个项目、在建2个、谋划1个，已投用机柜占比超90%。"
+      ],
+      "sources": [
+        {
+          "title": "凭风驭光向新程：张家口的绿色算力崛起",
+          "publisher": "河北省人民政府",
+          "date": "2026-02",
+          "url": "http://www.hebei.gov.cn/columns/b522d086-e11d-44ec-ab13-d0f18b711de3/202602/06/bd2fb134-a074-4233-b933-1361aaa3f49f.html"
+        },
+        {
+          "title": "绿色赋能 智引未来 张家口算力产业高地加速崛起",
+          "publisher": "河北省人民政府",
+          "date": "2025-11",
+          "url": "https://www.hebei.gov.cn/columns/580d0301-2e0b-4152-9dd1-7d7f4e0f4980/202511/09/beab6203-ca77-44b9-8c72-b038291aa6ee.html"
+        },
+        {
+          "title": "探访河北怀来绿色算力集群：算力如何支撑日常数字生活",
+          "publisher": "澎湃新闻（网易号转载）",
+          "date": "2026-09",
+          "url": "https://www.163.com/dy/article/L6OAKN9D0514R9P4.html"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "cn-shanghai-sensetime",
+      "name": "SenseTime Lingang AIDC",
+      "nameZh": "商汤科技临港智算中心（商汤大装置临港AIDC）",
+      "operator": "商汤科技（上海商汤科技开发有限公司）",
+      "country": "中国",
+      "countryCode": "CN",
+      "region": "east-asia",
+      "city": "上海市浦东新区（临港新片区）",
+      "lat": 30.89,
+      "lng": 121.82,
+      "status": "operating",
+      "scale": {
+        "headline": "9,400 PFLOPS（总计算规模）",
+        "value": 9400,
+        "unit": "PFLOPS",
+        "note": "算力规模口径：中国信通院《智算中心典型案例集（2025年）》称临港智算中心一期总IT功耗40MW（4000个等效10kW机柜）、总计算规模9400P，以约4.5万张加速卡对外提供服务；商汤2025年年报称公司全国“自持+运营”总算力23,000 PFLOPS，为全国口径，非临港单站。"
+      },
+      "area": "总建筑面积约13万m²（一期约7万m²、占地87亩）",
+      "completion": "一期投运（信通院口径为2021年1月，商汤/上海经信委口径为2022年1月点亮启用）；2025—2026年扩容18MW",
+      "partners": [
+        "宁德时代（储能系统合作）"
+      ],
+      "summary": "商汤科技自建自营的旗舰智算中心，位于上海临港，一期IT功耗40MW、总算力约9400P，获全国首个5A级智算中心认证，支撑商汤大装置模型训练。",
+      "details": [
+        "一期占地87亩、建筑面积7万m²，设计PUE 1.28，园区共3118个机柜，上架率约83%。",
+        "2026年9月获“算效+算电”双5A认证；与宁德时代合作建设17.888MW/35.776MWh储能系统，并在临港落地算电协同平台。",
+        "商汤2025年年报披露全国“自持+运营”总算力23,000 PFLOPS（非单站口径）；2026年9月公司称2025年底临港需求近20MW，利用园区4个库房完成18MW扩容。"
+      ],
+      "sources": [
+        {
+          "title": "《智算中心典型案例集（2025年）》全文公开！",
+          "publisher": "中国信息通信研究院（微信公众号）",
+          "date": "2025-10",
+          "url": "https://mp.weixin.qq.com/s/QbFk-AAoGVkJ9gtSem6i8g"
+        },
+        {
+          "title": "商汤科技智能计算中心正式点亮启用",
+          "publisher": "上海市经济和信息化委员会",
+          "date": "2022-01",
+          "url": "https://app.sheitc.sh.gov.cn/zxxx/691780.htm"
+        },
+        {
+          "title": "全国唯一！商汤大装置临港AIDC获“算效+算电”双5A认证",
+          "publisher": "商汤科技",
+          "date": "2026-09",
+          "url": "https://www.sensetime.com/hk/news/sensetime-lingang-aidc-5a-certification-20260915-1250"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "cn-shenzhen-pengcheng",
+      "name": "Pengcheng Cloud Brain III (Pengcheng Yunnao III)",
+      "nameZh": "鹏城云脑Ⅲ",
+      "operator": "鹏城实验室",
+      "country": "中国",
+      "countryCode": "CN",
+      "region": "east-asia",
+      "city": "广东省深圳市光明区",
+      "lat": 22.75,
+      "lng": 113.93,
+      "status": "operating",
+      "scale": {
+        "headline": "10,000 PFLOPS（国产算力，上线试运行）",
+        "value": 10000,
+        "unit": "PFLOPS",
+        "note": "算力规模口径：鹏城实验室2026年10月宣布“鹏城云脑Ⅲ”10000P国产算力正式上线试运行，进入“边建设、边运营”阶段；为国产算力规模口径，非HPL实测，项目整体尚未全面建成。"
+      },
+      "area": "未披露",
+      "completion": "2026年10月10000P国产算力上线试运行，整体“边建设、边运营”",
+      "partners": [],
+      "summary": "鹏城实验室牵头建设的国产AI超算，位于深圳光明科学城，2026年10月10000P国产算力上线试运行，采用首创的国产智算超节点架构。",
+      "details": [
+        "2026年10月15—16日举行的2026世界算力网大会发布最新进展：10000P国产算力上线试运行。",
+        "采用首创的国产智算超节点架构，为国产大模型训练及科学智能专网研究提供算力支撑。"
+      ],
+      "sources": [
+        {
+          "title": "鹏城实验室2026年学术活动周之“2026世界算力网大会”在深圳举办",
+          "publisher": "鹏城实验室",
+          "date": "2026-10",
+          "url": "https://www.pcl.ac.cn/html/1036/2026-10-16/content-4741.html"
+        },
+        {
+          "title": "2026世界算力网大会在深圳举办",
+          "publisher": "科技日报（新浪财经转载）",
+          "date": "2026-10",
+          "url": "https://finance.sina.com.cn/jjxw/2026-10-27/doc-iniwrkmc1581474.shtml"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "cn-ulanqab-alibaba",
+      "name": "Alibaba Cloud Ulanqab Data Center",
+      "nameZh": "阿里云乌兰察布数据中心（阿里巴巴信息港）",
+      "operator": "阿里云（阿里巴巴信息港（乌兰察布）有限公司）",
+      "country": "中国",
+      "countryCode": "CN",
+      "region": "east-asia",
+      "city": "内蒙古自治区乌兰察布市察哈尔右翼前旗",
+      "lat": 40.98,
+      "lng": 113.19,
+      "status": "operating",
+      "scale": {
+        "headline": "10万台服务器（阿里巴巴开发区数据中心项目，已建成）",
+        "value": null,
+        "unit": null,
+        "note": "服务器容纳量口径：乌兰察布市政府《“十四五”工业和信息化发展规划》列“阿里巴巴开发区数据中心项目”（益武堂产业园，占地234亩，总投资32亿元，设计4500个机柜、承载10万台服务器）已建成；该口径非IT负载。另有报道称阿里巴巴在乌兰察布计划总投资超100亿元；高盛估计当地已投运及规划容量合计约12.5GW，为全市口径，非阿里单站。"
+      },
+      "area": "约234亩（约15.6万m²，阿里巴巴开发区数据中心项目）",
+      "completion": "已建成（“十四五”规划期至2025年）；具体投运时间未披露",
+      "partners": [],
+      "summary": "阿里云五大超级数据中心之一，位于内蒙古乌兰察布，承接京津冀低时延算力需求，绿电占比较高，已部署真武M890超节点实例。",
+      "details": [
+        "阿里巴巴开发区数据中心项目位于察哈尔右翼前旗益武堂产业园，设计4500个机柜、承载10万台服务器，总投资32亿元。",
+        "2026年8月，灵骏真武M890 64卡超节点实例在乌兰察布首发上线；阿里云称该数据中心绿电占比约90%、单集群最高13万卡混布。",
+        "36氪2026年9月报道称阿里巴巴在乌兰察布计划总投资超过100亿元；乌兰察布全市算力运行规模2026年6月底达16.5万P（全市口径）。"
+      ],
+      "sources": [
+        {
+          "title": "乌兰察布市“十四五”工业和信息化发展规划",
+          "publisher": "乌兰察布市人民政府",
+          "date": "2026-04",
+          "url": "https://che.wulanchabu.gov.cn/rmt/userfiles/ueditor/upload/file/20260402/1775123026124096704.pdf"
+        },
+        {
+          "title": "灵骏真武M890超节点实例上线！乌兰察布首发",
+          "publisher": "阿里云开发者社区",
+          "date": "2026-08",
+          "url": "https://developer.aliyun.com/article/1755310"
+        },
+        {
+          "title": "这座卖土豆的内蒙小城，掏走阿里华为上百亿",
+          "publisher": "36氪",
+          "date": "2026-09",
+          "url": "https://36kr.com/p/3980017407802119"
+        },
+        {
+          "title": "科技公司“军备竞赛”，硬件巨头收入攀升",
+          "publisher": "格隆汇（网易转载）",
+          "date": "2025-11",
+          "url": "https://m.163.com/dy/article/KFEVOVUQ05198ETO.html"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "jp-kobe-fugaku",
+      "name": "Fugaku Supercomputer (RIKEN Center for Computational Science)",
+      "nameZh": "“富岳”超级计算机（理化学研究所计算科学研究中心）",
+      "operator": "日本理化学研究所（RIKEN）",
+      "country": "日本",
+      "countryCode": "JP",
+      "region": "east-asia",
+      "city": "兵库县神户市",
+      "lat": 34.655,
+      "lng": 135.22,
+      "status": "operating",
+      "scale": {
+        "headline": "442.01 PFLOPS（HPL实测，TOP500 2025年11月）",
+        "value": 442.01,
+        "unit": "PFLOPS",
+        "note": "算力口径：TOP500第66届榜单（2025年11月）富岳HPL实测442.01 PFLOPS、峰值537.21 PFLOPS，功耗29,899 kW，排名第7；HPL为双精度浮点口径，非AI算力。"
+      },
+      "area": "未披露",
+      "completion": "2021年3月正式启用（分期投运）；后继机型FugakuNEXT目标2030年前后投运",
+      "partners": [
+        "富士通"
+      ],
+      "summary": "日本理化学研究所与富士通联合研发的旗舰超算，2021年在神户投运，曾四度蝉联TOP500榜首，2025年11月HPL实测仍达442.01 PFLOPS。",
+      "details": [
+        "位于神户市中央区港岛（Port Island）的RIKEN计算科学研究中心，2021年3月正式启用。",
+        "后继机型FugakuNEXT由RIKEN、富士通与NVIDIA联合开展基本设计，目标2030年前后投入运行。"
+      ],
+      "sources": [
+        {
+          "title": "Center for Computational Science (R-CCS)",
+          "publisher": "RIKEN",
+          "date": "未标注",
+          "url": "https://www.riken.jp/en/research/labs/r-ccs/"
+        },
+        {
+          "title": "TOP500 List - November 2025",
+          "publisher": "TOP500",
+          "date": "2025-11",
+          "url": "https://www.top500.org/lists/top500/2025/11/"
+        },
+        {
+          "title": "Release of the “FugakuNEXT” Basic Design Technical Report",
+          "publisher": "RIKEN Center for Computational Science",
+          "date": "2026-05",
+          "url": "https://www.r-ccs.riken.jp/en/outreach/topics/20260529-1/index.html"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "jp-ishikari-sakura",
+      "name": "Sakura Internet Ishikari Data Center",
+      "nameZh": "樱互联网石狩数据中心（さくらインターネット石狩データセンター）",
+      "operator": "さくらインターネット株式会社（SAKURA internet）",
+      "country": "日本",
+      "countryCode": "JP",
+      "region": "east-asia",
+      "city": "北海道石狩市",
+      "lat": 43.15,
+      "lng": 141.3,
+      "status": "operating",
+      "scale": {
+        "headline": "约1,100块 NVIDIA Blackwell GPU",
+        "value": 1100,
+        "unit": "accelerators",
+        "note": "加速卡数量口径：2026年2月25日，樱互联网在石狩数据中心园内新建的集装箱型数据中心投运，搭载约1,100块NVIDIA Blackwell GPU，可组成数百卡规模集群；非IT负载或浮点算力。"
+      },
+      "area": "未披露（石狩数据中心园区内集装箱型数据中心）",
+      "completion": "2026年2月投运（集装箱型AI数据中心）",
+      "partners": [
+        "NVIDIA（GPU供应）"
+      ],
+      "summary": "日本云服务商樱互联网在北海道的核心数据中心，2026年2月在园区内投运集装箱型AI数据中心，部署约1100块NVIDIA Blackwell GPU。",
+      "details": [
+        "该AI基础设施用于支撑生成式AI云服务“高火力”系列、托管超算“さくらONE”及“さくらのAI”。",
+        "可配置数百块GPU规模的大模型训练/推理集群，并支持从小的验证环境起步、逐步扩容。"
+      ],
+      "sources": [
+        {
+          "title": "さくらインターネット、「NVIDIA Blackwell GPU」約1,100基を搭載したAIインフラの稼働を開始",
+          "publisher": "さくらインターネット株式会社",
+          "date": "2026-02",
+          "url": "https://www.sakura.ad.jp/corporate/information/newsreleases/2026/02/25/1968223641/"
+        },
+        {
+          "title": "さくらインターネット、生成AIクラウドサービス提供に向け「NVIDIA Blackwell GPU」約1100基を搭載したAIインフラを稼働開始",
+          "publisher": "Impress Cloud Watch",
+          "date": "2026-02",
+          "url": "https://cloud.watch.impress.co.jp/docs/news/2088587.html"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "kr-sejong-naver",
+      "name": "NAVER GAK Sejong Data Center",
+      "nameZh": "NAVER 世宗数据中心（各世宗，GAK Sejong）",
+      "operator": "NAVER（NAVER Cloud）",
+      "country": "韩国",
+      "countryCode": "KR",
+      "region": "east-asia",
+      "city": "世宗特别自治市",
+      "lat": 36.51,
+      "lng": 127.27,
+      "status": "operating",
+      "scale": {
+        "headline": "200 MW（AI工厂规划，2028年；一期55MW计划2027年上线）",
+        "value": 200,
+        "unit": "MW",
+        "note": "AI工厂容量口径：NAVER与NVIDIA、Brookfield合作，以GAK世宗为基地建设NVIDIA DSX AI工厂，一期55MW计划2027年上线、之后扩至200MW（2028年）；NAVER长期目标1GW。GAK世宗数据中心本体2023年11月投运，园区约29.4万m²、最多可容纳60万台服务器；200MW为新增AI工厂容量口径，非数据中心现有总负载。"
+      },
+      "area": "约29.4万m²（园区；另有报道称29.37万m²）",
+      "completion": "GAK世宗2023年11月投运；AI工厂一期55MW计划2027年上线，200MW规划2028年建成",
+      "partners": [
+        "NVIDIA",
+        "Brookfield"
+      ],
+      "summary": "韩国NAVER的自建超大规模数据中心，2023年11月投运，可容纳约60万台服务器；正与NVIDIA、Brookfield合作扩建为200MW级AI工厂。",
+      "details": [
+        "AI工厂一期55MW于2027年上线，并计划2028年扩至200MW；NAVER长期目标为1GW级。",
+        "2026年10月，NAVER与Brookfield签署最高90亿美元协议，为NVIDIA向NAVER投资10亿美元扫清先决条件。",
+        "GAK世宗位于世宗市集贤洞城市尖端产业园区，2021年4月动工，最初目标2022年12月完工。"
+      ],
+      "sources": [
+        {
+          "title": "Naver, Brookfield and Nvidia launch $9B AI factory plan in South Korea",
+          "publisher": "Chosun Ilbo (biz.chosun.com)",
+          "date": "2026-10",
+          "url": "https://biz.chosun.com/en/en-it/2026/10/27/GRRSGZ7TAFCRRNC65VSNTGGD3M/?outputType=native"
+        },
+        {
+          "title": "Naver to deploy 55MW of Nvidia hardware in South Korea",
+          "publisher": "DatacenterDynamics",
+          "date": "2026-06",
+          "url": "https://www.datacenterdynamics.com/en/news/naver-to-deploy-55mw-of-nvidia-hardware-in-south-korea/"
+        },
+        {
+          "title": "네이버 제2데이터센터 '각 세종' 착공…내년 12월 완공 목표(종합)",
+          "publisher": "연합뉴스 (Yonhap News)",
+          "date": "2021-04",
+          "url": "https://www.yna.co.kr/view/AKR20210422064451017"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "my-kulai-ytl",
+      "name": "YTL Power AI Data Centre Campus, Kulai",
+      "nameZh": "杨忠礼电力古来AI数据中心园区（YTL Power Kulai）",
+      "operator": "YTL Power International Berhad",
+      "country": "马来西亚",
+      "countryCode": "MY",
+      "region": "southeast-asia",
+      "city": "柔佛州古来县（Kulai）",
+      "lat": 1.6579,
+      "lng": 103.6045,
+      "status": "operating",
+      "scale": {
+        "headline": "600 MW（规划总容量；首期300MW已投运）",
+        "value": 600,
+        "unit": "MW",
+        "note": "供电容量口径：YTL Power董事经理2025年11月称园区已建成并投运300MW，另有600MW国家电网备用电力，预计两年内达到满容量（600MW）；另有报道称一期300MW已全面完成。"
+      },
+      "area": "未披露",
+      "completion": "首期300MW已建成投运（2025年前后）；规划约两年内达到600MW满容量",
+      "partners": [
+        "NVIDIA"
+      ],
+      "summary": "马来西亚杨忠礼电力在柔佛古来建设的AI数据中心园区，与NVIDIA合作，首期300MW已建成投运，规划总容量600MW，以太阳能和电网备份供电。",
+      "details": [
+        "园区预期使用太阳能供电，并从国家电网获得600MW备用电力；现场已有300MW建成并投运。",
+        "项目与NVIDIA合作建设，被视为马来西亚主权AI战略的关键基础设施之一。"
+      ],
+      "sources": [
+        {
+          "title": "YTL Power's Johor AI data centre campus to hit full capacity within 2 years",
+          "publisher": "Free Malaysia Today",
+          "date": "2025-11",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2025/11/01/ytl-powers-johor-ai-data-centre-campus-to-hit-full-capacity-within-2-years"
+        },
+        {
+          "title": "YTL Power perkasa transformasi AI Malaysia dengan Pusat Data Mega Johor",
+          "publisher": "Astro Awani",
+          "date": "2025-11",
+          "url": "https://www.astroawani.com/berita-bisnes/ytl-power-perkasa-transformasi-ai-malaysia-dengan-pusat-data-mega-johor-545869"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "id-batam-neutradc",
+      "name": "NeutraDC Nxera Batam Hyperscale Data Center (BTM-1)",
+      "nameZh": "NeutraDC Nxera 巴淡超大规模数据中心（BTM-1）",
+      "operator": "NeutraDC（PT Telkom Data Ekosistem）与Singtel合资的NeutraDC Nxera Batam",
+      "country": "印度尼西亚",
+      "countryCode": "ID",
+      "region": "southeast-asia",
+      "city": "廖内群岛省巴淡市（Kabil工业园）",
+      "lat": 1.068,
+      "lng": 104.155,
+      "status": "construction",
+      "scale": {
+        "headline": "54 MW（园区总容量；BTM-1一期18 MW）",
+        "value": 54,
+        "unit": "MW",
+        "note": "IT负载口径：园区首栋BTM-1初始IT负载18MW，后续阶段可扩展至54MW（园区满容量）；截至2026年6月BTM-1在投运前已获租户全额预订，并筹备第二栋BTM-2；截至2026-12-30未检索到正式投运公告，故按在建处理。"
+      },
+      "area": "未披露",
+      "completion": "在建；BTM-1计划2026年内投运（2025年10月封顶），BTM-2筹备中",
+      "partners": [
+        "Singtel（合资方）"
+      ],
+      "summary": "印尼电信NeutraDC与Singtel合资在巴淡岛Kabil工业园建设的超大规模数据中心园区，总容量54MW，首栋BTM-1（18MW）在建、计划2026年投运。",
+      "details": [
+        "BTM-1于2025年10月封顶，2026年6月宣布投运前全部容量已被租户预订，并启动BTM-2扩建。",
+        "园区位于巴淡岛Kabil工业园，面向新加坡—柔佛—廖内（SIJORI）区域AI与超大规模需求。"
+      ],
+      "sources": [
+        {
+          "title": "BTM-1 Achieves Full Tenant Commitment, NeutraDC Nxera Batam Prepares Second Facility to Meet Growing Demand Across the SIJORI Region",
+          "publisher": "NeutraDC",
+          "date": "2026-06",
+          "url": "https://www.neutradc.com/news/60643/btm-1-achieves-full-tenant-commitment-neutradc-nxera-batam-prepares-second-facility-to-meet-growing-demand-across-the-sijori-region"
+        },
+        {
+          "title": "Data Center Terisi Penuh Sebelum Beroperasi, Telkom Percepat Ekspansi Kapasitas NeutraDC di Batam",
+          "publisher": "Telkom Indonesia",
+          "date": "2026-06",
+          "url": "https://www.telkom.co.id/sites/berita/id_ID/news/data-center-terisi-penuh-sebelum-beroperasi-telkom-percepat-ekspansi-kapasitas-neutradc-di-batam-3797"
+        },
+        {
+          "title": "TelkomGroup Tops Off NeutraDC Nxera Batam Hyperscale Data Center to Power the AI Ecosystem",
+          "publisher": "NeutraDC",
+          "date": "2025-11",
+          "url": "https://www.neutradc.com/news/51114/telkomgroup-tops-off-neutradc-nxera-batam-hyperscale-data-center-to-power-the-ai-ecosystem"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "vn-hcmc-viettel",
+      "name": "Viettel Tan Phu Trung Data Center",
+      "nameZh": "越南军用电子电信集团新富中数据中心（Tan Phu Trung Data Center）",
+      "operator": "Viettel Group（越南军用电子电信集团）",
+      "country": "越南",
+      "countryCode": "VN",
+      "region": "southeast-asia",
+      "city": "胡志明市古芝县（新富中工业园）",
+      "lat": 10.945,
+      "lng": 106.525,
+      "status": "construction",
+      "scale": {
+        "headline": "140 MW（设计总容量）",
+        "value": 140,
+        "unit": "MW",
+        "note": "设计总容量口径：Viettel官方称设计总容量最高140MW、约10,000个机柜，占地近4公顷；平均机柜功率10kW、最高60kW。截至2026-12-30未检索到投运公告，状态为在建。"
+      },
+      "area": "近4公顷（约4万m²）",
+      "completion": "2025年4月开工；计划投运时间未披露",
+      "partners": [],
+      "summary": "越南军用电子电信集团在胡志明市古芝县新富中工业园建设的超大规模数据中心，2025年4月动工，设计容量140MW、约1万机柜，为越南首个超100MW项目。",
+      "details": [
+        "项目按Uptime Institute Tier III标准设计，平均机柜功率10kW、最高60kW。",
+        "2025年4月23日在胡志明市新富中工业园举行动工仪式，恰逢越南南方解放50周年。"
+      ],
+      "sources": [
+        {
+          "title": "Viettel Breaks Ground on Vietnam’s First Hyperscale Data Center",
+          "publisher": "Viettel Group",
+          "date": "2025-04",
+          "url": "https://viettel.com.vn/en/news-events/news/viettel-breaks-ground-on-vietnams-first-hyperscale-data-center/"
+        },
+        {
+          "title": "Viettel held a groundbreaking ceremony for the Viettel Data and High-Tech Research and Development Centre",
+          "publisher": "Vietnam News (VNA)",
+          "date": "2025-04",
+          "url": "https://vietnamnews.vn/economy/1716459/"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "in-panvel-yotta",
+      "name": "Yotta NM1 Data Center, Navi Mumbai",
+      "nameZh": "Yotta NM1 数据中心（新孟买/潘韦尔）",
+      "operator": "Yotta Infrastructure（Yotta Data Services，Hiranandani集团）",
+      "country": "印度",
+      "countryCode": "IN",
+      "region": "south-asia",
+      "city": "马哈拉施特拉邦新孟买潘韦尔（Hiranandani Fortune City）",
+      "lat": 18.985,
+      "lng": 73.115,
+      "status": "operating",
+      "scale": {
+        "headline": "52 MW（IT负载）",
+        "value": 52,
+        "unit": "MW",
+        "note": "IT负载口径：Yotta官网列NM1为52MW IT负载、7000+机柜、82万平方英尺；2020年投运时DCD报道为50MW、7,200机柜。Yotta称NM1是亚洲最大、全球第二大Uptime Institute Tier IV认证数据中心；园区规划可扩展至约1GW（园区口径）。"
+      },
+      "area": "约76,180 m²（82万平方英尺，16层；NM1单栋）",
+      "completion": "2020年7月投运（NM1，首栋）；园区共规划5栋分期建设",
+      "partners": [],
+      "summary": "印度Yotta在新孟买潘韦尔的旗舰数据中心，2020年7月投运，52MW IT负载、7000余机柜，为亚洲最大Tier IV认证数据中心之一。",
+      "details": [
+        "NM1是Yotta园区五栋数据中心的首栋，园区位于Hiranandani Fortune City（约600英亩），规划总容量可扩展至约1GW。",
+        "Yotta通过Shakti Cloud对外提供基于NVIDIA H100/L40S的GPU云服务，支持大模型训练与推理。"
+      ],
+      "sources": [
+        {
+          "title": "Yotta Infrastructure Inaugurates Asia’s Largest and World’s Second-Largest Uptime Institute Tier IV Certified Data Center – Yotta NM1 at Navi Mumbai",
+          "publisher": "Yotta",
+          "date": "2020-07",
+          "url": "https://yotta.com/press-releases/yotta-infrastructure-inaugurates-asias-largest-and-worlds-second-largest-uptime-institute-tier-iv-certified-data-center-yotta-nm1-at-navi-mumbai/"
+        },
+        {
+          "title": "Yotta NM1 Data Center – Mumbai Region, Maharashtra",
+          "publisher": "Yotta Colocation",
+          "date": "未标注",
+          "url": "https://colocation.yotta.com/data-center/nm1-datacenter-mumbai-region-maharashtra/"
+        },
+        {
+          "title": "Quality Uptime Services announce the winner of the DCD Data Center Architecture Award",
+          "publisher": "DatacenterDynamics",
+          "date": "2020-12",
+          "url": "https://www.datacenterdynamics.com/en/event-news/quality-uptime-services-announce-winner-dcd-data-center-architecture-award/"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "in-jamnagar-reliance",
+      "name": "Reliance Intelligence AI Data Center, Jamnagar",
+      "nameZh": "信实工业Jamnagar AI数据中心（Reliance Intelligence）",
+      "operator": "Reliance Industries / Reliance Intelligence",
+      "country": "印度",
+      "countryCode": "IN",
+      "region": "south-asia",
+      "city": "古吉拉特邦贾姆讷格尔（Jamnagar）",
+      "lat": 22.47,
+      "lng": 70.07,
+      "status": "construction",
+      "scale": {
+        "headline": "120 MW（首期，计划2026年底投运）",
+        "value": 120,
+        "unit": "MW",
+        "note": "AI基础设施容量口径：2026年6月Reliance AGM宣布首期120MW计划2026年底投运，之后向吉瓦级扩展；公司称首期算力相当于逾20万块H100。另有报道称初期部署NVIDIA GB300、AI推理算力相当于逾7.5万块H100（口径不同）。截至2026-12-30未检索到正式投运公告，故按在建处理。"
+      },
+      "area": "未披露",
+      "completion": "首期120MW计划2026年底投运；规划吉瓦级（时间未披露）",
+      "partners": [
+        "NVIDIA（GPU供应）",
+        "Google（云区域合作）",
+        "Meta（AI合资及数据中心合作）"
+      ],
+      "summary": "信实工业旗下Reliance Intelligence在古吉拉特邦Jamnagar建设的绿电AI数据中心，首期120MW拟2026年底投运，规划吉瓦级，定位印度主权AI底座。",
+      "details": [
+        "项目将完全由信实自有太阳能供电；公司计划七年投入1100亿美元用于AI与数字数据中心。",
+        "2026年6月AGM同时披露与Meta在Jamnagar的168MW数据中心合作，以及Google将在当地建立专属云区域。"
+      ],
+      "sources": [
+        {
+          "title": "Reliance AGM 2026: Reliance Intelligence will power India's sovereign AI backbone from Jamnagar with 2 Lakh H100-equivalent GPUs",
+          "publisher": "ET Now",
+          "date": "2026-06",
+          "url": "https://www.etnownews.com/news/ai-for-everyone-how-reliances-110-billion-jamnagar-bet-could-make-india-sovereign-in-ai-space-akash-ambanis-speech-at-reliance-agm-2026-article-154684518"
+        },
+        {
+          "title": "Reliance Intelligence to operationalise 120MW AI capacity by year-end",
+          "publisher": "The Hindu BusinessLine",
+          "date": "2026-06",
+          "url": "https://www.thehindubusinessline.com/companies/reliance-intelligence-to-operationalise-120mw-ai-capacity-by-year-end/article71121623.ece"
+        },
+        {
+          "title": "Reliance to commission first 120 MW AI infrastructure in Jamnagar by end-2026, says Akash Ambani",
+          "publisher": "ET EnterpriseAI (Economic Times)",
+          "date": "2026-06",
+          "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/reliance-plans-to-launch-120-mw-ai-infrastructure-in-jamnagar-by-2026/131855391"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "au-sydney-airtrunk",
+      "name": "AirTrunk SYD1 Data Center (Western Sydney)",
+      "nameZh": "AirTrunk SYD1 数据中心（悉尼西部）",
+      "operator": "AirTrunk",
+      "country": "澳大利亚",
+      "countryCode": "AU",
+      "region": "oceania",
+      "city": "新南威尔士州悉尼市 Huntingwood（Blacktown一带）",
+      "lat": -33.77,
+      "lng": 150.878,
+      "status": "operating",
+      "scale": {
+        "headline": "130+ MW（园区总容量）",
+        "value": 130,
+        "unit": "MW",
+        "note": "总容量口径：AirTrunk官网SYD1页面列130+MW，占地7.4公顷、技术数据大厅35,000m²、42个数据厅、132kV双路供电、设计PUE 1.15；2021年11月官方新闻稿同样列SYD1为130+MW。"
+      },
+      "area": "约7.4公顷（约0.074 km²）",
+      "completion": "2017年底投运（分期扩建）",
+      "partners": [],
+      "summary": "AirTrunk在悉尼西部Huntingwood的旗舰超大规模数据中心，2017年底投运，官网口径130+MW，占地7.4公顷，是AirTrunk在澳大利亚的起步园区。",
+      "details": [
+        "位于悉尼西部35 Huntingwood Drive，是AirTrunk首个也是旗舰数据中心；2021年时SYD1已接近满负荷。",
+        "为承接增量需求，AirTrunk在悉尼西部新建SYD3（320+MW），与SYD1形成相连的同城园区。"
+      ],
+      "sources": [
+        {
+          "title": "SYD1 Sydney West",
+          "publisher": "AirTrunk",
+          "date": "未标注",
+          "url": "https://airtrunk.com/location/syd1-sydney-west/"
+        },
+        {
+          "title": "AirTrunk expands 'Western Sydney region' with new SYD3 hyperscale data centre, Asia-Pacific's largest",
+          "publisher": "AirTrunk",
+          "date": "2021-11",
+          "url": "https://airtrunk.com/airtrunk-expands-western-sydney-region-with-new-syd3-hyperscale-data-centre-asia-pacifics-largest/"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    }
+  ]
+}

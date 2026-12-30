@@ -1,0 +1,631 @@
+{
+  "region": "americas",
+  "items": [
+    {
+      "id": "us-abilene-stargate",
+      "name": "Stargate Abilene",
+      "nameZh": "星际之门阿比莱恩园区（Stargate Abilene）",
+      "operator": "Oracle（建设交付）/ OpenAI（算力使用）；Crusoe、Lancium 开发",
+      "country": "美国",
+      "countryCode": "US",
+      "region": "north-america",
+      "city": "得克萨斯州阿比莱恩（Abilene）",
+      "lat": 32.45,
+      "lng": -99.73,
+      "status": "operating",
+      "scale": {
+        "headline": "1.2 GW（园区总容量）",
+        "value": 1200,
+        "unit": "MW",
+        "note": "Abilene 园区八栋楼总容量 1.2 GW；截至 2026 年 12 月已交付 455,000 块 Nvidia GB200、IT 负载 832 MW，首期两栋于 2025 年 9 月投运；Epoch AI 估算当前 IT 负载 824 MW（第三方估算，与园区总容量口径不同）。"
+      },
+      "area": "约 4.5 km²（1,100 英亩园区；建筑面积约 37 万 m²）",
+      "completion": "2025 年 9 月首期两栋投运；2026 年 12 月 Oracle 宣布八栋园区全部完工交付",
+      "partners": [
+        "OpenAI",
+        "Oracle",
+        "Crusoe",
+        "Lancium",
+        "SoftBank"
+      ],
+      "summary": "由甲骨文公司为 OpenAI 建设交付的星际之门旗舰园区，八栋楼总容量 1.2 吉瓦。2026 年底全部交付，已部署 45.5 万块 GB200 芯片，IT 负载达 832 兆瓦。",
+      "details": [
+        "2025 年 9 月首期两栋投运；2026 年 12 月 Oracle 在 2027 财年第二季度财报电话会上确认八栋全部交付，并称 GPU 交付较计划提前约六周。",
+        "第三方分析机构 Epoch AI 估算其当前 IT 负载约 824 MW、算力约 101.9 万块 H100 等效（第三方估算，非官方披露）。",
+        "园区位于得克萨斯州阿比莱恩，由 Crusoe 为 Oracle 开发、Lancium 提供土地，是 Stargate 计划首个落地站点。"
+      ],
+      "sources": [
+        {
+          "title": "Oracle completes OpenAI's Abilene Stargate campus in Texas ahead of schedule",
+          "publisher": "Data Center Dynamics",
+          "date": "2026-12",
+          "url": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/"
+        },
+        {
+          "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+          "publisher": "IT之家",
+          "date": "2026-12",
+          "url": "https://www.ithome.com/1/042/490.htm"
+        },
+        {
+          "title": "OpenAI Stargate Abilene",
+          "publisher": "Epoch AI",
+          "date": "2026-11",
+          "url": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene"
+        },
+        {
+          "title": "Oracle Fact Sheet: Stargate Data Centers",
+          "publisher": "U.S. House of Representatives (arrington.house.gov)",
+          "date": "2025-09",
+          "url": "https://arrington.house.gov/uploadedfiles/final_oracle_oai_data_center_fact_sheet_092225b.pdf"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "us-memphis-colossus2",
+      "name": "Colossus 2",
+      "nameZh": "巨像 2 号数据中心（Colossus 2）",
+      "operator": "SpaceX（原 xAI，2026 年 2 月被 SpaceX 收购）",
+      "country": "美国",
+      "countryCode": "US",
+      "region": "north-america",
+      "city": "田纳西州孟菲斯（Memphis，Whitehaven 片区）",
+      "lat": 34.9982,
+      "lng": -90.0372,
+      "status": "operating",
+      "scale": {
+        "headline": ">1.2 GW",
+        "value": 1200,
+        "unit": "MW",
+        "note": "马斯克 2026 年 12 月称园区总规模超过 1.2 GW；接入 TVA 电网新增近 1 GW 供电，另外两栋建筑投运后电力容量有望扩至 1.7 GW（TVA 未确认具体供电数字）；Epoch AI 估算 2026 年 11 月 IT 负载约 1,246 MW。"
+      },
+      "area": "未披露",
+      "completion": "2025 年一期投运；2026 年 11 月 29 日接入 TVA 电网，持续扩建中",
+      "partners": [
+        "田纳西河谷管理局（TVA）",
+        "Nvidia"
+      ],
+      "summary": "SpaceX 在孟菲斯怀特黑文运营的超大规模 AI 数据中心，2026 年 11 月接入田纳西河谷管理局电网后总规模超过 1.2 吉瓦，被视为全球首个吉瓦级数据中心。",
+      "details": [
+        "TVA 未证实马斯克“新增近 1 吉瓦供电”的具体数字；该园区此前主要依赖自建燃气轮机，并已与密西西比州监管方达成撤除临时涡轮机的协议。",
+        "第三方 Epoch AI 估算其 2026 年 11 月 IT 负载约 1,246 MW、算力约 147.5 万块 H100 等效，并预计 2027 年一季度提升至约 1,776 MW。",
+        "SpaceX 在孟菲斯地区的算力集群含 Colossus 2 共三座数据中心、另两座在建，马斯克称 IT 容量合计超过 1 GW。"
+      ],
+      "sources": [
+        {
+          "title": "SpaceX吉瓦级数据中心正式接入TVA电网 马斯克称将新增近1吉瓦供电",
+          "publisher": "财联社（中国金融信息网）",
+          "date": "2026-12",
+          "url": "https://m.cnfin.com/gs-lb//zixun/20261202/4503633_1.html"
+        },
+        {
+          "title": "Colossus 2",
+          "publisher": "Epoch AI",
+          "date": "2026-11",
+          "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "us-mount-pleasant-fairwater",
+      "name": "Microsoft Fairwater (Mount Pleasant, Wisconsin)",
+      "nameZh": "微软 Fairwater 数据中心（威斯康星州芒特普莱森特）",
+      "operator": "Microsoft（微软）",
+      "country": "美国",
+      "countryCode": "US",
+      "region": "north-america",
+      "city": "威斯康星州芒特普莱森特（Mount Pleasant）",
+      "lat": 42.7089,
+      "lng": -87.8917,
+      "status": "operating",
+      "scale": {
+        "headline": "369 MW（IT 负载，第三方估算）",
+        "value": 369,
+        "unit": "MW",
+        "note": "Epoch AI 估算当前 IT 负载 369 MW（微软未披露功率），预计 2030 年扩至约 2,347 MW；微软称首栋设施为“全球最强超级计算机”，当前全面投运的是首栋，第二栋在建。"
+      },
+      "area": "未披露",
+      "completion": "首栋 2026 年 6 月完工并全面投运（2026 年 4 月通电调试）；第二栋计划 2028 年完工",
+      "partners": [],
+      "summary": "微软在威斯康星州芒特普莱森特建设的旗舰 AI 数据中心，首栋 2026 年 6 月全面投运，被称为全球最强超级计算机；第三方估算其 IT 负载 369 MW。",
+      "details": [
+        "微软称首栋设施自 2024 年 5 月宣布以来约 10,000 名建筑工人参与，投运后近 550 名全职员工；第二栋在建，计划 2028 年完工。",
+        "Epoch AI 估算当前 IT 负载 369 MW、算力约 44.6 万块 H100 等效，并认为其可能为 OpenAI 提供训练算力（第三方分析推测）。",
+        "微软表示 2024 至 2028 年将在当地支出约 47 亿美元，并与威斯康星州合作开展数据中心制冷水资源管理研究。"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft completes construction on first datacenter facility in Mount Pleasant, Wisconsin",
+          "publisher": "Microsoft Source",
+          "date": "2026-06",
+          "url": "https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/"
+        },
+        {
+          "title": "Microsoft Fairwater Wisconsin",
+          "publisher": "Epoch AI",
+          "date": "2026-07",
+          "url": "https://epoch.ai/data/ai-data-centers/directory/microsoft-fairwater-wisconsin"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "us-richland-hyperion",
+      "name": "Meta Hyperion",
+      "nameZh": "Meta Hyperion 超大型 AI 数据中心（海伯利安）",
+      "operator": "Meta",
+      "country": "美国",
+      "countryCode": "US",
+      "region": "north-america",
+      "city": "路易斯安那州里奇兰堂区（Richland Parish）",
+      "lat": 32.4735,
+      "lng": -91.7793,
+      "status": "construction",
+      "scale": {
+        "headline": "5 GW（算力容量，规划）",
+        "value": 5000,
+        "unit": "MW",
+        "note": "Meta 2026 年 7 月宣布将 Hyperion 园区算力容量（compute capacity）从原计划超过 2 GW 扩至 5 GW，投资超 500 亿美元；2024 年 12 月动工、分期建设，最终达产时间未披露；另有报道称 2 GW 阶段预计 2030 年达成，最终 5 GW 的时间表尚未公布。"
+      },
+      "area": "约 14.6 km²（3,600 英亩，据报道；另有报道称近 4,000 英亩）",
+      "completion": "2024 年 12 月动工，分期建设；最终投运时间未披露（另有报道称 2 GW 阶段约 2030 年）",
+      "partners": [
+        "Blue Owl Capital（融资合资，据报道）",
+        "Entergy Louisiana（电力）",
+        "DPR Construction",
+        "Turner Construction",
+        "Mortenson Construction"
+      ],
+      "summary": "Meta 在路易斯安那州里奇兰堂区建设的最大规模 AI 训练园区，2024 年底动工，2026 年 7 月宣布算力容量扩至 5 GW，总投资超过 500 亿美元。",
+      "details": [
+        "Meta 称园区为 100% 匹配清洁可再生能源、按 LEED Gold 标准建设，并将与 Entergy Louisiana 合作使其客户 20 年累计节省约 26.5 亿美元。",
+        "另有报道称项目最初规划约 2 GW、100 亿美元，预计 2030 年达 2 GW；Meta 与 Blue Owl Capital 设立约 270 亿美元的合资融资平台，Blue Owl 持股约 80%，Meta 保留 20%。",
+        "Meta 表示将全额承担园区能源、水资源及基础设施费用，并投入超过 10 亿美元改善当地道路、供水与污水设施。"
+      ],
+      "sources": [
+        {
+          "title": "Deepening our investment in Richland Parish, Louisiana",
+          "publisher": "Meta Data Centers",
+          "date": "2026-07",
+          "url": "https://datacenters.atmeta.com/2026/07/deepening-our-investment-in-richland-parish-louisiana/"
+        },
+        {
+          "title": "Meta expands Louisiana data center to 5 gigawatts of compute capacity",
+          "publisher": "Reuters",
+          "date": "2026-07",
+          "url": "https://www.reuters.com/business/meta-expands-louisiana-data-center-5-gigawatts-compute-capacity-2026-07-13/"
+        },
+        {
+          "title": "算力需求依然旺盛！Meta计划扩容最大数据中心项目，追加百亿美元投资",
+          "publisher": "中国青年网",
+          "date": "2026-07",
+          "url": "https://m.sohu.com/a/1049943142_119038"
+        },
+        {
+          "title": "Meta Hyperion",
+          "publisher": "BlackRidge Research",
+          "date": "2026-08",
+          "url": "https://tracker.bepresearch.com/projects/meta-hyperion-louisiana"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "us-council-bluffs-google",
+      "name": "Google Council Bluffs Data Center Campus",
+      "nameZh": "谷歌康瑟尔布拉夫斯数据中心园区",
+      "operator": "Google（谷歌）",
+      "country": "美国",
+      "countryCode": "US",
+      "region": "north-america",
+      "city": "艾奥瓦州康瑟尔布拉夫斯（Council Bluffs）",
+      "lat": 41.2619,
+      "lng": -95.8608,
+      "status": "operating",
+      "scale": {
+        "headline": "237 MW（IT 负载，第三方估算）",
+        "value": 237,
+        "unit": "MW",
+        "note": "Epoch AI 估算 Google Council Bluffs（East）当前 IT 负载 237 MW、算力约 25.6 万块 H100 等效；Google 未披露功率。Google 在该地区拥有多座园区（Campus 1 / 2 East / 2 West），本数值仅对应 Epoch AI 追踪的 East 园区。"
+      },
+      "area": "未披露",
+      "completion": "2007 年起投运，持续扩建；第三方卫星追踪显示第三栋 2026 年 7 月投运",
+      "partners": [],
+      "summary": "谷歌 2007 年起在艾奥瓦州康瑟尔布拉夫斯运营的云数据中心园区，是其全球核心基础设施之一，2025 年起追加 70 亿美元扩建并新建锡达拉皮兹园区。",
+      "details": [
+        "Google 官方称自 2007 年以来在艾奥瓦州累计投资超过 200 亿美元，2025 年宣布未来两年追加约 70 亿美元，用于扩建 Council Bluffs 并在锡达拉皮兹新建园区。",
+        "Epoch AI 估算当前 IT 负载 237 MW、算力约 25.6 万块 H100 等效，主要承载 TPU v5e/v6e/v5p/v7；Google 未披露该园区功率。",
+        "第三方卫星追踪显示园区第三栋建筑已于 2026 年 7 月投运，并出现新的土地平整工程。"
+      ],
+      "sources": [
+        {
+          "title": "Google Council Bluffs East",
+          "publisher": "Epoch AI",
+          "date": "2026-09",
+          "url": "https://epoch.ai/data/ai-data-centers/directory/google-council-bluffs-east"
+        },
+        {
+          "title": "Iowa – Google Data Center Location",
+          "publisher": "Google",
+          "date": "未标注",
+          "url": "https://datacenters.google/locations/iowa/"
+        },
+        {
+          "title": "How Google is driving a new era of American innovation in Iowa",
+          "publisher": "Google Blog",
+          "date": "2025-05",
+          "url": "https://blog.google/feed/new-7-billion-investment-iowa/"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "us-new-carlisle-rainier",
+      "name": "Project Rainier (AWS New Carlisle)",
+      "nameZh": "Rainier 项目（AWS 新卡莱尔 AI 数据中心园区）",
+      "operator": "Amazon Web Services（AWS）",
+      "country": "美国",
+      "countryCode": "US",
+      "region": "north-america",
+      "city": "印第安纳州新卡莱尔（New Carlisle）",
+      "lat": 41.6635,
+      "lng": -86.4711,
+      "status": "operating",
+      "scale": {
+        "headline": "2.2 GW（园区规划供电）",
+        "value": 2200,
+        "unit": "MW",
+        "note": "园区规划总供电容量 2.2 GW（约 1,200 英亩、约 30 栋建筑）；2025 年 10 月全面投运时部署近 50 万块 Trainium2，AWS 计划 2025 年底前翻倍至逾 100 万块；Epoch AI 2026 年 10 月估算当前 IT 负载约 1,037 MW（第三方估算）。"
+      },
+      "area": "约 4.9 km²（1,200 英亩）",
+      "completion": "2024 年 9 月动工；2025 年 10 月全面投运，后续建筑分期扩建",
+      "partners": [
+        "Anthropic（主要客户）"
+      ],
+      "summary": "亚马逊云科技为 Anthropic 打造训练集群，位于印第安纳州新卡莱尔，2025 年 10 月全面投运，部署近 50 万块 Trainium2 芯片，园区规划供电 2.2 吉瓦。",
+      "details": [
+        "园区占地约 1,200 英亩，2024 年 9 月动工后 7 个月内首期 7 栋投入运行，规划约 30 栋建筑；AWS 称满负荷时供电将达 2.2 GW。",
+        "Trainium2 芯片用于训练 Anthropic 的 Claude 模型，Anthropic 计划到 2025 年底使用超过 100 万块 Trainium2 进行训练；据 Epoch AI 估算，其当前 IT 负载约 1,037 MW（第三方估算）。",
+        "AWS 于 2025 年 10 月 29 日宣布该项目全面投运，投资约 110 亿美元。"
+      ],
+      "sources": [
+        {
+          "title": "AWS's $11bn Indiana data centre powers Anthropic's AI growth",
+          "publisher": "Datacenter.news",
+          "date": "2025-11",
+          "url": "https://datacenter.news/story/aws-s-11bn-indiana-data-centre-powers-anthropic-s-ai-growth"
+        },
+        {
+          "title": "Anthropic-Amazon New Carlisle",
+          "publisher": "Epoch AI",
+          "date": "2026-10",
+          "url": "https://epoch.ai/data/ai-data-centers/directory/anthropic-amazon-new-carlisle"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "us-new-albany-prometheus",
+      "name": "Meta Prometheus (New Albany, Ohio)",
+      "nameZh": "Meta Prometheus 超级集群（俄亥俄州新奥尔巴尼）",
+      "operator": "Meta",
+      "country": "美国",
+      "countryCode": "US",
+      "region": "north-america",
+      "city": "俄亥俄州新奥尔巴尼（New Albany）",
+      "lat": 40.092,
+      "lng": -82.836,
+      "status": "operating",
+      "scale": {
+        "headline": "1 GW（满规模规划）",
+        "value": 1000,
+        "unit": "MW",
+        "note": "Meta 计划将 Prometheus 扩至约 1 GW；首期已投运并用于训练 Muse 系列模型，当前部署数十万块 GPU，满规模计划约 100 万块 GPU；Meta 未披露当前功率，Epoch AI 估算当前算力约 96.2 万块 H100 等效（算力口径，非功率）。"
+      },
+      "area": "未披露",
+      "completion": "首期 2026 年投运（2026 年 10 月 Meta 披露已用于训练 Muse 模型）；满规模 1 GW 时间表未披露",
+      "partners": [
+        "Nvidia（GPU 供应商，据报道）"
+      ],
+      "summary": "Meta 将俄亥俄州新奥尔巴尼的传统数据中心改造扩建为 AI 超级集群，首期已投运并用于训练 Muse 模型，计划扩至 1 GW、约一百万块 GPU。",
+      "details": [
+        "该园区原为 Meta 传统 Facebook 数据中心，后改造为 AI 超级集群首期，采用闭式液冷机架，并混合使用新建、改造与快速部署结构。",
+        "Meta 表示 New Albany 园区已用于训练 Muse Wonder 与 Muse Wonder Full 等前沿模型；第三方 Epoch AI 估算当前算力约 96.2 万块 H100 等效。",
+        "据 Data Center Dynamics 报道，Prometheus 目前部署数十万块 GPU，满规模计划约 100 万块，Meta 未公布 1 GW 达产时间。"
+      ],
+      "sources": [
+        {
+          "title": "Meta details Ohio Prometheus data center campus with first phase live",
+          "publisher": "Data Center Dynamics",
+          "date": "2026-10",
+          "url": "https://www.datacenterdynamics.com/en/news/meta-details-ohio-prometheus-data-center-campus-with-first-phase-live/"
+        },
+        {
+          "title": "New Albany: Where Ohio's community spirit meets the frontier of AI",
+          "publisher": "Meta Data Centers",
+          "date": "2026-10",
+          "url": "https://datacenters.atmeta.com/2026/10/new-albany-where-ohios-community-spirit-meets-the-frontier-of-ai/"
+        },
+        {
+          "title": "Meta Prometheus",
+          "publisher": "Epoch AI",
+          "date": "2026-12",
+          "url": "https://epoch.ai/data/ai-data-centers/directory/meta-prometheus"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "us-livermore-elcapitan",
+      "name": "El Capitan",
+      "nameZh": "El Capitan 百亿亿次超级计算机（利弗莫尔）",
+      "operator": "美国能源部 NNSA / 劳伦斯利弗莫尔国家实验室（LLNL）",
+      "country": "美国",
+      "countryCode": "US",
+      "region": "north-america",
+      "city": "加利福尼亚州利弗莫尔（Livermore）",
+      "lat": 37.685,
+      "lng": -121.703,
+      "status": "operating",
+      "scale": {
+        "headline": "1.809 EFLOPS",
+        "value": 1809,
+        "unit": "PFLOPS",
+        "note": "TOP500 2026 年 11 月榜单 HPL 实测 1.809 EFLOPS（全球第 2），峰值 2.821 EFLOPS，功耗 29.685 MW；为 HPC 双精度口径，非 AI 算力。"
+      },
+      "area": "未披露",
+      "completion": "已投运；2026 年 11 月位列 TOP500 全球第 2",
+      "partners": [
+        "HPE（Cray）",
+        "AMD",
+        "美国能源部 NNSA"
+      ],
+      "summary": "美国能源部与劳伦斯利弗莫尔国家实验室的百亿亿次超级计算机，采用超威半导体的 MI300A 加速器，2026 年 11 月实测 1.809 EFLOPS，位列全球第二。",
+      "details": [
+        "系统由 HPE Cray EX255a、AMD 第四代 EPYC 处理器与 AMD Instinct MI300A 加速器构成，共 1,134 万核心，采用 Slingshot-11 互联，能效 60.94 GFLOPS/瓦。",
+        "在 2026 年 11 月 TOP500 榜单上排名全球第二，仅次于中国深圳的 LineShine（2.198 EFLOPS）；HPCG 得分 17.41 PFLOPS，列全球第二。",
+        "LLNL 共有 11 台系统进入本期 TOP500 榜单，El Capitan 为其中算力最强的一台。"
+      ],
+      "sources": [
+        {
+          "title": "Highlights - November 2026",
+          "publisher": "TOP500",
+          "date": "2026-11",
+          "url": "https://top500.org/lists/top500/2026/11/highs/"
+        },
+        {
+          "title": "LLNL puts high-performance computing to work at record-breaking SC26",
+          "publisher": "Lawrence Livermore National Laboratory",
+          "date": "2026-12",
+          "url": "https://www.llnl.gov/article/55341/llnl-puts-high-performance-computing-work-record-breaking-sc26"
+        },
+        {
+          "title": "TOP500 Leadership Holds Steady as New System Turnover Falls to a Historic Low",
+          "publisher": "TOP500",
+          "date": "2026-11",
+          "url": "https://top500.org/news/top500-leadership-holds-steady-new-system-turnover-falls-historic-low/"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "ca-sturgeon-meta",
+      "name": "Meta Sturgeon Data Centre",
+      "nameZh": "Meta 斯特金县数据中心（Sturgeon Data Centre）",
+      "operator": "Meta",
+      "country": "加拿大",
+      "countryCode": "CA",
+      "region": "north-america",
+      "city": "阿尔伯塔省斯特金县（Sturgeon County，埃德蒙顿以北）",
+      "lat": 53.818,
+      "lng": -113.18,
+      "status": "construction",
+      "scale": {
+        "headline": "1 GW（AI 优化容量）",
+        "value": 1000,
+        "unit": "MW",
+        "note": "Meta 2026 年 7 月动工的 1 GW AI 优化数据中心（闭路液冷+干冷），为 Meta 在加拿大首座、美国以外最大数据中心；建成投资超 130 亿加元（约 92 亿美元）；投运时间未披露。"
+      },
+      "area": "约 7.1 km²（1,750 英亩，据报道）",
+      "completion": "2026 年 7 月动工；预计投运时间未披露",
+      "partners": [
+        "Capital Power（电力）",
+        "Pembina Pipeline（能源）",
+        "Clark Builders",
+        "PCL Construction",
+        "Greenlight Limited Partnership"
+      ],
+      "summary": "Meta 在加拿大阿尔伯塔省斯特金县建设的 1 GW AI 数据中心，2026 年 7 月动工，投资超 130 亿加元，为其在加拿大首座、美国以外最大园区。",
+      "details": [
+        "Meta 官方称这是其在美国以外规模最大的数据中心，也是加拿大首座，按 LEED Gold 标准、100% 匹配清洁电力设计，运营冷却不使用水。",
+        "项目预计施工高峰约 3,000 名工人，投运后提供 300 多个长期岗位；另将投入约 6,000 万加元改善当地道路与水基础设施。",
+        "总承包商为 Frost Collective（Clark Builders 与 PCL Construction 合资）；Capital Power 已签署 250 MW 长期供电协议（据报道）。"
+      ],
+      "sources": [
+        {
+          "title": "Hello, Sturgeon County!",
+          "publisher": "Meta Data Centers",
+          "date": "2026-07",
+          "url": "https://datacenters.atmeta.com/2026/07/hello-sturgeon-county/"
+        },
+        {
+          "title": "Meta Sturgeon County Campus",
+          "publisher": "Baxtel",
+          "date": "未标注",
+          "url": "https://baxtel.com/campus/meta-sturgeon-county-campus"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "ca-rimouski-telus",
+      "name": "TELUS Rimouski Sovereign AI Factory",
+      "nameZh": "TELUS 里穆斯基主权 AI 工厂",
+      "operator": "TELUS",
+      "country": "加拿大",
+      "countryCode": "CA",
+      "region": "north-america",
+      "city": "魁北克省里穆斯基（Rimouski）",
+      "lat": 48.448,
+      "lng": -68.524,
+      "status": "operating",
+      "scale": {
+        "headline": "500 块 GPU（首期）",
+        "value": 500,
+        "unit": "accelerators",
+        "note": "首期在里穆斯基现有数据中心部署 500 块 Nvidia Hopper H200 GPU（HPE 服务器）；TELUS 2026 年 5 月称该主权 AI 工厂容量已售罄。TELUS 另规划 2032 年前在 BC 省扩至逾 6 万块 GPU、150 MW，属独立后续项目，不计入本条目。"
+      },
+      "area": "约 930 m²（10,000 平方英尺，首期模块，据报道）",
+      "completion": "2025 年 9 月上线；2026 年 5 月宣布首期容量售罄",
+      "partners": [
+        "Nvidia",
+        "HPE",
+        "加拿大联邦政府",
+        "Westbank（BC 集群合作方）"
+      ],
+      "summary": "加拿大电信运营商 TELUS 在魁北克省里穆斯基现有数据中心部署首期主权 AI 工厂，2025 年 9 月上线，配置 500 块英伟达 GPU，2026 年 5 月宣布容量已售罄。",
+      "details": [
+        "TELUS 与 Nvidia 合作，在现有里穆斯基数据中心内以约 10,000 平方英尺模块部署 Nvidia Hopper H200 GPU（HPE 服务器），首期 500 块，定位服务加拿大主权 AI 需求。",
+        "TELUS 另于 2026 年 5 月宣布与加拿大联邦政府、Westbank 合作在不列颠哥伦比亚省建设三座 AI 工厂，规划 2032 年前扩至逾 60,000 块 GPU、150 MW，已锁定 BC Hydro 85 MW，属独立项目。",
+        "该首期设施上线后不到六个月即满载售罄，TELUS 已表示将扩充里穆斯基的算力库存以满足需求。"
+      ],
+      "sources": [
+        {
+          "title": "TELUS and Government of Canada advance work to scale Canada's sovereign AI infrastructure",
+          "publisher": "TELUS",
+          "date": "2026-05",
+          "url": "https://www.telus.com/en/about/news-and-events/media-releases/TELUS-and-Government-of-Canada-advance-work-to-scale-Canadas-sovereign-AI-infrastructure"
+        },
+        {
+          "title": "‘Sold out’ success leads Telus to ramp up its AI factory plans",
+          "publisher": "TelecomTV",
+          "date": "2026-05",
+          "url": "https://www.telecomtv.com/content/ai/sold-out-success-leads-telus-to-ramp-up-its-ai-factory-plans-55455/"
+        },
+        {
+          "title": "Telus to deploy 500 Nvidia Hopper GPUs at Rimouski data center later this year",
+          "publisher": "SDxCentral",
+          "date": "2025-04",
+          "url": "https://www.sdxcentral.com/news/telus-to-deploy-500-nvidia-hopper-gpus-at-rimouski-data-center-later-this-year/"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "br-barueri-scala-tambore",
+      "name": "Scala Data Centers – Tamboré Campus",
+      "nameZh": "Scala 坦博雷数据中心园区",
+      "operator": "Scala Data Centers",
+      "country": "巴西",
+      "countryCode": "BR",
+      "region": "latin-america",
+      "city": "圣保罗州巴鲁埃里（Barueri，大圣保罗）",
+      "lat": -23.485,
+      "lng": -46.855,
+      "status": "operating",
+      "scale": {
+        "headline": "100 MW（已投运 IT 容量）",
+        "value": 100,
+        "unit": "MW",
+        "note": "Scala 称 Tamboré 园区当前已投运 IT 容量 100 MW，满开发规划最高 1 GW；2026 年 12 月与 Cerebras 签约的首期 32.5 MW 推理容量尚未投运；另有报道（2026-12-23）称园区规划容量 600 MW，口径/时点或不同。"
+      },
+      "area": "未披露",
+      "completion": "已投运并持续扩建；Cerebras 首期 32.5 MW 部署预计 2027 年落地",
+      "partners": [
+        "Cerebras Systems"
+      ],
+      "summary": "Scala 在圣保罗州巴鲁埃里运营旗舰数据中心园区，已投运算力容量 100 兆瓦，规划扩至 1 吉瓦，2026 年 12 月与 Cerebras 签约部署 32.5 兆瓦推理。",
+      "details": [
+        "Tamboré 园区全面使用可再生能源，采用闭路液冷，PUE 约 1.35；Cerebras 将在 2027 年把新增产能的 75% 以上部署在美国以外。",
+        "与 Cerebras 签约的 32.5 MW 关键 IT 容量为巴西首个 Cerebras AI 推理部署，尚在建设中；Scala 称 Tamboré 为拉美最大数据中心园区。",
+        "另有报道称 Barueri 市政府已批准 Tamboré 总体规划，规划容量 600 MW，与 Scala 1 GW 口径存在差异。"
+      ],
+      "sources": [
+        {
+          "title": "Scala Data Centers to host Cerebras' first AI inference deployment in Brazil",
+          "publisher": "Intelligent CIO Latam",
+          "date": "2026-12",
+          "url": "https://www.intelligentcio.com/latam/2026/12/10/scala-data-centers-to-host-cerebras-first-ai-inference-deployment-in-brazil/"
+        },
+        {
+          "title": "Rival de Nvidia, Cerebras elige a Scala para debutar en Brasil",
+          "publisher": "BNamericas",
+          "date": "2026-12",
+          "url": "https://www.bnamericas.com/es/noticias/rival-de-nvidia-cerebras-elige-a-scala-para-debutar-en-brasil"
+        },
+        {
+          "title": "Scala Data Centers obtém aprovação do plano diretor do Campus Tamboré",
+          "publisher": "Arandanet",
+          "date": "2026-12",
+          "url": "https://www.arandanet.com.br/revista/rti/noticia/11909-Scala-Data-Centers-obtem-aprovacao-do-plano-diretor-do-Campus-Tambore"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "mx-queretaro-kio-qro2",
+      "name": "KIO Data Centers Querétaro Campus (QRO2)",
+      "nameZh": "KIO 克雷塔罗数据中心园区（QRO2）",
+      "operator": "KIO Data Centers",
+      "country": "墨西哥",
+      "countryCode": "MX",
+      "region": "latin-america",
+      "city": "克雷塔罗州埃尔马克斯（El Marqués）",
+      "lat": 20.5664,
+      "lng": -100.2569,
+      "status": "operating",
+      "scale": {
+        "headline": "19 MW（园区 IT 容量）",
+        "value": 19,
+        "unit": "MW",
+        "note": "KIO 克雷塔罗园区已投运 IT 容量 19 MW（QRO1 7 MW + QRO2 12 MW；QRO2 于 2025 年 12 月启用，2026 年 8 月完成二、三期）；QRO3 规划约 100 MW、投资至多 13 亿美元仍在评估，未计入。"
+      },
+      "area": "约 3,120 m²（QRO2 机房面积，据官网）",
+      "completion": "QRO2 于 2025 年 12 月 8 日投运；2026 年 8 月完成第二、三期",
+      "partners": [
+        "I Squared Capital（控股股东，2022 年起）"
+      ],
+      "summary": "KIO 在墨西哥克雷塔罗州埃尔马克斯运营的园区，QRO2 于 2025 年 12 月投运，使园区 IT 容量达 19 兆瓦，是墨西哥重要数字枢纽，并筹划 100 兆瓦的 QRO3。",
+      "details": [
+        "KIO 克雷塔罗园区由 QRO1（7 MW）与 QRO2（12 MW）组成，QRO2 采用中性运营商接入、液冷与 2N 电力冗余设计；KIO 自 2007 年起在克雷塔罗运营。",
+        "2026 年 8 月 KIO 表示年内将在墨西哥城、蒙特雷和克雷塔罗投资超 2 亿美元，QRO2 二、三期已完工；并正评估至 2030 年投资至多 13 亿美元建设约 100 MW 的 QRO3。",
+        "QRO2 位于 Parque Industrial El Marqués，地址为 Cerrada de la Princesa No. 4，与 QRO1 园区相邻。"
+      ],
+      "sources": [
+        {
+          "title": "KIO Data Centers launches QRO2, expanding Mexico's most important digital hub for critical industries",
+          "publisher": "KIO Data Centers",
+          "date": "2025-12",
+          "url": "https://kiodatacenters.com/en/newsroom/expansion/kio-data-centers-launches-qro2-expanding-mexicos-most-important-digital-hub-for-critical-industries"
+        },
+        {
+          "title": "KIO Data Centers inaugura QRO2 y consolida el hub digital más relevante para industrias críticas en México",
+          "publisher": "KIO Data Centers",
+          "date": "2025-12",
+          "url": "https://kiodatacenters.com/newsroom/expansion/kio-data-centers-inaugura-qro2-y-consolida-el-hub-digital-mas-relevante-para-industrias-criticas-en-mexico"
+        },
+        {
+          "title": "KIO QRO 2 | Centro de Datos Querétaro (ubicación)",
+          "publisher": "KIO Data Centers",
+          "date": "未标注",
+          "url": "https://kiodatacenters.com/es-mx/centro_de_datos/queretaro-2"
+        },
+        {
+          "title": "KIO Data Centers invests in growth through 2030",
+          "publisher": "KIO Data Centers",
+          "date": "2026-08",
+          "url": "https://kiodatacenters.com/en/newsroom/expansion/kio-data-centers-invest-growth-2030"
+        },
+        {
+          "title": "KIO evalúa invertir 1.300 millones de dólares para su mayor centro de datos en México",
+          "publisher": "EFE / Swissinfo",
+          "date": "2026-08",
+          "url": "https://www.swissinfo.ch/spa/kio-eval%c3%baa-invertir-1%2e300-millones-de-d%c3%b3lares-para-su-mayor-centro-de-datos-en-m%c3%a9xico/91895355"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    }
+  ]
+}

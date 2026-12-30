@@ -1,0 +1,839 @@
+[
+  {
+    "id": "apac-jp-osaka-sakai-softbank",
+    "name": "SoftBank Osaka Sakai AI Data Center (AX Factory)",
+    "nameZh": "软银大阪堺 AI 数据中心（AX Factory）",
+    "operator": "SoftBank Corp.",
+    "country": "日本",
+    "countryCode": "JP",
+    "region": "east-asia",
+    "city": "大阪府堺市（Sakai, Osaka）",
+    "lat": 34.5733,
+    "lng": 135.4781,
+    "status": "construction",
+    "scale": {
+      "headline": "受电容量 140 MW，规划算力 110 EFLOPS（约 10 万张 NVIDIA H200 等效）",
+      "value": 140,
+      "unit": "MW",
+      "note": "软银 2026 年 5 月新中期经营计划披露：堺 AX Factory 以受电容量 140 MW 规划，算力 110 EFLOPS，约合 10 万张 H200 等效 GPU；软银综合报告称受电容量未来可扩至 250 MW。"
+    },
+    "area": "约 44.6 万 m²（原夏普堺工厂用地，约 45 万 m²）",
+    "completion": "2025 年 4 月动工；目标 2027 财年投运",
+    "partners": [
+      "SoftBank Corp.",
+      "Sharp Corporation（原堺工厂用地出让方）"
+    ],
+    "summary": "软银在堺市原夏普液晶工厂用地建设的旗舰 AI 数据中心「AX Factory」，是其「Neocloud」战略核心，规划 140 MW 受电容量与 110 EFLOPS 算力，自研 Infrinia AI Cloud OS 提供 GPUaaS 与推理 API。",
+    "details": [
+      "软银 2025 年 3 月以约 1,000 亿日元收购原夏普堺工厂，2025 年 4 月启动改造，2026 年 5 月新中期经营计划明确算力与电力指标。",
+      "采用软银自研 Infrinia AI Cloud OS，面向日本重要基础设施 15 个领域的 3,000 家企业提供多租户 GPU 即服务与 Inference as a Service。",
+      "三年 1 万亿日元战略投资中，已确定 3,000 亿日元投向堺与苫小牧两地数据中心及新型电池产线；此前软银已投入的 1 万张以上 GPU 算力已售罄。"
+    ],
+    "sources": [
+      {
+        "title": "ソフトバンク、AIデータセンター事業を本格展開　堺・苫小牧で「ネオクラウド」戦略",
+        "publisher": "CNET Japan",
+        "date": "2026-05-11",
+        "url": "https://japan.cnet.com/article/35247357/"
+      },
+      {
+        "title": "SoftBank Group Integrated Report 2026",
+        "publisher": "SoftBank Group Corp.",
+        "date": "2026-03",
+        "url": "https://www.softbank.jp/corp/set/data/ir/documents/integrated_reports/pdf/sbkk_integrated_report_2026_03.pdf"
+      },
+      {
+        "title": "次世代インフラ（AIデータセンター）",
+        "publisher": "SoftBank Corp.",
+        "date": "2026",
+        "url": "https://www.softbank.jp/en/corp/sustainability/materiality/next-gen-infra/"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "apac-jp-hokkaido-tomakomai-softbank",
+    "name": "SoftBank Hokkaido Tomakomai AI Data Center",
+    "nameZh": "软银北海道苫小牧 AI 数据中心",
+    "operator": "SoftBank Corp.",
+    "country": "日本",
+    "countryCode": "JP",
+    "region": "east-asia",
+    "city": "北海道苫小牧市（Tomakomai, Hokkaido）",
+    "lat": 42.6374,
+    "lng": 141.6013,
+    "status": "construction",
+    "scale": {
+      "headline": "初期 50 MW，规划扩建至 300 MW",
+      "value": 50,
+      "unit": "MW",
+      "note": "2026 年 5 月软银中期计划明确：苫小牧以 50 MW 受电容量开业，按需求分阶段扩至 300 MW；项目总投资约 650 亿日元，获日本经济产业省最高 300 亿日元补贴。"
+    },
+    "area": "未公开具体建筑面积",
+    "completion": "2026 财年开业（50 MW 首期）",
+    "partners": [
+      "SoftBank Corp.",
+      "Hokkaido Electric Power Co., Inc.（北海道电力）",
+      "SB Power Corp.",
+      "日本经济产业省（METI，补贴支持）"
+    ],
+    "summary": "软银在北海道苫小牧建设的第二个大型 AI 数据中心，利用北海道可再生能源与低温气候，首期 50 MW 计划 2026 财年开业，远期扩至 300 MW。",
+    "details": [
+      "电力由北海道电力与软银旗下 SB Power 提供可再生能源方案，配合北海道冷凉气候降低冷却能耗。",
+      "总建设成本约 650 亿日元，其中日本经济产业省（METI）补贴最高 300 亿日元，属日本政府人工智能基础设施扶持项目。",
+      "与堺 AX Factory 共同构成软银「Neocloud」双核心基地，由自研 Infrinia AI Cloud OS 统一调度。"
+    ],
+    "sources": [
+      {
+        "title": "ソフトバンク、AIデータセンター事業を本格展開　堺・苫小牧で「ネオクラウド」戦略",
+        "publisher": "CNET Japan",
+        "date": "2026-05-11",
+        "url": "https://japan.cnet.com/article/35247357/"
+      },
+      {
+        "title": "SoftBank Group Integrated Report 2025 (Vol. 1 / Vol. 2)",
+        "publisher": "SoftBank Group Corp.",
+        "date": "2025",
+        "url": "https://www.softbank.jp/corp/set/data/ir/documents/integrated_reports/pdf/sbkk_integrated_report_2025_01.pdf"
+      },
+      {
+        "title": "SoftBank Group Integrated Report 2025 (Vol. 2)",
+        "publisher": "SoftBank Group Corp.",
+        "date": "2025",
+        "url": "https://www.softbank.jp/corp/set/data/ir/documents/integrated_reports/pdf/sbkk_integrated_report_2025_02.pdf"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "apac-jp-tokyo-ntt-aiown",
+    "name": "NTT Docomo Business Tokyo Liquid-Cooled AI-Native Data Center (AIOWN)",
+    "nameZh": "NTT Docomo Business 东京都心液冷 AI 原生数据中心（AIOWN）",
+    "operator": "NTT Docomo Business / NTT Group",
+    "country": "日本",
+    "countryCode": "JP",
+    "region": "east-asia",
+    "city": "东京都品川区（Shinagawa, Tokyo，JR 山手线车站附近）",
+    "lat": 35.6285,
+    "lng": 139.7388,
+    "status": "construction",
+    "scale": {
+      "headline": "未公开单站点容量（NTT 集团全球液冷设备 250 MW，日本 IT 电力拟 2033 财年扩至约 1 GW）",
+      "value": null,
+      "unit": "",
+      "note": "NTT 2026-04-27 新闻稿未披露东京都心站的 MW 或机柜数；仅披露 NTT 集团全球已提供 250 MW 液冷设备、日本国内 160 余处数据中心现约 300 MW IT 电力，计划 2033 财年扩至 3 倍以上的约 1 GW。"
+    },
+    "area": "未公开",
+    "completion": "已开工；2029 财年下半期开始提供服务",
+    "partners": [
+      "NTT Corporation",
+      "NTT Data Group Corporation",
+      "NTT Docomo Business Inc."
+    ],
+    "summary": "NTT 集团 2026 年 4 月发布 AI 原生基础设施「AIOWN」时宣布的东京都心液冷标准 AI 数据中心，选址品川区 JR 山手线车站附近，面向高发热 GPU 服务器，计划 2029 财年下半期投运。",
+    "details": [
+      "支持机架级液冷，按 NTT 口径相比空冷最多可降低 60% 冷却耗电，可单机柜部署多台高性能 GPU 服务器。",
+      "NTT 公布国内同步扩建计划：2029 年栃木县最终容量约 100 MW 的大型基地竣工，千叶县印西・白井地区分期建设合计约 250 MW 数据中心园区。",
+      "AIOWN 将 GPU、网络、电力与边缘设备整合为统一 AI 基础设施，强调日本主权 AI 能力。"
+    ],
+    "sources": [
+      {
+        "title": "AI活用の進展に合わせたリソース最適化・オペレーションを実現するAIネイティブインフラ「AIOWN」の展開",
+        "publisher": "NTT / NTT Data Group / NTT Docomo Business",
+        "date": "2026-04-27",
+        "url": "https://group.ntt/jp/newsrelease/2026/04/27/260427a.html"
+      },
+      {
+        "title": "NTT、AI基盤「AIOWN」発表 2033年度にデータセンター容量を3倍超へ",
+        "publisher": "ITmedia Mobile（k-tai.watch.impress.co.jp）",
+        "date": "2026-04-27",
+        "url": "https://k-tai.watch.impress.co.jp/docs/news/2104930.html"
+      },
+      {
+        "title": "AIOWN 发布（NTT Data Group 官方新闻）",
+        "publisher": "NTT Data Group",
+        "date": "2026-04-27",
+        "url": "https://www.nttdata.com/global/ja/news/topics/2026/042700/"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "apac-kr-gumi-samsung-sds",
+    "name": "Samsung SDS Gumi AI Data Center",
+    "nameZh": "三星 SDS 龟尾 AI 数据中心",
+    "operator": "Samsung SDS Co., Ltd.",
+    "country": "韩国",
+    "countryCode": "KR",
+    "region": "east-asia",
+    "city": "庆尚北道龟尾市（Gumi, Gyeongsangbuk-do）",
+    "lat": 36.1196,
+    "lng": 128.3444,
+    "status": "construction",
+    "scale": {
+      "headline": "首期 60 MW，分阶段最高 120 MW",
+      "value": 60,
+      "unit": "MW",
+      "note": "Samsung SDS 2026 年 11 月官方新闻稿：首期 60 MW，后续分阶段扩至最大 120 MW；投资额 4,273 亿韩元（2026 年 1 月监管申报披露）。"
+    },
+    "area": "约 46,000 m²（庆尚北道龟尾市 Gongdan-dong 工业园区用地）",
+    "completion": "2026 年 11 月 2 日动工；2028 年 12 月竣工，2029 年 3 月投运",
+    "partners": [
+      "Samsung SDS",
+      "庆尚北道道厅（Gyeongsangbuk-do Provincial Government）",
+      "龟尾市厅（Gumi City Government）"
+    ],
+    "summary": "三星 SDS 在庆尚北道龟尾建设的专用 AI 数据中心，2026 年 11 月动工，首期 60 MW、最高 120 MW，采用风冷与液冷混合散热，是三星 60 万亿韩元庆尚南道／岭南物理 AI 投资计划的首个落地项目。",
+    "details": [
+      "2026 年 8 月底获龟尾市施工许可，2026 年 11 月 2 日举行动工仪式；总投资 4,273 亿韩元。",
+      "面向 GPU 高密机柜采用风冷＋液冷混合冷却，同时承载三星自有 GPU 基础设施与对外托管（colocation）业务。",
+      "与庆尚北道、龟尾市签署 MOU，是三星集团 2026 年 7 月公布的 60 万亿韩元岭南地区物理 AI 与半导体投资计划的首个具体数据中心项目。"
+    ],
+    "sources": [
+      {
+        "title": "Samsung SDS Breaks Ground on Dedicated AI Data Center in Gumi",
+        "publisher": "Samsung SDS",
+        "date": "2026-11-04",
+        "url": "https://www.samsungsds.com/en/news/gm-261104.html"
+      },
+      {
+        "title": "Samsung SDS breaks ground on 60MW AI data center in Gumi",
+        "publisher": "Yonhap News Agency",
+        "date": "2026-11-02",
+        "url": "https://www.yna.co.kr/view/AKR20261102107951053"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "apac-ph-manila-equinix-mn1",
+    "name": "Equinix Manila MN1 International Business Exchange (IBX)",
+    "nameZh": "Equinix 马尼拉 MN1 数据中心",
+    "operator": "Equinix, Inc.",
+    "country": "菲律宾",
+    "countryCode": "PH",
+    "region": "southeast-asia",
+    "city": "甲米地省卡莫纳（Carmona, Cavite，大马尼拉地区）",
+    "lat": 14.312,
+    "lng": 121.0511,
+    "status": "operating",
+    "scale": {
+      "headline": "14,671 平方英尺机房空间（功率未公开）",
+      "value": null,
+      "unit": "",
+      "note": "Equinix 官方 MN1 页面披露 14,671 ft² colocation 空间、2N 电力与 N+1 冷却；坐标 14.312001, 121.051084 来自 Equinix 2026 CDP 企业问卷官方清单；MW 容量未公开。"
+    },
+    "area": "14,671 平方英尺（约 1,363 m²）机房空间",
+    "completion": "2014 年投运（Equinix 2026 CDP 问卷与 Baxtel 资料一致）",
+    "partners": [
+      "Equinix, Inc.",
+      "Meralco（马尼拉电力公司）"
+    ],
+    "summary": "Equinix 在菲律宾大马尼拉地区最早的数据中心之一，位于甲米地省卡莫纳，提供 2N 电力冗余的运营商中立托管，是 Equinix 菲律宾 MN1/MN2/MN3 三站布局的起点。",
+    "details": [
+      "Equinix 在菲律宾共运营 MN1、MN2、MN3 三座数据中心；2025 年 6 月从本地厂商 Total Information Management 收购三座设施扩展马尼拉都会区覆盖。",
+      "MN1 采用 2N 电力与 N+1 冷却架构，服务企业托管与网络互联需求。",
+      "Equinix 2026 CDP 企业问卷给出 MN1 精确坐标（14.312001°N, 121.051084°E），可用于地图定位。"
+    ],
+    "sources": [
+      {
+        "title": "Equinix Manila MN1 Data Center",
+        "publisher": "Equinix",
+        "date": "2026",
+        "url": "https://www.equinix.com/data-centers/asia-pacific-colocation/philippines-colocation/manila-data-centers/mn1"
+      },
+      {
+        "title": "2026 Equinix CDP Corporate Questionnaire（数据中心坐标清单）",
+        "publisher": "Equinix",
+        "date": "2026",
+        "url": "https://www.equinix.com/content/dam/eqxcorp/en_us/documents/about/sustainability/2026_equinix_cdp_corporate_questionaire.pdf"
+      },
+      {
+        "title": "We need to understand how data centers really work",
+        "publisher": "Philippine Daily Inquirer (Technology)",
+        "date": "2025",
+        "url": "https://technology.inquirer.net/148801/we-need-to-understand-how-data-centers-really-work"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "apac-vn-hanoi-viettel-ankhanh",
+    "name": "Viettel An Khanh AI Data Center",
+    "nameZh": "Viettel 河内安庆（An Khanh）AI 数据中心",
+    "operator": "Viettel Group / Viettel Solutions",
+    "country": "越南",
+    "countryCode": "VN",
+    "region": "southeast-asia",
+    "city": "河内市（Ha Noi）",
+    "lat": 21.0285,
+    "lng": 105.8542,
+    "status": "operating",
+    "scale": {
+      "headline": "与胡志明市 Hoang Hoa Tham 合计 60 MW（单机柜最高 60 kW）",
+      "value": 60,
+      "unit": "MW",
+      "note": "越南政府新闻网 2026-12-09 报道：河内 An Khanh 与胡志明市 Hoang Hoa Tham 两座 AI 数据中心合计 60 MW，官方未拆分单站 MW；机柜密度最高 60 kW，约为越南常见水平的 15 倍；Viettel 全网 17 座数据中心合计 141.5 MW。"
+    },
+    "area": "Viettel 全国 17 座数据中心合计 112,000 m²（单个站点面积未公开）",
+    "completion": "2026 年 12 月 8 日举行启用仪式",
+    "partners": [
+      "Viettel Solutions",
+      "GreenNode（Viettel 数据中心服务合作伙伴，获配超过 2 MW 电力）",
+      "越南国防部（Viettel 主管机构，副部长阮文献出席启用仪式）"
+    ],
+    "summary": "Viettel 于 2026 年 12 月启用的河内 AI 专用数据中心，与胡志明市 Hoang Hoa Tham 中心合计 60 MW，由 Viettel 自主完成设计、施工与运营，支撑数据处理、模型训练与 AI 应用部署全流程。",
+    "details": [
+      "两座新中心 AI 区域面向数据处理、模型训练到应用部署全流程设计，机柜功率密度最高 60 kW，为越南常见密度约 15 倍。",
+      "启用仪式上 Viettel Solutions 与 GreenNode 签署数据中心服务合作，Viettel 为其划拨逾 2 MW 电力，系越南首次由客户独享整间服务器机房的安排。",
+      "Viettel 数据网络现含河内 7 座、岘港 4 座、胡志明市 6 座共 17 座设施，占越南全国数据中心电力容量近 40%；目标 2030 年运营 20 座、合计 350 MW。"
+    ],
+    "sources": [
+      {
+        "title": "Viettel inaugurates two AI-focused data centers",
+        "publisher": "Vietnam Government Portal (Báo Chính phủ / VGP)",
+        "date": "2026-12-09",
+        "url": "https://en.baochinhphu.vn/print/viettel-inaugurates-two-ai-focused-data-centers-111261209100322349.htm"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "apac-my-cyberjaya-vantage-kul1",
+    "name": "Vantage Data Centers Cyberjaya I (KUL1)",
+    "nameZh": "Vantage 赛城一期数据中心（KUL1）",
+    "operator": "Vantage Data Centers",
+    "country": "马来西亚",
+    "countryCode": "MY",
+    "region": "southeast-asia",
+    "city": "雪兰莪州赛城（Cyberjaya, Selangor）",
+    "lat": 2.9213,
+    "lng": 101.658,
+    "status": "operating",
+    "scale": {
+      "headline": "31 MW 关键 IT 负载（园区规划 4 座数据中心）",
+      "value": 31,
+      "unit": "MW",
+      "note": "Vantage 官方页面：Cyberjaya I 占地 6 英亩，园区规划 4 座数据中心，总关键 IT 负载 31 MW，建筑总面积 463,000 平方英尺；位于马来西亚多媒体超级走廊（MSC）。"
+    },
+    "area": "6 英亩园区，463,000 平方英尺总建筑面积",
+    "completion": "已投运（KUL1 为首期设施）",
+    "partners": [
+      "Vantage Data Centers",
+      "Multimedia Super Corridor (MSC Malaysia)"
+    ],
+    "summary": "Vantage Data Centers 在马来西亚赛城多媒体超级走廊建设的大型超大规模数据中心园区，关键 IT 负载 31 MW，是其东南亚（KUL1）布局的核心节点。",
+    "details": [
+      "6 英亩园区规划 4 座数据中心，累计 463,000 平方英尺建筑空间与 31 MW 关键 IT 负载。",
+      "赛城位于吉隆坡南部多媒体超级走廊，是可再生能源与网络联接条件优越的马来西亚数据中心集群。",
+      "Vantage 官网地点目录将 Cyberjaya I 列为马来西亚首个超大规模园区，与巴生谷其他云区域互联。"
+    ],
+    "sources": [
+      {
+        "title": "Cyberjaya I, Malaysia (KUL1)",
+        "publisher": "Vantage Data Centers",
+        "date": "2026",
+        "url": "https://vantage-dc.com/data-center-locations/apac/cyberjaya-i-malaysia/"
+      },
+      {
+        "title": "Data Center Locations",
+        "publisher": "Vantage Data Centers",
+        "date": "2026",
+        "url": "https://vantage-dc.com/data-center-locations"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "apac-in-chennai-adaniconnex",
+    "name": "AdaniConneX Chennai-1 Data Center",
+    "nameZh": "AdaniConneX 钦奈 1 号数据中心",
+    "operator": "AdaniConneX（Adani Group × EdgeConneX 合资）",
+    "country": "印度",
+    "countryCode": "IN",
+    "region": "south-asia",
+    "city": "泰米尔纳德邦钦奈 SIPCOT IT Park（Siruseri, Chennai）",
+    "lat": 12.8275,
+    "lng": 80.2256,
+    "status": "operating",
+    "scale": {
+      "headline": "一期 17 MW 已投运，可扩展至 33 MW",
+      "value": 17,
+      "unit": "MW",
+      "note": "AdaniConneX 官方博客（2025-12-10）：Chennai-1 总可扩展容量 33 MW，首期 17 MW 已上线；支持 6 kW 至 >50 kW 机柜密度；Adani Enterprises 2026 年 7 月报表披露截至 2026-03-31 印度在运 17 MW 以上、总订单储备超 560 MW。"
+    },
+    "area": "未公开建筑面积",
+    "completion": "2022 年 10 月投运（一期 17 MW）",
+    "partners": [
+      "Adani Group",
+      "EdgeConneX",
+      "SIPCOT（Tamil Nadu 工业园区开发公司）"
+    ],
+    "summary": "AdaniConneX 在钦奈 SIPCOT IT 园区建成的首座数据中心，一期 17 MW 已投运、可扩展至 33 MW，支持高密度 AI 机柜，是印度东南部重要的托管与云互联节点。",
+    "details": [
+      "双路 N+N 电网冗余，PUE 低于 1.45，采用 EdgeOS DCIM 管理，提供 99.999% 可用性 SLA，自投运以来保持 100% 可用率。",
+      "通过 TIA-942B Rated 3/4 设计及设施认证、PCI DSS v4.0、SOC 1/2 Type 2、ISO 9001/14001/45001，并获 IGBC Platinum 预认证。",
+      "在 2023 年气旋 Michaung 期间保持业务连续性；AdaniConneX 已在印度运营超 55 MW、在手订单超 560 MW。"
+    ],
+    "sources": [
+      {
+        "title": "AdaniConneX Chennai-1 Data Center: Powering the Next Era of Digital Infrastructure",
+        "publisher": "AdaniConneX",
+        "date": "2025-12-10",
+        "url": "https://resources.adaniconnex.com/blog/adaniconnex-chennai1-data-center-powering-the-next-era-of-digital-infrastructure"
+      },
+      {
+        "title": "Adani Enterprises Limited – Investor Presentation / Filing (July 2026)",
+        "publisher": "Adani Enterprises / NSE India",
+        "date": "2026-07-07",
+        "url": "https://nsearchives.nseindia.com/content/equities/PD_ADANIENT_070726.pdf"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "apac-in-rabale-sify-mum03",
+    "name": "Sify Infinit Spaces Mumbai 03 (MUM03) Data Center",
+    "nameZh": "Sify Infinit Spaces 孟买 03（Rabale）数据中心",
+    "operator": "Sify Infinit Spaces Ltd.（Sify Technologies）",
+    "country": "印度",
+    "countryCode": "IN",
+    "region": "south-asia",
+    "city": "马哈拉施特拉邦新孟买拉巴莱（Rabale, Navi Mumbai）",
+    "lat": 19.1472,
+    "lng": 73.0142,
+    "status": "operating",
+    "scale": {
+      "headline": "IT 电力容量 377+ MW（2025 年投资者关系披露）",
+      "value": 377,
+      "unit": "MW",
+      "note": "Sify Infinit Spaces 2025 年 IR 文件给出 Mumbai 03 Rabale IT 电力 377+ MW、Tower 5 已投运；2022 年官方 MUM03 事实表列 5 座楼宇、85 MW 总电力、10,000+ 机柜；2026 年 9 月公司 AI 数据中心手册列 370 MW IT 容量，口径随分期扩容更新。"
+    },
+    "area": "多栋数据中心园区（Plot R-847/1/2, TTC Industrial Area, Rabale）",
+    "completion": "2014 年首期投运；Tower 5 已上线，持续扩建",
+    "partners": [
+      "Sify Technologies",
+      "Sify Infinit Spaces",
+      "NVIDIA（DGX 认证数据中心）"
+    ],
+    "summary": "Sify 位于新孟买 Rabale 的旗舰多栋数据中心园区，是印度规模最大的托管与 AI 就绪设施之一，2025 年披露 IT 电力容量超过 377 MW，支持浸没式与液冷高密机柜。",
+    "details": [
+      "官方 MUM03 事实表坐标 19°8'49.83\"N, 73°0'50.96\"E，位于 TTC 工业区，自 2014 年投运以来分多栋扩建。",
+      "2025 年 IR 披露 Sify 共 14 座数据中心、约 450 MW 路线图，MUM03 Tower 5 已上线，支持 50–200 kW/机柜液冷与浸没式冷却。",
+      "2026 年 9 月 Sify AI 数据中心手册称公司 16 座数据中心、200+ MW 在运，MUM03 Rabale IT 容量 370 MW，获 NVIDIA DGX 认证，液冷机柜可达 130 kW。"
+    ],
+    "sources": [
+      {
+        "title": "Sify Infinit Spaces Investor Relations 2025",
+        "publisher": "Sify Infinit Spaces",
+        "date": "2025-07",
+        "url": "https://sifyinfinitspaces.com/wp-content/uploads/2025/07/Sify-Infinit-Spaces-IR-2025.pdf"
+      },
+      {
+        "title": "MUM03 Rabale Data Center Factsheet",
+        "publisher": "Sify Technologies",
+        "date": "2022-09",
+        "url": "https://www.sifytechnologies.com/europe/wp-content/uploads/2022/09/MUM03_Rabale_Factsheet.pdf"
+      },
+      {
+        "title": "Data Centers Built for AI (Brochure)",
+        "publisher": "Sify Technologies",
+        "date": "2026-09",
+        "url": "https://www.sifytechnologies.com/wp-content/uploads/2026/09/DC_Brochure_Final.pdf"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "apac-in-pune-microsoft",
+    "name": "Microsoft Azure Central India Region (Pune)",
+    "nameZh": "微软 Azure 印度中部（浦那）云区域",
+    "operator": "Microsoft Corporation",
+    "country": "印度",
+    "countryCode": "IN",
+    "region": "south-asia",
+    "city": "马哈拉施特拉邦浦那（Pune, Maharashtra）",
+    "lat": 18.5204,
+    "lng": 73.8567,
+    "status": "operating",
+    "scale": {
+      "headline": "未公开（Azure 印度中部区域，3 个可用区）",
+      "value": null,
+      "unit": "",
+      "note": "Microsoft Learn 官方 Azure 区域列表确认 Central India 物理位置为 Pune、支持 3 个可用区，与 South India（Chennai）互为配对区域；微软未公开单区域 MW 容量。"
+    },
+    "area": "未公开",
+    "completion": "2015 年开通（与 South India、West India 同为微软印度首批三个云区域）",
+    "partners": [
+      "Microsoft Corporation"
+    ],
+    "summary": "微软在印度浦那的 Azure 印度中部云区域，是微软印度三大云区域中算力规模与可用区覆盖最完整的节点，2025 年起纳入微软 30 亿美元印度 AI 与云投资计划。",
+    "details": [
+      "Microsoft Learn 官方区域表（2026-10-13 更新）列 Central India 物理位置 Pune，程序名 centralindia，支持 3 个可用区，配对区域为 South India（Chennai）。",
+      "微软于 2015 年在浦那、钦奈、孟买同时开通印度三个云区域，覆盖印度中部、南部与西部。",
+      "2025 年 1 月微软宣布向印度投入 30 亿美元用于 AI 与云计算基础设施，并扩大本地数据中心与可再生能源采购。"
+    ],
+    "sources": [
+      {
+        "title": "Azure regions list",
+        "publisher": "Microsoft Learn",
+        "date": "2026-10-13",
+        "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list"
+      },
+      {
+        "title": "Microsoft to invest $3bn in AI and cloud computing in India",
+        "publisher": "Data Center Dynamics",
+        "date": "2025-01-16",
+        "url": "https://www.datacenterdynamics.com/en/news/microsoft-to-invest-3bn-in-ai-and-cloud-computing-in-india/"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "apac-au-canberra-cdc",
+    "name": "CDC Canberra Data Centre Campuses (Hume / Fyshwick / Beard)",
+    "nameZh": "CDC 堪培拉数据中心园区群（Hume／Fyshwick／Beard）",
+    "operator": "CDC Data Centres",
+    "country": "澳大利亚",
+    "countryCode": "AU",
+    "region": "oceania",
+    "city": "澳大利亚首都领地堪培拉（Canberra, ACT）",
+    "lat": -35.38,
+    "lng": 149.1,
+    "status": "operating",
+    "scale": {
+      "headline": "园区群总容量 250 MW+（运营 117 MW，Beard 园区在建 39 MW）",
+      "value": 250,
+      "unit": "MW",
+      "note": "CDC 官方 ACT 页面：总容量 250 MW+；Hume Campus One 21 MW、Hume Campus Two 51 MW、Fyshwick Campus 45 MW 已运营（合计 117 MW）；第四园区 Beard（BE1）在建、总容量 39 MW。"
+    },
+    "area": "三个运营园区（Hume One、Hume Two、Fyshwick）＋第四园区 Beard 在建",
+    "completion": "2007 年起陆续运营；Beard 园区在建",
+    "partners": [
+      "CDC Data Centres",
+      "澳大利亚政府（Hosting Certification Framework 认证体系）"
+    ],
+    "summary": "CDC 在堪培拉的四大园区集群，是澳大利亚主权与政府云核心算力基地，总容量 250 MW+，其中 117 MW 已运营，并建有 39 MW 的 Beard 新园区。",
+    "details": [
+      "自 2007 年投入运营以来，已在 Hume One、Hume Two、Fyshwick 三个园区运营 7 座数据中心，含 2008 年开业的 CDC 首座数据中心 HU1。",
+      "Hume Campus One 21 MW（HU1 等 3 座）、Hume Campus Two 51 MW（HU4/HU5）、Fyshwick Campus 45 MW（FY1/FY2）；Beard Campus BE1 39 MW 在建。",
+      "具备澳大利亚政府托管认证框架（Hosting Certification Framework）最高安全认证与 24/7 现场安保，服务政府与关键基础设施客户。"
+    ],
+    "sources": [
+      {
+        "title": "Australian Capital Territory | CDC Data Centres",
+        "publisher": "CDC Data Centres",
+        "date": "2026",
+        "url": "https://cdc.com/locations/australian-capital-territory/"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "apac-au-north-sydney-airtrunk-syd2",
+    "name": "AirTrunk SYD2 North Sydney",
+    "nameZh": "AirTrunk SYD2 北悉尼超大规模数据中心",
+    "operator": "AirTrunk",
+    "country": "澳大利亚",
+    "countryCode": "AU",
+    "region": "oceania",
+    "city": "新南威尔士州北悉尼（North Sydney, NSW）",
+    "lat": -33.8344,
+    "lng": 151.2056,
+    "status": "operating",
+    "scale": {
+      "headline": "园区总容量 120+ MW（设计 PUE 1.15）",
+      "value": 120,
+      "unit": "MW",
+      "note": "AirTrunk 官方 SYD2 页面：多建筑超大规模园区总容量 120+ MW，132 kV 多路高压馈电，设计 PUE 1.15，100% 可用性 SLA。"
+    },
+    "area": "占地 4.2 公顷；技术数据厅 29,000 m²，办公与仓储 4,000 m²，24 个数据厅",
+    "completion": "2020 年 2 月正式开放",
+    "partners": [
+      "AirTrunk"
+    ],
+    "summary": "AirTrunk 位于悉尼北部的旗舰超大规模园区，总容量 120+ MW，是澳大利亚以 MW 计最大的数据中心之一，具备 Australian Government Certified Strategic 与 SCEC Zone 3 认证。",
+    "details": [
+      "园区占地 4.2 公顷，包含 29,000 m² 技术数据厅与 24 个数据厅，采用 132 kV 多路高压馈电，设计 PUE 1.15。",
+      "运营商中立，具备多路接入，紧邻悉尼 CBD，服务超大规模云与 AI 客户。",
+      "设计符合 Australian Government Certified Strategic hosting provider 与 SCEC Zone 3 或更高安全等级要求。"
+    ],
+    "sources": [
+      {
+        "title": "SYD2 北悉尼 | AirTrunk",
+        "publisher": "AirTrunk",
+        "date": "2026",
+        "url": "https://airtrunk.com/zh-hans/location/syd2-%e5%8c%97%e6%82%89%e5%b0%bc/"
+      },
+      {
+        "title": "SYD2 Sydney North (English)",
+        "publisher": "AirTrunk",
+        "date": "2026",
+        "url": "https://airtrunk.com/location/syd2-sydney-north/"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "latam-br-fortaleza-ascenty",
+    "name": "Ascenty Fortaleza 1 Data Center",
+    "nameZh": "Ascenty 福塔莱萨 1 号数据中心",
+    "operator": "Ascenty",
+    "country": "巴西",
+    "countryCode": "BR",
+    "region": "latin-america",
+    "city": "塞阿拉州福塔莱萨（Fortaleza, Ceará）",
+    "lat": -3.7319,
+    "lng": -38.5267,
+    "status": "operating",
+    "scale": {
+      "headline": "总电力 10 MW，1,900 机柜",
+      "value": 10,
+      "unit": "MW",
+      "note": "Ascenty 官方 Fortaleza 1 页面：总电力 10 MW，97,000 平方英尺，1,900 机柜，自有冗余变电站与 N+1 供电，TIA-942 Tier 3 认证。"
+    },
+    "area": "97,000 平方英尺（约 9,000 m²）",
+    "completion": "已投运",
+    "partners": [
+      "Ascenty",
+      "Praia do Futuro 国际海缆登陆站（直连设施）"
+    ],
+    "summary": "Ascenty 在巴西东北部福塔莱萨的数据中心，直连 Praia do Futuro 海底光缆登陆站，10 MW 总电力、1,900 机柜，是南美连接欧美亚低时延海缆的关键节点。",
+    "details": [
+      "通过专属光缆直连福塔莱萨 Praia do Futuro 海底电缆登陆站，面向国际低时延与内容分发／云互联场景。",
+      "自有冗余变电站，4 对 3（N+1）UPS 供电与冗余制冷，柴油发电机 48 小时续航，24/7 生物识别＋磁卡双重门禁。",
+      "运营商中立，支持专用光纤网络与多方互联。"
+    ],
+    "sources": [
+      {
+        "title": "Fortaleza 1 – Ascenty Data Center",
+        "publisher": "Ascenty",
+        "date": "2025",
+        "url": "https://ascenty.com/en/data-centers-en-antiga/ceara/"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "latam-br-sao-paulo-ascenty-sp4",
+    "name": "Ascenty São Paulo 4 Data Center",
+    "nameZh": "Ascenty 圣保罗 4 号数据中心",
+    "operator": "Ascenty",
+    "country": "巴西",
+    "countryCode": "BR",
+    "region": "latin-america",
+    "city": "圣保罗州圣保罗（São Paulo, SP）",
+    "lat": -23.5505,
+    "lng": -46.6333,
+    "status": "operating",
+    "scale": {
+      "headline": "总电力 9 MW，900 机柜",
+      "value": 9,
+      "unit": "MW",
+      "note": "Ascenty 官方 São Paulo 4 页面披露：总电力 9 MW，80,730 平方英尺，900 机柜，4 对 3（N+1）UPS 与自有冗余变电站。"
+    },
+    "area": "80,730 平方英尺（约 7,500 m²）",
+    "completion": "已投运",
+    "partners": [
+      "Ascenty",
+      "PIX São Paulo / IX.br（圣保罗互联网交换中心）"
+    ],
+    "summary": "Ascenty 在圣保罗首都圈的第 4 座数据中心，9 MW 总电力、900 机柜，直连 PIX São Paulo 与 PIX Campinas，是巴西最大互联网交换枢纽内的核心托管设施。",
+    "details": [
+      "自有冗余变电站，4 对 3（N+1）供电架构，48 小时柴油发电续航，冗余精密制冷与隔离维护通道。",
+      "直连 PIX São Paulo 并由专用光纤连接 PIX Campinas，提供运营商中立托管与低延迟互联。",
+      "采用 24/7 CCTV 动侦录像与生物识别＋磁卡双因素门禁。"
+    ],
+    "sources": [
+      {
+        "title": "Data Center São Paulo 4 – Ascenty",
+        "publisher": "Ascenty",
+        "date": "2025-08-13",
+        "url": "https://ascenty.com/en/data-centers-en/location/brazil/sao-paulo-capital/sao-paulo-4/"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "latam-pe-lima-equinix-lm1",
+    "name": "Equinix Lima LM1 International Business Exchange (IBX)",
+    "nameZh": "Equinix 利马 LM1 数据中心",
+    "operator": "Equinix, Inc.",
+    "country": "秘鲁",
+    "countryCode": "PE",
+    "region": "latin-america",
+    "city": "利马圣地亚哥德苏尔科区（Santiago de Surco, Lima）",
+    "lat": -12.1325,
+    "lng": -77.0167,
+    "status": "operating",
+    "scale": {
+      "headline": "8,073 平方英尺机房空间（2N 电力；MW 未公开）",
+      "value": null,
+      "unit": "",
+      "note": "Equinix 官方 LM1 页面披露 8,073 ft² colocation 空间、2N 电力冗余；TIA-942 Rated-3 设施认证 2022 年取得、2025-06-15 续证；具体 MW 容量未公开。"
+    },
+    "area": "8,073 平方英尺（约 750 m²）机房空间",
+    "completion": "2022 年投运；2025 年 6 月 15 日完成 TIA-942 Rated-3 续证",
+    "partners": [
+      "Equinix, Inc.",
+      "Telecommunications Industry Association (TIA，认证机构)"
+    ],
+    "summary": "Equinix 在秘鲁利马的国际业务交换（IBX）数据中心，是 Equinix 在南美安第斯地区的核心节点，提供 2N 电力冗余并获 TIA-942 Rated-3 认证。",
+    "details": [
+      "位于利马 Santiago de Surco 区 Calle Centauro 115、Urb. Los Granados，Equinix 10-K 将 Lima 列为正式运营都会区。",
+      "TIA-942 Rated-3 设施认证编号 TIA942PE250615001-R1，2025 年 6 月 15 日续证，证书由 TIA 签发。",
+      "采用 2N 电力架构，为秘鲁企业与跨国云服务商提供运营商中立互联。"
+    ],
+    "sources": [
+      {
+        "title": "Equinix Lima LM1 Data Center",
+        "publisher": "Equinix",
+        "date": "2026",
+        "url": "https://www.equinix.com/data-centers/americas-colocation/peru-colocation/lima-data-centers/lm1"
+      },
+      {
+        "title": "Equinix Peru IMX LM1 TIA-942 Rated-3 Certificate (Renewal)",
+        "publisher": "Telecommunications Industry Association (TIA)",
+        "date": "2025-07",
+        "url": "https://tiaonline.org/wp-content/uploads/2025/07/Peru_Equinix-Peru-IMX-LM1_TIA942PE250615001-R1-Signed.pdf"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "latam-ar-buenos-aires-cirion-bue1",
+    "name": "Cirion Buenos Aires 1 Data Center (BUE1)",
+    "nameZh": "Cirion 布宜诺斯艾利斯 1 号数据中心（BUE1）",
+    "operator": "Cirion Technologies",
+    "country": "阿根廷",
+    "countryCode": "AR",
+    "region": "latin-america",
+    "city": "布宜诺斯艾利斯（Buenos Aires）",
+    "lat": -34.6037,
+    "lng": -58.3816,
+    "status": "operating",
+    "scale": {
+      "headline": "已安装 7 MW，788 机柜",
+      "value": 7,
+      "unit": "MW",
+      "note": "Cirion 官方 BUE1 页面披露已安装 7 MW、788 机柜、71 个 AS 直连及约 222 家客户；DC Market Insights 统计阿根廷全国已运营数据中心容量 17.2 MW，Cirion 占约 52%（截至 2026-12-01）。"
+    },
+    "area": "未公开",
+    "completion": "已投运",
+    "partners": [
+      "Cirion Technologies"
+    ],
+    "summary": "Cirion Technologies 在阿根廷的旗舰托管数据中心 BUE1，已安装 7 MW、788 机柜，是阿根廷目前最大的在运数据中心设施，直连 Google、Oracle、Amazon 等 71 个自治系统。",
+    "details": [
+      "Cirion 官网列 BUE1 拥有 788 个机柜、71 个 AS 直连（含 Google、Oracle、Amazon）与约 222 家客户。",
+      "阿根廷全国共 17 座设施／15 家运营商，其中 12 座在运，已运营容量 17.2 MW，规划容量约 920 MW；Cirion 占已运营容量约 52%。",
+      "BUE1 是阿根廷企业数字化与云互联的核心枢纽，支撑金融、电信与公共服务客户。"
+    ],
+    "sources": [
+      {
+        "title": "Data Center Buenos Aires 1 (BUE1)",
+        "publisher": "Cirion Technologies",
+        "date": "2026",
+        "url": "https://www.ciriontechnologies.com/es/data-center/nuestros-data-centers/buenos-aires-1/"
+      },
+      {
+        "title": "Argentina Data Center Market",
+        "publisher": "DC Market Insights",
+        "date": "2026-12-01",
+        "url": "https://www.dcmarketinsights.com/data/data-centers/argentina"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "latam-pa-panama-kio",
+    "name": "KIO Data Centers Panama",
+    "nameZh": "KIO 巴拿马数据中心",
+    "operator": "KIO Data Centers",
+    "country": "巴拿马",
+    "countryCode": "PA",
+    "region": "latin-america",
+    "city": "巴拿马城（Panama City）",
+    "lat": 8.9824,
+    "lng": -79.5199,
+    "status": "operating",
+    "scale": {
+      "headline": "容量未公开；与 Celsia 签署 10 年电力采购协议（PPA）",
+      "value": null,
+      "unit": "",
+      "note": "2026 年 5 月 KIO 与哥伦比亚 Celsia 签署 10 年 PPA 保障巴拿马数据中心供电，用于支撑 AI 与云需求；官方及报道均未披露具体 MW 容量与供电量。"
+    },
+    "area": "未公开",
+    "completion": "已运营；2026 年 5 月签署 10 年 PPA",
+    "partners": [
+      "KIO Data Centers",
+      "Celsia（哥伦比亚能源企业，10 年 PPA 供电方）"
+    ],
+    "summary": "墨西哥 KIO Data Centers 在巴拿马的运营设施，2026 年 5 月与 Celsia 签署公司首份巴拿马 10 年期购电协议，以长期电力确定性支撑中美洲 AI 与云算力增长。",
+    "details": [
+      "KIO 与 Celsia 的 10 年 PPA 由其巴拿马数据中心用电需求驱动，是 KIO 在巴拿马签署的首份此类长期购电合同。",
+      "KIO 称协议可降低电价波动风险，为区域 AI 与云客户提供长期可扩展的能源保障。",
+      "供电量与数据中心 MW 规模未披露；KIO 在墨西哥克雷塔罗以外将巴拿马作为中美洲扩张支点。"
+    ],
+    "sources": [
+      {
+        "title": "Kio Data Centers signs 10-year PPA with Celsia to power its data center operations in Panama – report",
+        "publisher": "Data Center Dynamics",
+        "date": "2026-05-26",
+        "url": "https://www.datacenterdynamics.com/en/news/kio-data-centers-signs-10-year-ppa-with-celsia-to-power-its-data-center-operations-in-panama-report/"
+      },
+      {
+        "title": "KIO Data Centers secures 10-year energy agreement in Panama to support AI and cloud growth",
+        "publisher": "Intelligent CIO Latin America",
+        "date": "2026-06-05",
+        "url": "https://www.intelligentcio.com/latam/2026/06/05/kio-data-centers-secures-10-year-energy-agreement-in-panama-to-support-ai-and-cloud-growth/"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "latam-mx-monterrey-equinix-mo1",
+    "name": "Equinix Monterrey MO1 International Business Exchange (IBX)",
+    "nameZh": "Equinix 蒙特雷 MO1 数据中心",
+    "operator": "Equinix, Inc.",
+    "country": "墨西哥",
+    "countryCode": "MX",
+    "region": "latin-america",
+    "city": "新莱昂州阿波达卡／蒙特雷（Apodaca, Monterrey, Nuevo León）",
+    "lat": 25.7854,
+    "lng": -100.1872,
+    "status": "operating",
+    "scale": {
+      "headline": "12,497 平方英尺机房空间（2N 电力；MW 未公开）",
+      "value": null,
+      "unit": "",
+      "note": "Equinix 官方 MO1 页面与 2021 年蒙特雷都会区数据表披露 12,497 ft² colocation 空间（建筑约 25,000 平方英尺／2,320+ m²）、2N 电力冗余；MW 容量未公开。"
+    },
+    "area": "约 25,000 平方英尺建筑（2,320+ m²），机房 12,497 平方英尺",
+    "completion": "已投运",
+    "partners": [
+      "Equinix, Inc."
+    ],
+    "summary": "Equinix 在墨西哥北部工业重镇蒙特雷的 IBX 数据中心，服务美墨跨境制造、金融与云互联需求，提供 2N 电力冗余，与克雷塔罗 Equinix MX1 形成双枢纽。",
+    "details": [
+      "位于新莱昂州阿波达卡，建筑约 25,000 平方英尺、2,320+ m²，其中 12,497 ft² 为机房托管空间。",
+      "采用 2N 电力冗余设计，Equinix 10-K 将 Monterrey 列为墨西哥运营都会区之一。",
+      "与 Equinix 克雷塔罗 MX1 共同构成墨西哥两大 IBX 枢纽，配合 AWS Direct Connect 等云互联服务。"
+    ],
+    "sources": [
+      {
+        "title": "Equinix Monterrey MO1 Data Center",
+        "publisher": "Equinix",
+        "date": "2026",
+        "url": "https://www.equinix.com/br/pt/data-centers/americas-colocation/mexico-colocation/monterrey-data-centers/mo1"
+      },
+      {
+        "title": "Monterrey Metro Data Sheet (March 2021)",
+        "publisher": "Equinix",
+        "date": "2021-03",
+        "url": "https://www.equinix.it/content/dam/eqxcorp/en_us/documents/resources/data-sheets/ds_monterrey_metro_data_sheet_en_mar2021.pdf"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  }
+]

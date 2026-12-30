@@ -1,0 +1,854 @@
+[
+  {
+    "id": "eu-start-campus-sines",
+    "name": "Start Campus SINES Data Campus",
+    "nameZh": "Start Campus 锡内斯 AI 数据中心园区（SINES）",
+    "operator": "Start Campus",
+    "country": "葡萄牙",
+    "countryCode": "PT",
+    "region": "europe",
+    "city": "锡内斯（Sines）",
+    "lat": 37.95,
+    "lng": -8.87,
+    "status": "operating",
+    "scale": {
+      "headline": "园区总规划 1.2 GW；首座 SIN01 为 37.5 MW 已投运",
+      "value": 1.2,
+      "unit": "GW",
+      "note": "官网披露园区已取得全部许可与并网接入，总容量 1.2 GW；SIN01 37.5 MW 于 2024 年 Q4 投运、2025 年 4 月正式揭幕，后续 SIN02–SIN06 每座规划 200 MW。"
+    },
+    "area": "葡萄牙塞图巴尔区锡内斯市，临近锡内斯深水港与海底光缆登陆站",
+    "completion": "SIN01 2024 年 Q4 投运（2025-04 揭幕）；园区按 SIN02–SIN06 分阶段建设",
+    "partners": ["Nscale", "Microsoft", "葡萄牙政府（投资与贸易促进局 AICEP）"],
+    "summary": "欧洲规模最大的已获批 AI 数据中心园区之一，总容量 1.2 GW，采用海水冷却与 100% 可再生能源，首期 SIN01 已运行并承接 Nscale 与微软的大规模 AI 算力部署。",
+    "details": [
+      "官网称 SIN01 采用海水冷却设计，目标 PUE 1.1、WUE 0，按 TIA-942 Tier III 标准建设，100% 使用可再生能源。",
+      "Nscale 宣布投资 4.65 亿欧元建设 SIN02，微软于 2025 年 11 月宣布在锡内斯投入约 100 亿美元发展 AI 基础设施。",
+      "选址靠近锡内斯港和连接欧洲、非洲与美洲的海缆登陆点，定位为面向欧洲的 hyperscale AI 云与算力枢纽。"
+    ],
+    "sources": [
+      {
+        "title": "1.2GW AI Data Center Capacity in Europe",
+        "publisher": "Start Campus",
+        "date": "2025-04-08",
+        "url": "https://www.startcampus.pt/ai-data-center-capacity-europe"
+      },
+      {
+        "title": "Start Campus Inaugurates SIN01 Data Center",
+        "publisher": "Start Campus",
+        "date": "2025-04-08",
+        "url": "https://www.startcampus.pt/start-campus-inaugurates-sin01-data-center"
+      },
+      {
+        "title": "Sustainability Update 2025",
+        "publisher": "Start Campus",
+        "date": "2026-09-30",
+        "url": "https://www.startcampus.pt/sustainability_update_2025"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "eu-ecodatacenter-falun",
+    "name": "EcoDataCenter 1 Falun",
+    "nameZh": "EcoDataCenter 法伦 1 号数据中心",
+    "operator": "EcoDataCenter",
+    "country": "瑞典",
+    "countryCode": "SE",
+    "region": "europe",
+    "city": "法伦（Falun）",
+    "lat": 60.605,
+    "lng": 15.635,
+    "status": "operating",
+    "scale": {
+      "headline": "总可用电力 80 MW；2025 年末已投运 IT 容量 41 MW",
+      "value": 80,
+      "unit": "MW",
+      "note": "官网标注全场址可用电力 80 MW；2025 年报披露随 C、D 栋投运，法伦站点 IT 容量由 29 MW 增至 41 MW，E、F 栋建设中并将在 2026 年分批交付。"
+    },
+    "area": "Slaggvarpsvägen 21, 791 77 Falun；木质结构机房，余热回收接入法伦热电联产管网",
+    "completion": "一期至 D 栋已投运；E 栋预计 2026 年 Q3、F 栋 2026 年 Q4 交付",
+    "partners": ["Fortum", "CoreWeave", "Falun Energi"],
+    "summary": "瑞典达拉纳省的 100% 可再生能源超大规模数据中心，以木结构建筑、余热回收和 80 MW 总电力容量服务 AI/HPC 客户，是北欧重要的低碳算力节点。",
+    "details": [
+      "官网列明电力 100% 来自可再生能源（约 75% 水电、25% 风电），设计 PUE 约 1.2，已通过 ISO 9001/14001/27001 与 EN 50600 认证。",
+      "2025 年报称 C、D 栋于 2025 年建成投运，E、F 栋于 2025 年开工，全部建成后法伦容量将达约 65 MW。",
+      "2026 年 6 月 Fortum 与 EcoDataCenter 签署 5 年 10 MW 水电购电协议，支持法伦站点为 CoreWeave 提供算力。"
+    ],
+    "sources": [
+      {
+        "title": "EcoDataCenter 1 — Falun",
+        "publisher": "EcoDataCenter",
+        "date": "2026-01-01",
+        "url": "https://ecodatacenter.tech/data-center/ecodatacenter-1"
+      },
+      {
+        "title": "Annual Report 2025 — EcoDC Holding AB",
+        "publisher": "EcoDataCenter",
+        "date": "2026-03-31",
+        "url": "https://ecodatacenter.tech/hubfs/Annual%20Report%202025_EcoDC%20Holding%20AB_ENG.pdf"
+      },
+      {
+        "title": "Fortum signs 10 MW hydro PPA with EcoDataCenter supporting CoreWeave",
+        "publisher": "World-Energy",
+        "date": "2026-06-24",
+        "url": "https://www.world-energy.org/article/55583.html"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "eu-aws-sovereign-cloud-brandenburg",
+    "name": "AWS European Sovereign Cloud (Brandenburg)",
+    "nameZh": "AWS 欧洲主权云（勃兰登堡首个区域）",
+    "operator": "Amazon Web Services",
+    "country": "德国",
+    "countryCode": "DE",
+    "region": "europe",
+    "city": "勃兰登堡州（波茨坦周边）",
+    "lat": 52.39,
+    "lng": 13.06,
+    "status": "operating",
+    "scale": {
+      "headline": "德国投资超 78 亿欧元；首个主权云区域容量未公开",
+      "value": null,
+      "unit": "",
+      "note": "亚马逊 2026-01-15 宣布在德国投资逾 78 亿欧元建设并运营 AWS 欧洲主权云，首区落地勃兰登堡州并已正式商用；官方未披露 MW 或机架数，故数值留空。"
+    },
+    "area": "德国勃兰登堡州；另在比利时、荷兰、葡萄牙新建 Local Zones",
+    "completion": "2026-01-15 正式上线（GA）；园区持续扩建",
+    "partners": ["Amazon Web Services", "德国勃兰登堡州政府", "德国联邦经济与气候保护部"],
+    "summary": "AWS 在德国勃兰登堡州建设的独立欧洲主权云首个区域，2026 年 1 月正式开放，投资超 78 亿欧元，强调欧洲人员运营、独立控制平面与数据驻留。",
+    "details": [
+      "亚马逊新闻稿称 AWS 欧洲主权云由欧盟居民控制运营，具备独立的技术与运营栈、独立计费及独立支持体系。",
+      "2026 年 10 月 AWS 安全博客披露在勃兰登堡区域完成主权独立性演练，验证其在断连情况下可独立运行。",
+      "同期 AWS 宣布在比利时、荷兰、葡萄牙新建 Local Zones，并在德国追加数据中心投资。"
+    ],
+    "sources": [
+      {
+        "title": "AWS launches AWS European Sovereign Cloud and announces expansion across Europe",
+        "publisher": "Amazon / About Amazon",
+        "date": "2026-01-15",
+        "url": "https://press.aboutamazon.com/aws/2026/1/aws-launches-aws-european-sovereign-cloud-and-announces-expansion-across-europe"
+      },
+      {
+        "title": "Inside a successful AWS European Sovereign Cloud exercise to demonstrate independent operation",
+        "publisher": "AWS Security Blog",
+        "date": "2026-11-01",
+        "url": "https://aws.amazon.com/cn/blogs/security/inside-a-successful-aws-european-sovereign-cloud-exercise-to-demonstrate-independent-operation/"
+      },
+      {
+        "title": "AWS European Sovereign Cloud in Brandenburg",
+        "publisher": "Ministerium für Wirtschaft, Mittelstand und Klimaschutz Brandenburg",
+        "date": "2026-01-15",
+        "url": "https://mweke.brandenburg.de/de/bb1.c.502273.de?skip=45"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "eu-ovhcloud-roubaix",
+    "name": "OVHcloud Roubaix Campus",
+    "nameZh": "OVHcloud 鲁贝数据中心园区",
+    "operator": "OVHcloud",
+    "country": "法国",
+    "countryCode": "FR",
+    "region": "europe",
+    "city": "鲁贝（Roubaix）",
+    "lat": 50.692,
+    "lng": 3.167,
+    "status": "operating",
+    "scale": {
+      "headline": "园区 8–9 座数据中心，单栋容量 8–12 MW",
+      "value": 8,
+      "unit": "MW",
+      "note": "DCD 2026-10 报道园区共 8 座设施、单座约 8–12 MW；法国地质与灾害风险局 2025 年检查报告记录鲁贝 2 rue Kellermann 与 140 quai du Sartel 共 9 座 OVH 数据中心。数值取单栋下限 8 MW。"
+    },
+    "area": "法国北部鲁贝市，2 rue Kellermann / 140 quai du Sartel",
+    "completion": "多期建成并持续扩容；2026-10 获准接入鲁贝城市集中供暖网络",
+    "partners": ["OVHcloud", "里尔都会区（MEL）", "法国地质与灾害风险局（GEORISQUES）"],
+    "summary": "OVHcloud 位于法国北部的旗舰数据中心集群，由 8–9 座机房组成，是欧洲重要的云与裸金属算力基地，并率先将服务器余热回供城市区域供暖网。",
+    "details": [
+      "2026 年 10 月鲁贝所在里尔都会区批准 OVH 将园区余热接入本地区域供暖网络，是数据中心热量回收的规模化示范。",
+      "法国政府 GEORISQUES 公开检查文件列明 OVH 在鲁贝运营 9 座数据中心，为当地关键数字基础设施。",
+      "园区紧邻比利时边境，与 OVH 格拉沃利讷（Gravelines）站点共同构成其法国北部主力算力带。"
+    ],
+    "sources": [
+      {
+        "title": "OVHcloud wins approval to connect data centers in Roubaix, France to local district heating network",
+        "publisher": "Data Center Dynamics",
+        "date": "2026-10-22",
+        "url": "https://www.datacenterdynamics.com/en/news/ovhcloud-wins-approval-to-connect-data-centers-in-roubaix-france-to-local-district-heating-network/"
+      },
+      {
+        "title": "Inspection des installations classées — OVH Roubaix",
+        "publisher": "GEORISQUES / 法国环境部",
+        "date": "2025-06-02",
+        "url": "https://www.georisques.gouv.fr/webappReport/ws/installations/inspection/XdRskIRoial16y1SSdLtTjD8aaUi0Qbh"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "eu-scaleway-dc5-saint-ouen",
+    "name": "Scaleway DC5 / OpCore PAR5",
+    "nameZh": "Scaleway DC5（OpCore PAR5）圣旺洛莫讷数据中心",
+    "operator": "Scaleway / OpCore",
+    "country": "法国",
+    "countryCode": "FR",
+    "region": "europe",
+    "city": "圣旺洛莫讷（Saint-Ouen-l'Aumône）",
+    "lat": 49.08,
+    "lng": 2.03,
+    "status": "operating",
+    "scale": {
+      "headline": "20+ MW IT 功率；12 个私有机房套件（每套 900–1,800 kW）",
+      "value": 20,
+      "unit": "MW",
+      "note": "Scaleway 官方博客公布 DC5 超过 20 MW IT 功率与 12 个私有套件；第三方数据中心目录 Coloprice 将现名 OpCore PAR5 列为 20 MW IT 容量、17,000 m²，与官方口径一致。"
+    },
+    "area": "法国瓦兹河畔圣旺洛莫讷，约 16,000–17,000 m² 机房面积；园区总建面规划 >42,000 m²",
+    "completion": "2023 年投运；现以 OpCore PAR5 品牌运营",
+    "partners": ["Scaleway", "OpCore", "IELO（园区开发方）"],
+    "summary": "法国本土云厂商 Scaleway 在巴黎北部建设的高密度超大规模机房，采用机械液冷与 20 MW 以上 IT 功率，现由 OpCore 以 PAR5 名称运营，是法国独立云与 AI 算力重要承载点。",
+    "details": [
+      "Scaleway 2023 年发布 DC5 时称其单栋 >20 MW IT 功率、12 个 900–1,800 kW 私有套件，并披露在法国共运营 >42,000 m²、31 MW 生产容量。",
+      "法国媒体 Global Security Mag 曾报道 IELO 在圣旺洛莫讷建设的「DC5」可达 24 MW。",
+      "Coloprice 2026 年目录将 OpCore PAR5（原 Scaleway DC5）列为 20 MW 已公布 IT 容量、17,000 m² 与 12 个私有 IT 舱。"
+    ],
+    "sources": [
+      {
+        "title": "Introducing DC5: hyper-scale mechanical cooling datacenter",
+        "publisher": "Scaleway",
+        "date": "2023-01-18",
+        "url": "https://www.scaleway.com/en/blog/introducing-dc5-hyper-scale-mechanical-cooling-datacenter/"
+      },
+      {
+        "title": "OpCore PAR5 — Saint-Ouen-l'Aumône",
+        "publisher": "Coloprice",
+        "date": "2026-12-15",
+        "url": "https://coloprice.com/data-centers/france/saint-ouen-l-aumone/opcore-par5-saint-ouen-l-aumone/"
+      },
+      {
+        "title": "IELO renforce sa présence sur le Site de Saint-Ouen-l'Aumône",
+        "publisher": "Global Security Mag",
+        "date": "2020-11-10",
+        "url": "https://www.globalsecuritymag.com/IELO-renforce-sa-presence-sur-le,20201110,104761.html"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "eu-equinix-ld4-slough",
+    "name": "Equinix LD4 London Data Centre",
+    "nameZh": "Equinix LD4 伦敦（斯劳）数据中心",
+    "operator": "Equinix",
+    "country": "英国",
+    "countryCode": "GB",
+    "region": "europe",
+    "city": "斯劳（Slough，大伦敦西侧）",
+    "lat": 51.52,
+    "lng": -0.6,
+    "status": "operating",
+    "scale": {
+      "headline": "Slough 园区 5 座数据中心；备用发电机总功率 >50 MW（LD4 单体未公开）",
+      "value": null,
+      "unit": "",
+      "note": "Equinix 未公开 LD4 单体 IT MW；英国环境署 2025 年许可证文件显示 Slough 园区共 5 座数据中心、备用柴油机合计 >50 MW，故单体容量留空避免误标。"
+    },
+    "area": "2 Buckingham Avenue, Slough Trading Estate, SL1 4NB；Equinix Slough 互联网交换枢纽",
+    "completion": "已投运并多次扩容（2025 年获准扩建/变更备用电源许可）",
+    "partners": ["Equinix", "英国环境署（Environment Agency）", "LINX / 伦敦互联网交换中心生态"],
+    "summary": "英国最核心的运营商中立托管与云互联枢纽之一，位于斯劳贸易园区，是 Equinix 伦敦数据中心集群（LD4/LD5 等）与金融、云服务商互联的关键节点。",
+    "details": [
+      "Equinix 官方数据中心页列明 LD4 地址、N+1 冗余供电制冷及 ISO 9001/14001/22301/27001/45001/50001、PCI DSS、SOC 1/2 等合规认证。",
+      "英国环境署 2025 年 8 月 29 日签发的 Equinix Slough Campus 许可变更通知记载园区 5 座数据中心及合计 >50 MW 备用发电能力。",
+      "Slough 园区紧邻 LINX 主要接入点，承载大量公有云私有直连（Cloud On-Ramp）与金融低时延业务。"
+    ],
+    "sources": [
+      {
+        "title": "LD4 London Data Centre",
+        "publisher": "Equinix",
+        "date": "2026-01-01",
+        "url": "https://www.equinix.com/fr/fr/data-centers/europe-colocation/united-kingdom-colocation/london-data-centers/ld4"
+      },
+      {
+        "title": "Equinix Slough Campus — Backup Generators Variation Notice (V004)",
+        "publisher": "UK Environment Agency / GOV.UK",
+        "date": "2025-08-29",
+        "url": "https://assets.publishing.service.gov.uk/media/68bed2cdde0987fe84e0dd49/Application_Variation_V004_Notice_Issued_-_29082025.pdf"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "eu-green-datacenter-lupfig",
+    "name": "Green Datacenter Zurich West (Lupfig)",
+    "nameZh": "Green Datacenter 苏黎世西部（卢普菲格）园区",
+    "operator": "Green Datacenter AG",
+    "country": "瑞士",
+    "countryCode": "CH",
+    "region": "europe",
+    "city": "卢普菲格（Lupfig，苏黎世西部）",
+    "lat": 47.46,
+    "lng": 8.05,
+    "status": "operating",
+    "scale": {
+      "headline": "园区第四座机房 12 MW；原有两座机房 16,280 m²",
+      "value": 12,
+      "unit": "MW",
+      "note": "DCD 2024-08 报道 Green 在卢普菲格开建第四座数据中心，IT 容量 12 MW、面积 5,525 m²、预计 2026 年投运；2018 年公司公告已记录园区两座机房合计 16,280 m² 总建面。"
+    },
+    "area": "瑞士阿尔高州卢普菲格；余热接入 Naturenergie Eigenamt 区域供热网",
+    "completion": "前两座已投运；2019 年超大规模机房建成；第四座 12 MW 机房预计 2026 年投运",
+    "partners": ["Green Datacenter AG", "Naturenergie / Eigenamt 供热网", "瑞士 hyperscale 客户"],
+    "summary": "瑞士最大独立数据中心园区之一，位于苏黎世西部卢普菲格，面向 hyperscaler 与金融客户，持续扩建并将余热回供市政供暖网络。",
+    "details": [
+      "2018 年 9 月公司公告启动卢普菲格新超大规模数据中心建设，投资 7,000 万瑞郎，2019 年夏季完工。",
+      "2024 年 8 月动工第四座机房：5,525 m²、12 MW，计划 2026 年启用，并将余热输送至 Eigenamt 区域供热网络。",
+      "园区为瑞士关键的云与金融托管枢纽，与现有卢加诺 CSCS Alps（高性能计算）形成互补。"
+    ],
+    "sources": [
+      {
+        "title": "Green baut mit Hochdruck für Hyperscaler",
+        "publisher": "Green Datacenter AG",
+        "date": "2018-09-14",
+        "url": "https://www.green.ch/fileadmin/user_upload/Medienmitteilungen/DE/GR_MI_2018_09_14_Green_baut_mit_Hochdruck_fuer_Hyperscaler.pdf"
+      },
+      {
+        "title": "Switzerland's Green breaks ground on 12MW data center in Zurich",
+        "publisher": "Data Center Dynamics",
+        "date": "2024-08-27",
+        "url": "https://datacenterdynamics.com/en/news/switzerlands-green-breaks-ground-on-12mw-data-center-in-zurich"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "eu-it4innovations-karolina",
+    "name": "IT4Innovations Karolina Supercomputer",
+    "nameZh": "IT4Innovations Karolina 国家超算（俄斯特拉发）",
+    "operator": "IT4Innovations, VSB–Technical University of Ostrava",
+    "country": "捷克",
+    "countryCode": "CZ",
+    "region": "europe",
+    "city": "俄斯特拉发（Ostrava）",
+    "lat": 49.84,
+    "lng": 18.55,
+    "status": "operating",
+    "scale": {
+      "headline": "理论峰值 15.7 PFLOPS；829 计算节点含 72 台 NVIDIA A100 加速节点",
+      "value": 15.7,
+      "unit": "PFLOPS",
+      "note": "IT4Innovations 官方 2026 年 10 月基础设施手册与集群文档一致给出 Karolina 理论峰值 15.7 PFlop/s、829 个计算节点（720 通用 CPU 节点 + 72 台 A100 GPU 节点）、106,752 核与 313 TB 内存。"
+    },
+    "area": "捷克俄斯特拉发技术大学 IT4Innovations 国家超算中心；全非阻塞胖树 InfiniBand 互联",
+    "completion": "2021 年夏季投运；Karolina NG 扩容计划 2026 年 Q4 验收",
+    "partners": ["VSB–Technical University of Ostrava", "EuroHPC Joint Undertaking", "e-INFRA CZ（CESNET、CERIT-SC）"],
+    "summary": "捷克最强超算系统与 EuroHPC 国家能力中心，2021 年投运，理论峰值 15.7 PFLOPS，同时作为捷克 AI 工厂（CZAI / KarolAlna）的算力底座。",
+    "details": [
+      "官方集群文档记载 829 个计算节点、106,752 核、313 TB RAM，72 台加速节点各配 8 张 NVIDIA A100，总计 576 张 A100。",
+      "2026 年 10 月官方资料显示 Karolina NG 升级预计 2026 年 Q4 验收，新增 224 张 GPU、FP64 约 9 PF。",
+      "IT4Innovations 同时托管 LUMI 捷克份额（531.5 PFlop/s 系统）与 2026 年夏季投运的 Barbora NG（1,858 TFlop/s）。"
+    ],
+    "sources": [
+      {
+        "title": "Computing Infrastructure 10/2026 (IT4Innovations)",
+        "publisher": "IT4Innovations, VSB–TU Ostrava",
+        "date": "2026-10-01",
+        "url": "https://www.it4i.cz/cs/file/e52ba0f8f5529199b55551a99382fdae/22232/Letak_INFRASTRUKTURA_102026_EN_MAIL_IT4Innovations.pdf"
+      },
+      {
+        "title": "Karolina — Introduction",
+        "publisher": "IT4Innovations Documentation",
+        "date": "2026-01-01",
+        "url": "https://docs.it4i.cz/en/docs/clusters/karolina/introduction"
+      },
+      {
+        "title": "The new most powerful Czech supercomputer is going to be called Karolina",
+        "publisher": "e-INFRA CZ",
+        "date": "2021-01-14",
+        "url": "https://www.e-infra.cz/en/news/the-new-most-powerful-czech-supercomputer-is-going-to-be-called-karolina"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "eu-beyondpl-dc2-poznan",
+    "name": "Beyond.pl Data Center 2 Poznań",
+    "nameZh": "Beyond.pl 波兹南 2 号数据中心",
+    "operator": "Beyond.pl",
+    "country": "波兰",
+    "countryCode": "PL",
+    "region": "europe",
+    "city": "波兹南（Poznań）",
+    "lat": 52.35,
+    "lng": 16.9,
+    "status": "operating",
+    "scale": {
+      "headline": "DC2 14 MW 接入电力；园区目标 42 MW，规划扩容至 150 MW",
+      "value": 14,
+      "unit": "MW",
+      "note": "Beyond.pl 官方资料披露 DC2 两路各 7 MW 共 14 MW 电力接入、12,000 m² 面积、PUE 1.1–1.4；公司同时公布 DC1+DC2 目标 42 MW，2024 年宣布园区为 AI/HPC 预备扩容至 150 MW。"
+    },
+    "area": "ul. A. Kreglewskiego 11, 波兹南；12,000 m² 机房面积（DC2）",
+    "completion": "DC2 已投运；园区 150 MW 扩容规划分阶段实施",
+    "partners": ["Beyond.pl", "波兰国家研究与开发中心（NCBR，Project EDU-TECH 相关）", "ANSI/TIA-942、EN 50600 认证体系"],
+    "summary": "波兰首个绿色、运营商中立数据中心运营商的核心设施，DC2 按 ANSI/TIA-942 Rated 4 与 EN 50600 Class 4 建设，14 MW 接入电力并规划向 150 MW AI 园区扩展。",
+    "details": [
+      "Beyond.pl 官网称其在波兹南运营两座设施，是波兰首家绿色且电信中立的数据中心提供商。",
+      "DC2 采用双路 7 MW 电力接入、PUE 1.1–1.4，并提供高密度机柜适配 AI/HPC 工作负载。",
+      "2024 年 9 月公司公告将数据中心园区容量准备从 86 MW 提升至 150 MW，面向 AI、机器学习与高性能计算客户。"
+    ],
+    "sources": [
+      {
+        "title": "About us — Beyond.pl",
+        "publisher": "Beyond Solutions / Beyond.pl",
+        "date": "2026-01-01",
+        "url": "https://www.beyondsolutions.pl/en/about-us/"
+      },
+      {
+        "title": "Beyond.pl Data Center_folder EN",
+        "publisher": "Beyond.pl",
+        "date": "2017-01-01",
+        "url": "https://www.beyond.pl/wp-content/uploads/2021/01/Beyond.pl-Folder-2017-EN_01.pdf"
+      },
+      {
+        "title": "Kampus Data Center Beyond.pl przygotowywany do obsługi 150 MW",
+        "publisher": "Beyond.pl",
+        "date": "2024-09-06",
+        "url": "https://www.beyond.pl/wp-content/uploads/2024/09/Informacja-prasowa_Kampus-Data-Center-Beyond.pl-jest-przygotowywany-do-obslugi-150-MW_06.09.2024-1.pdf"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "eu-asc-vsc5-vienna",
+    "name": "ASC / VSC-5 Vienna Scientific Cluster",
+    "nameZh": "奥地利科学计算中心 VSC-5（维也纳）",
+    "operator": "Austrian Scientific Computing (ASC，原 Vienna Scientific Cluster)",
+    "country": "奥地利",
+    "countryCode": "AT",
+    "region": "europe",
+    "city": "维也纳（TU Wien / 奥地利高校联合体）",
+    "lat": 48.199,
+    "lng": 16.37,
+    "status": "operating",
+    "scale": {
+      "headline": "总峰值 4.30 PFLOPS；98,560 CPU 核 + 120 张 NVIDIA A100",
+      "value": 4.3,
+      "unit": "PFLOPS",
+      "note": "ASC 官方 VSC-5 页面给出 CPU 分区 Rmax 2.31 PFlop/s、Rpeak 3.13 PFlop/s，GPU 分区 1.17 PFlop/s，合计峰值 4.30 PFlop/s；1,540 颗 AMD EPYC Milan（98,560 核）与 60 台双 A100 节点，2022 年 6 月 TOP500 第 301 名。"
+    },
+    "area": "奥地利高校联合超算中心，ASC Research Center 依托 TU Wien 运行；采用 50°C 直接热水冷却与余热回收",
+    "completion": "2022 年建成，2023 年 1 月起常规用户运行",
+    "partners": ["TU Wien", "Universität Wien", "TU Graz", "Johannes Kepler Universität Linz", "Megware"],
+    "summary": "奥地利最快的超级计算机之一（现由 Austrian Scientific Computing 运营），总峰值 4.30 PFLOPS，服务奥地利七所高校与科研用户的 HPC/AI 计算，并以热水直接冷却实现高能效。",
+    "details": [
+      "VSC-5 由 Megware 交付：710 台双路 AMD EPYC 7713 CPU 节点 + 60 台各配 2 张 NVIDIA A100 40GB 的 GPU 节点，Mellanox HDR 200 Gbit/s InfiniBand 互联。",
+      "GPU 分区 60 节点共 120 张 A100，CPU 分区 90,880 核、GPU 分区 7,680 核，合计 98,560 核。",
+      "系统主要部件采用最高 50°C 的 ColdCon 直接热水冷却，可全年自然冷却并将余热回用于供热基础设施。"
+    ],
+    "sources": [
+      {
+        "title": "VSC-5 — Austrian Scientific Computing",
+        "publisher": "ASC (vsc.ac.at)",
+        "date": "2026-01-01",
+        "url": "https://vsc.ac.at/systems/vsc-5"
+      },
+      {
+        "title": "Welcome to ASC – Austrian Scientific Computing",
+        "publisher": "ASC (vsc.ac.at)",
+        "date": "2026-01-01",
+        "url": "https://vsc.ac.at/home/"
+      },
+      {
+        "title": "VSC-5 in TOP500 (Rank 301, June 2022)",
+        "publisher": "TOP500",
+        "date": "2022-06-01",
+        "url": "https://www.top500.org/system/180056/"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "eu-grnet-aris-athens",
+    "name": "GRNET ARIS Supercomputer",
+    "nameZh": "GRNET ARIS 希腊国家超算（雅典）",
+    "operator": "GRNET S.A.（希腊国家研究与技术基础设施公司）",
+    "country": "希腊",
+    "countryCode": "GR",
+    "region": "europe",
+    "city": "雅典（Athens）",
+    "lat": 37.98,
+    "lng": 23.73,
+    "status": "operating",
+    "scale": {
+      "headline": "67 计算节点、12 张 NVIDIA A100 80GB、2.7 PB GPFS 存储",
+      "value": 12,
+      "unit": "accelerators",
+      "note": "GRNET 官方 ARIS 硬件文档确认 67 个计算节点（48 瘦节点、16 胖节点、3 台各 4×A100 80GB 的 GPU 节点）、NVIDIA InfiniBand HDR 100 Gbps 与 2.7 PB IBM GPFS；早期 EuroCC 资料给出约 535 TFlops 峰值，故 scale 采用确切的 12 张 A100 加速器。"
+    },
+    "area": "希腊雅典，GRNET 国家超算设施；Rocky Linux 9 + SLURM，2.7 PB GPFS",
+    "completion": "已投运并持续分配机时（2026-11 仍开放第 21 批生产计算申请）",
+    "partners": ["GRNET S.A.", "EuroHPC / EuroCC Greece", "希腊研究与学术界用户"],
+    "summary": "希腊国家级高性能计算系统，由 GRNET 在雅典部署运营，67 个计算节点含 12 张 NVIDIA A100 80GB GPU，通过 InfiniBand HDR 与 2.7 PB 并行文件系统服务科研与 AI 计算。",
+    "details": [
+      "官方硬件文档明确 ARIS 部署于雅典，48 台 Dell PowerEdge R6525 瘦节点（双路 AMD EPYC 7763、512 GB），理论峰值 240.87 TFlops。",
+      "3 台 Dell PowerEdge XE8545 GPU 节点各配 4 张 NVIDIA Ampere A100 80GB，GPU 分区理论峰值 249.05 TFlops；16 台胖节点峰值 80.29 TFlops。",
+      "GRNET 2026 年 11 月仍发布第 21 批生产计算资源申请通告，系统处于稳定运行状态。"
+    ],
+    "sources": [
+      {
+        "title": "Hardware Overview — ARIS Documentation",
+        "publisher": "GRNET ARIS",
+        "date": "2026-01-01",
+        "url": "https://doc25.aris.grnet.gr/system/hardware/"
+      },
+      {
+        "title": "21st Call for Proposals for Production Projects",
+        "publisher": "GRNET / HPC Greece",
+        "date": "2026-11-20",
+        "url": "https://www.hpc.grnet.gr/en/21st-call-for-proposals-for-production-projects/"
+      },
+      {
+        "title": "EuroCC Greece — National Competence Centre overview",
+        "publisher": "Demokritos / EuroCC",
+        "date": "2022-09-01",
+        "url": "https://mssg.ipta.demokritos.gr/tng4hpc4ind/wp-content/uploads/2022/09/EuroCC_mod3.2.x_GREECE.pdf"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "af-raxiog-ug1-namanve",
+    "name": "Raxio Uganda UG1 Data Centre",
+    "nameZh": "Raxio 乌干达 UG1 数据中心（纳曼韦）",
+    "operator": "Raxio Group",
+    "country": "乌干达",
+    "countryCode": "UG",
+    "region": "africa",
+    "city": "纳曼韦（Namanve，坎帕拉近郊）",
+    "lat": 0.35,
+    "lng": 32.65,
+    "status": "operating",
+    "scale": {
+      "headline": "1.5 MW IT 电力、400 机架（Tier III）",
+      "value": 1.5,
+      "unit": "MW",
+      "note": "Raxio 官网给出 1.5 MW IT 电力、400 机架与 1,000 m² 白空间；乌干达 ICT 部《AI 就绪评估报告》同样记录 1.5 MW IT 负载、400 机架、Tier III，口径一致。"
+    },
+    "area": "乌干达纳曼韦工业园区（距坎帕拉 CBD 约 15 km），2,000 m² 白空间与 33 kV 双路供电",
+    "completion": "2018 年公布，2021 年正式投运；2026 年承接 Equity Bank Uganda 迁移",
+    "partners": ["Raxio Group", "Equity Bank Uganda", "乌干达通信与 ICT 部"],
+    "summary": "乌干达首座符合 Tier III 标准的运营商中立数据中心，1.5 MW IT 容量、400 机架，由泛非数据中心运营商 Raxio 建设，为乌干达政企金融与本地 AI 云提供托管底座。",
+    "details": [
+      "官网列明 2N 冗余供电与制冷、33 kV 接入、48 小时燃油储备和 54U 高密度机柜。",
+      "2018 年 7 月 Raxio 发布乌干达首个 Tier III 运营商中立设施公告，DCD 2026 年 3 月报道 Equity Bank Uganda 已将数据中心业务迁移至该设施。",
+      "乌干达政府《AI 就绪评估报告》将该中心列为国家数字基础设施与 AI 承载能力的关键节点。"
+    ],
+    "sources": [
+      {
+        "title": "Uganda — Raxio Data Centres",
+        "publisher": "Raxio Group",
+        "date": "2026-01-01",
+        "url": "https://www.raxiogroup.com/data-centres/uganda/"
+      },
+      {
+        "title": "Raxio Press Release — Uganda's First Tier III Carrier Neutral Data Centre",
+        "publisher": "Raxio Uganda",
+        "date": "2018-07-23",
+        "url": "https://www.raxio.co.ug/wp-content/uploads/2018/07/Raxio-Press-Release-20180723.pdf"
+      },
+      {
+        "title": "Uganda Artificial Intelligence Readiness Assessment Report",
+        "publisher": "乌干达信息与通信技术部（MoICT）",
+        "date": "2025-01-01",
+        "url": "https://ict.go.ug/site/documents/uganda-artificial-intelligence-readiness-assessment-report.pdf"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "af-raxiog-et1-addis-ababa",
+    "name": "Raxio Ethiopia ET1 Data Centre",
+    "nameZh": "Raxio 埃塞俄比亚 ET1 数据中心（亚的斯亚贝巴）",
+    "operator": "Raxio Group",
+    "country": "埃塞俄比亚",
+    "countryCode": "ET",
+    "region": "africa",
+    "city": "亚的斯亚贝巴（Addis Ababa ICT Park）",
+    "lat": 9.02,
+    "lng": 38.76,
+    "status": "operating",
+    "scale": {
+      "headline": "3 MW IT 电力，最多 800 机架（Tier III）",
+      "value": 3,
+      "unit": "MW",
+      "note": "Raxio 官网直接披露 ET1 最高 800 机架、3 MW IT 电力、2,000 m² 白空间与 33 kV N+N 双路供电，为埃塞俄比亚首座运营商中立 Tier III 设施。"
+    },
+    "area": "亚的斯亚贝巴 ICT 园区，距博莱国际机场约 30 分钟车程",
+    "completion": "已建成投运（园区内设 Ethio Telecom PoP 接入点）",
+    "partners": ["Raxio Group", "Ethio Telecom", "埃塞俄比亚 ICT 园区"],
+    "summary": "埃塞俄比亚首座运营商中立 Tier III 数据中心，3 MW IT 容量与 800 机架规模，位于亚的斯亚贝巴 ICT 园区，为东非内陆国家提供云、金融与 AI 算力托管。",
+    "details": [
+      "官网写明 2N 冗余架构、48 小时燃油储备、33 kV N+N 供电，机房白空间 2,000 m²。",
+      "设施内设 Ethio Telecom 接入点（PoP），便于本地与国家骨干网、云服务商互联。",
+      "同期 Ethio Telecom 也在推进新的 Telecloud 与超大规模数据中心合作（如 2026 年 11 月与山东高速的洽谈），ET1 是当前可核实的已运营枢纽。"
+    ],
+    "sources": [
+      {
+        "title": "Ethiopia — Raxio Data Centres",
+        "publisher": "Raxio Group",
+        "date": "2026-01-01",
+        "url": "https://www.raxiogroup.com/data-centres/ethiopia/"
+      },
+      {
+        "title": "Telecloud CSA STAR Certificate — Ethio Telecom",
+        "publisher": "Ethio Telecom",
+        "date": "2024-12-01",
+        "url": "https://www.ethiotelecom.et/wp-content/uploads/2024/12/Telecloud-CSA-Final-Certificate.pdf"
+      },
+      {
+        "title": "Ethio Telecom looks to develop hyperscale data center in Ethiopia",
+        "publisher": "SDxCentral",
+        "date": "2026-11-18",
+        "url": "https://www.sdxcentral.com/news/ethio-telecom-looks-to-develop-hyperscale-data-center-in-ethiopia/"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "af-wingu-dar-es-salaam",
+    "name": "Wingu Africa Dar es Salaam Data Centre (Phase 2)",
+    "nameZh": "Wingu Africa 达累斯萨拉姆数据中心（二期）",
+    "operator": "Wingu Africa",
+    "country": "坦桑尼亚",
+    "countryCode": "TZ",
+    "region": "africa",
+    "city": "达累斯萨拉姆（Dar es Salaam）",
+    "lat": -6.79,
+    "lng": 39.21,
+    "status": "operating",
+    "scale": {
+      "headline": "110 机架（含高密度机柜）；二期投资约 5,000 万美元",
+      "value": 110,
+      "unit": "机柜",
+      "note": "坦桑尼亚联合国《国家 AI 就绪报告》记录 Wingu 二期 2025 年 3 月上线、投资 5,000 万美元、按 Tier III 设计、共 110 机架（含高密度）；MW 数未公开，故以机柜数计。"
+    },
+    "area": "坦桑尼亚达累斯萨拉姆；二期新增两间 Meet-Me-Room 与生物识别安防、冗余 UPS",
+    "completion": "一期 2022 年投运；二期 2025-03-18 上线，2026-11 获 Uptime Institute Tier III 设计文档认证",
+    "partners": ["Wingu Africa", "Uptime Institute（设计认证）", "坦桑尼亚通信与 ICT 主管部门"],
+    "summary": "坦桑尼亚已运营的运营商中立数据中心，2025 年 3 月完成二期扩容，机柜功率密度翻倍并获 Tier III 设计认证，是坦桑尼亚国家 AI 就绪报告列明的核心本地算力设施。",
+    "details": [
+      "Wingu Africa 2025-03-18 官方新闻称二期使机架功率容量翻倍，新增两间 Meet-Me-Room、生物识别安防与冗余 UPS。",
+      "2026-11-03 公司宣布其坦桑尼亚二期数据中心获 Uptime Institute Tier III 设计文档认证。",
+      "联合国坦桑尼亚《国家 AI 就绪报告》将 Wingu 二期列为本地托管与 AI 基础设施关键资产（5,000 万美元投资、110 机架）。"
+    ],
+    "sources": [
+      {
+        "title": "Wingu unveils next-generation carrier-neutral data centre expansion",
+        "publisher": "Wingu Africa",
+        "date": "2025-03-18",
+        "url": "https://www.wingu.africa/latest-news/wingu-unveils-next-generation-carrier-neutral-data-centre-expansion"
+      },
+      {
+        "title": "Wingu Africa achieves Uptime Institute Tier III Certification of Design Documents for Tanzania Phase 2",
+        "publisher": "Wingu Africa",
+        "date": "2026-11-03",
+        "url": "https://www.wingu.africa/latest-news/wingu-africa-achieves-uptime-institute-tier-iii-certification-of-design-documents-for-tanzania-phase-2-data-centre"
+      },
+      {
+        "title": "Tanzania National AI Readiness Report",
+        "publisher": "United Nations Tanzania",
+        "date": "2025-07-01",
+        "url": "https://tanzania.un.org/sites/default/files/2025-07/National%20AI%20Readiness%20Report.pdf"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "af-raxiog-drc1-kinshasa",
+    "name": "Raxio DR Congo DRC1 Data Centre",
+    "nameZh": "Raxio 刚果（金）DRC1 数据中心（金沙萨）",
+    "operator": "Raxio Group",
+    "country": "刚果（金）",
+    "countryCode": "CD",
+    "region": "africa",
+    "city": "金沙萨（Kinshasa，Limete Industriel）",
+    "lat": -4.35,
+    "lng": 15.33,
+    "status": "operating",
+    "scale": {
+      "headline": "1,056 m² 机房白空间、两层 48U 机柜；Tier III（MW 未公开）",
+      "value": null,
+      "unit": "",
+      "note": "Raxio 官方页面给出 1,056 m² 白空间、两层楼与 48U 机柜、33 kV 与 2N 冗余，但未公布 IT MW 或机架总数，故数值留空以免推算。"
+    },
+    "area": "金沙萨 Limete Industriel 12ème Rue，距 Gare Centrale 约 9.4 km",
+    "completion": "已建成投运（刚果民主共和国首座运营商中立 Tier III 数据中心）",
+    "partners": ["Raxio Group", "刚果（金）数字与 ICT 主管部门"],
+    "summary": "刚果民主共和国首座运营商中立 Tier III 数据中心，位于金沙萨 Limete 工业区，1,056 m² 白空间并以 33 kV 双路电源与 2N 冗余支撑中非地区云与政企托管需求。",
+    "details": [
+      "官网标注 33 kV 供电、2N 冗余供电/制冷与 48 小时燃油储备，机房分两层布置 48U 标准机柜。",
+      "选址距金沙萨中央车站约 9.4 km，定位服务刚果（金）及中非周边国家的运营商、银行与云服务商。",
+      "与 Raxio 在乌干达、埃塞俄比亚、坦桑尼亚的站点共同构成覆盖东非与中非的泛非托管网络。"
+    ],
+    "sources": [
+      {
+        "title": "DR Congo — Raxio Data Centres",
+        "publisher": "Raxio Group",
+        "date": "2026-01-01",
+        "url": "https://www.raxiogroup.com/data-centres/dr-congo/"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "af-adc-accra",
+    "name": "Africa Data Centres Accra (ACC1)",
+    "nameZh": "Africa Data Centres 阿克拉数据中心",
+    "operator": "Africa Data Centres（Cassava Technologies 旗下）",
+    "country": "加纳",
+    "countryCode": "GH",
+    "region": "africa",
+    "city": "阿克拉（Accra CBD）",
+    "lat": 5.6,
+    "lng": -0.19,
+    "status": "planned",
+    "scale": {
+      "headline": "初期设计 10 MW，可扩容至 30 MW",
+      "value": 10,
+      "unit": "MW",
+      "note": "ADC 官方 2023 年公告称阿克拉 CBD 新地块设施按初期 10 MW 设计、按需求可扩至 30 MW；2024 年新闻与 Global DC Wiki 以 30 MW 规划口径列示，状态仍标注为 Announced/planned。"
+    },
+    "area": "加纳阿克拉中央商务区（CBD）新购地块",
+    "completion": "2023 年宣布动工计划，2024 年与 Onix 合作推进 30 MW 规划；未见投运公告",
+    "partners": ["Africa Data Centres", "Cassava Technologies", "Onix Data Centres"],
+    "summary": "泛非运营商 Africa Data Centres 在加纳阿克拉 CBD 规划的旗舰设施，初期 10 MW、可扩至 30 MW，用于补强西非除拉各斯之外的云与 AI 托管能力。",
+    "details": [
+      "ADC 官方新闻明确新设施设计初期 10 MW、可随需求扩至 30 MW，位于阿克拉 CBD 新购置地块。",
+      "2024 年 ADC 新闻页提及在阿克拉建设 30 MW 设施并与 Onix Data Centres 合作，EcoFin Agency 2024-06-11 亦报道其西非扩张。",
+      "Global DC Wiki（2026-12）与 Data Center Market Insights（2026-12）仍将该 10/30 MW 项目列为 Announced/planned，故状态取 planned。"
+    ],
+    "sources": [
+      {
+        "title": "Africa Data Centres announces that it will start construction on a new facility in Accra, Ghana",
+        "publisher": "Africa Data Centres",
+        "date": "2023-05-01",
+        "url": "https://www.africadatacentres.com/africa-data-centres-announces-that-it-will-start-construction-on-a-new-facility-in-accra-ghana/"
+      },
+      {
+        "title": "Africa Data Centres expands in West Africa with new data center in Ghana",
+        "publisher": "EcoFin Agency",
+        "date": "2024-06-11",
+        "url": "https://www.ecofinagency.com/telecom/1106-45614-africa-data-centres-expands-in-west-africa-with-new-data-center-in-ghana"
+      },
+      {
+        "title": "Africa Data Centres — Global Data Center Wiki",
+        "publisher": "Global DC Wiki",
+        "date": "2026-12-16",
+        "url": "https://www.globaldcwiki.com/operators/africa-data-centres"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "af-nplusone-cmn-casablanca",
+    "name": "N+ONE Datacenters CMN Campus Casablanca",
+    "nameZh": "N+ONE 卡萨布兰卡 CMN 数据中心园区",
+    "operator": "N+ONE Datacenters",
+    "country": "摩洛哥",
+    "countryCode": "MA",
+    "region": "africa",
+    "city": "卡萨布兰卡 / 努瓦瑟尔（Casablanca–Nouaceur）",
+    "lat": 33.39,
+    "lng": -7.59,
+    "status": "operating",
+    "scale": {
+      "headline": "一期 4 MW 关键 IT 负载，扩至 8 MW；Oracle 云区域落地",
+      "value": 4,
+      "unit": "MW",
+      "note": "业主工程师 Ubik 文件记录 CMN 超大规模 Tier III 设施一期 4 MW 关键 IT 负载（15–17 kW/机架，含 STT 可扩至 8 MW），一期 2025 年 12 月投入服务；DCD 报道 Oracle 卡萨布兰卡云区域由 N+One 承载、合计 4.5 MW IT。"
+    },
+    "area": "摩洛哥努瓦瑟尔与塞塔特两地共 6 栋数据机房，约 4,000 m² 白空间",
+    "completion": "一期 2025 年 12 月投运；2026 年 4 月 Oracle 卡萨布兰卡云区域上线",
+    "partners": ["N+ONE Datacenters", "Oracle", "Ubik（业主工程师）"],
+    "summary": "摩洛哥规模最大的 hyperscale 托管园区，一期 4 MW（可扩至 8 MW）Tier III，2026 年 4 月承接 Oracle 卡萨布兰卡公有云区域，是北非与欧洲、西非之间的关键算力枢纽。",
+    "details": [
+      "N+ONE 官网称在摩洛哥与西非运营 2 个园区、6 座数据中心，新增 8 MW 关键 IT 负载与 4,000 m² 白空间。",
+      "Ubik 的 2024–2026 项目资料显示 CMN 设施按 15–17 kW/机架设计，一期 4 MW，结合 STT 方案可提升到 8 MW。",
+      "DCD 2026-04-10 报道 Oracle 在卡萨布兰卡启用云区域，由 N+One 托管，覆盖努瓦瑟尔与塞塔特共 6 栋机房、约 4.5 MW IT 容量。"
+    ],
+    "sources": [
+      {
+        "title": "Morocco Data Center — N+ONE Datacenters",
+        "publisher": "N+ONE Datacenters",
+        "date": "2026-01-01",
+        "url": "https://nplusone.africa/morocco-datacenter/"
+      },
+      {
+        "title": "CMN — Owner's Engineer Project Reference",
+        "publisher": "Ubik",
+        "date": "2026-01-01",
+        "url": "https://ubik.ae/projects/n-plus-one"
+      },
+      {
+        "title": "Oracle launches cloud region in Casablanca, Morocco",
+        "publisher": "Data Center Dynamics",
+        "date": "2026-04-10",
+        "url": "https://www.datacenterdynamics.com/en/news/oracle-launches-cloud-region-in-casablanca-morocco/"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "af-mt-rose-belle",
+    "name": "Mauritius Telecom Rose Belle Data Centre",
+    "nameZh": "毛里求斯电信玫瑰贝勒 Tier IV 数据中心",
+    "operator": "Mauritius Telecom",
+    "country": "毛里求斯",
+    "countryCode": "MU",
+    "region": "africa",
+    "city": "玫瑰贝勒（Rose Belle）",
+    "lat": -20.43,
+    "lng": 57.6,
+    "status": "operating",
+    "scale": {
+      "headline": "Tier IV 设计，约 1,500 m²、400+ 机架、3 MW",
+      "value": 3,
+      "unit": "MW",
+      "note": "毛里求斯电信官网确认 Rose Belle 为 Tier IV 数据中心并承载 my.t Cloud / myt AI Cloud；第三方行业资料 ICD3S 给出 1,500 m²、400+ 机架与 3 MW，作为规模参考（官方未公开 MW）。"
+    },
+    "area": "毛里求斯玫瑰贝勒；另有政府在线中心（GOC）位于 Ebène，承担国家政务数据托管",
+    "completion": "已投运；2025-12 毛里求斯政府宣布将公民数据存放于 MT Rose Belle 数据中心",
+    "partners": ["Mauritius Telecom", "毛里求斯政府（数字技术部）", "my.t Cloud / myt AI Cloud"],
+    "summary": "毛里求斯国家级 Tier IV 数据中心，承载 my.t Cloud 与本地 AI 云（myt AI Cloud），2025 年 12 月起被毛里求斯政府指定为公民数据境内安全托管设施，是印度洋区域重要算力节点。",
+    "details": [
+      "毛里求斯政府 2025-12-29 公告称政府数据将托管于 MT 位于 Rose Belle 的数据中心，与 Ebène 的 Government Online Centre 共同保障数据主权。",
+      "Mauritius Telecom 官网 AI 计划页面称 myt AI Cloud 运行于 Rose Belle Tier IV 数据中心，配备本地 GPU 资源。",
+      "公司 my.t Cloud 发布资料确认 Rose Belle Tier IV 设施，行业资料记录 1,500 m²、400+ 机架、约 3 MW 的设施规模。"
+    ],
+    "sources": [
+      {
+        "title": "Government to keep citizens' data in a secure environment, says Minister Ramtohul",
+        "publisher": "Government of Mauritius",
+        "date": "2025-12-29",
+        "url": "https://govmu.org/EN/newsgov/SitePages/Government-to-keep-citizens%E2%80%99-data-in-a-secure-environment,-says-Minister-Ramtohul.aspx"
+      },
+      {
+        "title": "AI Initiatives — myt AI Cloud",
+        "publisher": "Mauritius Telecom",
+        "date": "2026-01-01",
+        "url": "https://www.telecom.mu/ai-initiatives"
+      },
+      {
+        "title": "Launch of my.t Cloud — Press Release",
+        "publisher": "Mauritius Telecom",
+        "date": "2022-01-01",
+        "url": "https://www.telecom.mu/mediacentre/pdf/Press-release-launch-of-my.t-Cloud.pdf"
+      }
+    ],
+    "verifiedAt": "2026-12-30"
+  }
+]

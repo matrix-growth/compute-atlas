@@ -1,0 +1,154 @@
+{
+  "us-council-bluffs-google": {
+    "partners": ["MidAmerican Energy（风电购电协议，最高 407 MW 风电供电）"],
+    "extraSources": [
+      {
+        "title": "Google and MidAmerican Energy Company Announce Renewable Energy Agreement",
+        "publisher": "Berkshire Hathaway Energy",
+        "date": "2014-04-22",
+        "url": "https://www.brkenergy.com/news/google-and-midamerican-energy-company-announce-renewable-energy-agreement-in-iowa"
+      }
+    ]
+  },
+  "us-mount-pleasant-fairwater": {
+    "partners": ["OpenAI（AI 算力主要使用方，据 Epoch AI 分析）", "NVIDIA（AI GPU 供应，Epoch AI 估算 B200 系列）"],
+    "extraSources": []
+  },
+  "ie-dublin-aws": {
+    "partners": ["ESB（爱尔兰电力供应局，场内 220 kV GIS 变电站业主）", "EirGrid（爱尔兰输电网运营商，220 kV 并网接入）"],
+    "extraSources": [
+      {
+        "title": "Amazon (AWS) Cruiserath: grid and connection works",
+        "publisher": "StackPath",
+        "date": "2026-06-29",
+        "url": "https://stackpath.ie/needs/grid-and-connection-works/amazon-aws-cruiserath"
+      }
+    ]
+  },
+  "fi-hamina-google": {
+    "partners": ["Haminan Energia（当地供热公司，回收本站余热进入区域供热管网）", "CapMan Infra（Haminan Energia 投资方，支持余热回收热泵项目建设）"],
+    "extraSources": [
+      {
+        "title": "CapMan Infra’s portfolio company Haminan Energia advances local energy transition through a new heat recovery facility",
+        "publisher": "CapMan",
+        "date": "2026-05-18",
+        "url": "https://capman.com/stories/capman-infras-portfolio-company-haminan-energia-new-heat-recovery-facility/"
+      }
+    ]
+  },
+  "se-lulea-meta": {
+    "partners": [
+      "Luleå Energi Elnät（当地配电运营商，建设 Notviken 至 Porsön 园区 130 kV 专用供电线路）",
+      "Vattenfall（北欧电网整合、平衡与供电服务）",
+      "Luxcara（德国风电开发商，挪威 Bjerkreim 294 MW 风电集群 15 年 PPA 供应 Luleå 等北欧站点）"
+    ],
+    "extraSources": [
+      {
+        "title": "Meta: Lulea Campus Data Center Campus",
+        "publisher": "Baxtel",
+        "date": "2026-12-30",
+        "url": "https://baxtel.com/campus/meta-lulea-campus"
+      },
+      {
+        "title": "Facebook signs for 294MW of wind power in Norway",
+        "publisher": "DataCenterDynamics",
+        "date": "2018-05-24",
+        "url": "https://www.datacenterdynamics.com/en/news/facebook-signs-for-294mw-of-wind-power-in-norway/"
+      }
+    ]
+  },
+  "sa-riyadh-humain": {
+    "partners": ["NVIDIA（国家级 AI 数据中心芯片合作，规划五年内最多 500 MW、数十万块 GPU）", "AMD（MI355X GPU 系统供应）"],
+    "extraSources": [
+      {
+        "title": "Saudi Arabia's Humain: AI data centres, power, money and chips",
+        "publisher": "Safeguard",
+        "date": "2026-10-19",
+        "url": "https://safeguard.sh/resources/blog/saudi-arabia-humain-vision-2030-ai-data-centres-power-and-chips"
+      }
+    ]
+  },
+  "cn-ulanqab-alibaba": {
+    "partners": ["察哈尔高新技术开发区平台公司（影视算力与算力供给战略合作签约）"],
+    "extraSources": [
+      {
+        "title": "乌兰察布算力产业集群提速，跨区域协同模式落地",
+        "publisher": "澎湃新闻（搜狐转载）",
+        "date": "2026-12-28",
+        "url": "https://www.sohu.com/a/1120979903_260616"
+      }
+    ]
+  },
+  "cn-huailai-chindata": {
+    "partners": ["字节跳动（核心算力客户，招股书披露占秦淮数据营收 81.6%）", "美团（怀来园区 SST 直流供电项目应用方）", "台达电子（SST 直流供电技术方案）", "东阳光（SST 联合方案及秦淮数据收购牵头方）"],
+    "extraSources": [
+      {
+        "title": "字节跳动的800V还在招标，美团就要先用上SST直流供电了",
+        "publisher": "中国IDC圈",
+        "date": "2026-01-29",
+        "url": "https://news.idcquan.com/news/206287.shtml"
+      },
+      {
+        "title": "284亿，中国最贵数据中心卖了",
+        "publisher": "36氪",
+        "date": "2025-09-17",
+        "url": "https://36kr.com/p/3470192301938055"
+      }
+    ]
+  },
+  "cn-guian-huawei": {
+    "partners": ["南方电网贵州电网公司贵安供电局（专用电网供电保障、贵安电算协同产业联盟理事长单位）"],
+    "extraSources": [
+      {
+        "title": "贵州电网贵安供电局联合集群企业打造国内首家电算协同产业联盟",
+        "publisher": "中国南方电网 / 南方电网报",
+        "date": "2025-12-16",
+        "url": "https://www.csg.cn/xwzx/2025/2025yxcz/202512/t20251216_351757.html"
+      }
+    ]
+  },
+  "cn-shenzhen-pengcheng": {
+    "partners": ["华为（昇腾 384 超节点国产算力底座）"],
+    "extraSources": [
+      {
+        "title": "“鹏城云脑Ⅲ”10000P 国产算力装置上线试运行",
+        "publisher": "宝安日报 / 深圳新闻网",
+        "date": "2026-10-19",
+        "url": "https://iguangming.sznews.com/content/2026-10/19/content_32195052.htm"
+      }
+    ]
+  },
+  "vn-hcmc-viettel": {
+    "partners": ["NVIDIA（GPU 芯片供应，Viettel Cloud AI-Native 采用 NVIDIA H200 / B200 / B300）"],
+    "extraSources": [
+      {
+        "title": "Viettel giới thiệu hạ tầng AI tại Triển lãm Quốc phòng quốc tế",
+        "publisher": "Tiền Phong",
+        "date": "2026-12-11",
+        "url": "https://tienphong.vn/viettel-gioi-thieu-ha-tang-ai-tai-trien-lam-quoc-phong-quoc-te-post1902081.tpo"
+      }
+    ]
+  },
+  "in-panvel-yotta": {
+    "partners": ["NVIDIA（Blackwell Ultra GPU 及 DGX Cloud 战略合作，含 Navi Mumbai 园区扩容）", "Hiranandani Group（集团母体 / 园区开发）"],
+    "extraSources": [
+      {
+        "title": "Yotta to Deploy One of Asia’s Largest NVIDIA Blackwell Ultra GPUs",
+        "publisher": "Yotta Data Services（官方新闻稿）",
+        "date": "2026-02-18",
+        "url": "https://yotta.com/press-releases/yotta-to-deploy-20000-nvidia-blackwell-ultra-gpus/"
+      }
+    ]
+  },
+  "au-sydney-airtrunk": {
+    "partners": ["Blackstone（黑石集团，2024 年底牵头财团收购 AirTrunk 多数股权）"],
+    "extraSources": [
+      {
+        "title": "Riding the AI wave: Australia’s booming data centre investment opportunity",
+        "publisher": "DLA Piper",
+        "date": "2025-03-31",
+        "url": "https://www.dlapiper.com/en-gl/insights/publications/2025/03/australias-booming-data-centre-investment-opportunity"
+      }
+    ]
+  }
+}

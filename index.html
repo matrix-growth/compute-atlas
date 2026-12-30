@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#05090b" />
+    <meta
+      name="description"
+      content="算力星图 Compute Atlas：一只可旋转的夜光地球，收录全球 __NODE_COUNT__ 个算力中心、AI 数据中心与超算设施的公开档案——规模、归属、状态、合作方、面积、投运时间与信息来源。"
+    />
+    <meta property="og:title" content="算力星图 Compute Atlas" />
+    <meta property="og:description" content="从阿比林到乌兰察布，追踪正在被算力重新绘制的世界。" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>算力星图 Compute Atlas — 全球算力中心地球看板</title>
+  </head>
+  <body>
+    <svg class="svg-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="m20.2 20.2-3.6-3.6" /></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13" /></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><path d="M8.5 6.5h11M8.5 12h11M8.5 17.5h11" /><circle cx="4" cy="6.5" r="1" fill="currentColor" stroke="none" /><circle cx="4" cy="12" r="1" fill="currentColor" stroke="none" /><circle cx="4" cy="17.5" r="1" fill="currentColor" stroke="none" /></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 10.5v6" /><circle cx="12" cy="7.4" r="1" fill="currentColor" stroke="none" /></symbol>
+      <symbol id="i-orbit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.3" /><ellipse cx="12" cy="12" rx="9.2" ry="4.1" transform="rotate(-28 12 12)" /><circle cx="19.3" cy="7.4" r="1.4" fill="currentColor" stroke="none" /></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><path d="M3.5 12h17M12 3.5c3.1 2.5 3.1 14.5 0 17M12 3.5c-3.1 2.5-3.1 14.5 0 17" /></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8.2 8.2M10 6.5H6.5v11h11V14" /></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.2s6.8-6 6.8-11.2A6.8 6.8 0 0 0 5.2 10C5.2 15.2 12 21.2 12 21.2Z" /><circle cx="12" cy="9.8" r="2.3" /></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5" /></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6.5 9.5 5.5 5.5 5.5-5.5" /></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 6.8" /></symbol>
+    </svg>
+
+    <div id="app" class="app is-loading">
+      <div class="ambient" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="算力星图首页">
+          <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="12.5" />
+            <ellipse cx="20" cy="20" rx="5.2" ry="12.5" />
+            <path d="M7.5 20h25" />
+            <ellipse cx="20" cy="20" rx="16" ry="6.6" transform="rotate(-28 20 20)" class="brand__orbit" />
+            <circle cx="31.2" cy="11.5" r="2.6" class="brand__dot" />
+          </svg>
+          <span class="brand__text">
+            <span class="brand__name">算力星图</span>
+            <span class="brand__sub">Compute Atlas</span>
+          </span>
+        </a>
+        <div class="topbar__right">
+          <span class="topbar__meta" id="topbar-meta">公开资料持续校订 · 2026.12</span>
+          <button class="button-ghost" id="directory-btn" type="button" aria-haspopup="dialog" aria-controls="directory" aria-expanded="false">
+            <svg class="icon" aria-hidden="true"><use href="#i-list"></use></svg>
+            <span>节点目录</span>
+            <span class="button-ghost__count" id="directory-count">__NODE_COUNT__</span>
+          </button>
+          <button class="icon-btn" id="about-btn" type="button" aria-label="关于数据与项目" aria-haspopup="dialog" aria-controls="about-modal" aria-expanded="false">
+            <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="hero" id="hero">
+        <p class="hero__kicker">全球算力基础设施观察</p>
+        <h1 class="hero__title">
+          <span>算力</span><span>星图</span>
+        </h1>
+        <p class="hero__latin" aria-hidden="true">Compute Atlas</p>
+        <p class="hero__lead">从阿比林到乌兰察布，一张正在被算力重新绘制的世界地图。</p>
+        <dl class="stats" id="stats" aria-label="收录概况">
+          <div class="stat"><dt class="stat__label">收录节点</dt><dd class="stat__num" id="stat-total">—</dd></div>
+          <div class="stat"><dt class="stat__label">国家与地区</dt><dd class="stat__num" id="stat-countries">—</dd></div>
+          <div class="stat"><dt class="stat__label">运营中</dt><dd class="stat__num stat__num--accent" id="stat-operating">—</dd></div>
+        </dl>
+      </main>
+
+      <section
+        id="stage"
+        class="stage"
+        tabindex="0"
+        role="group"
+        aria-roledescription="交互式三维地球"
+        aria-label="全球算力中心地球。拖动旋转，滚轮或加减键缩放，方向键旋转，Home 回到全球视角。"
+      >
+        <canvas id="globe-canvas" aria-hidden="true"></canvas>
+        <div id="marker-layer" class="marker-layer"></div>
+        <div class="globe-loader" id="globe-loader" role="status" aria-live="polite">
+          <span class="globe-loader__ring" aria-hidden="true"></span>
+          <span>正在标定地球与光点</span>
+        </div>
+        <div class="globe-fallback" id="globe-fallback" hidden>
+          <span class="globe-fallback__mark" aria-hidden="true"></span>
+          <strong>三维地球没能在这台设备上点亮</strong>
+          <p>当前浏览器没有可用的 WebGL。全部算力档案仍可在节点目录中浏览、筛选和打开。</p>
+          <button class="button-ghost" id="fallback-directory" type="button">打开节点目录</button>
+        </div>
+      </section>
+
+      <div class="hero-controls" id="hero-controls">
+        <div class="filter-chips" id="quick-filters" role="group" aria-label="按建设状态筛选节点"></div>
+        <p class="hero-controls__hint">
+          <span class="hint-desktop">拖动旋转 · 滚轮缩放 · 点击光点打开档案</span>
+          <span class="hint-mobile">拖动地球 · 双指缩放 · 轻触光点</span>
+        </p>
+      </div>
+
+      <div class="scene-tools" aria-label="地球视图工具">
+        <div class="zoom-cluster">
+          <button type="button" id="zoom-in" aria-label="放大地球"><span aria-hidden="true">+</span></button>
+          <button type="button" id="zoom-out" aria-label="缩小地球"><span aria-hidden="true">−</span></button>
+        </div>
+        <button class="tool-btn" id="rotate-btn" type="button" aria-label="自动旋转" aria-pressed="true">
+          <svg class="icon" aria-hidden="true"><use href="#i-orbit"></use></svg>
+        </button>
+        <button class="tool-btn" id="reset-btn" type="button" aria-label="回到全球视角">
+          <svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg>
+        </button>
+      </div>
+
+      <div class="readout" aria-hidden="true">
+        <span class="readout__coords" id="readout-coords">21.0°N / 57.0°E</span>
+        <span class="readout__label">当前视线 · <span id="build-stamp">静态构建</span></span>
+      </div>
+
+      <svg class="connector" id="connector" aria-hidden="true" focusable="false">
+        <line id="connector-line" x1="0" y1="0" x2="0" y2="0" />
+        <circle id="connector-dot" cx="0" cy="0" r="3.5" />
+      </svg>
+
+      <div class="peek" id="peek" role="tooltip" hidden>
+        <span class="peek__status" id="peek-status"></span>
+        <strong class="peek__name" id="peek-name"></strong>
+        <span class="peek__loc" id="peek-loc"></span>
+        <span class="peek__foot"><span id="peek-metric"></span><span class="peek__cta">点击展开档案</span></span>
+      </div>
+
+      <aside class="detail-card" id="detail-card" role="dialog" aria-modal="false" aria-labelledby="detail-title" hidden>
+        <header class="detail-card__head">
+          <div class="catalog"><span>ATLAS / <b id="detail-catalog">01</b></span><span class="status-pill" id="detail-status"></span></div>
+          <button class="icon-btn icon-btn--small" id="detail-close" type="button" aria-label="关闭介绍卡片">
+            <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+          </button>
+        </header>
+        <div class="detail-card__scroll" id="detail-scroll" tabindex="-1"></div>
+      </aside>
+
+      <div class="scrim" id="scrim" aria-hidden="true"></div>
+
+      <aside class="drawer" id="directory" role="dialog" aria-modal="true" aria-labelledby="directory-title" hidden>
+        <header class="drawer__head">
+          <div>
+            <h2 class="drawer__title" id="directory-title">节点目录</h2>
+            <p class="drawer__sub" id="directory-sub">__NODE_COUNT__ 个算力中心 · __COUNTRY_COUNT__ 个国家与地区</p>
+          </div>
+          <button class="icon-btn icon-btn--small" id="directory-close" type="button" aria-label="关闭节点目录">
+            <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+          </button>
+        </header>
+        <div class="drawer__controls">
+          <label class="search-box" for="directory-search">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+            <input id="directory-search" type="search" placeholder="搜索名称、城市、机构或国家" autocomplete="off" spellcheck="false" aria-label="搜索节点" />
+            <button class="search-box__clear" id="search-clear" type="button" aria-label="清空搜索" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+            </button>
+          </label>
+          <div class="drawer__filters">
+            <div class="filter-chips filter-chips--compact" id="drawer-status" role="group" aria-label="按建设状态筛选"></div>
+            <label class="select-box" for="region-filter">
+              <span class="sr-only">按地区筛选</span>
+              <select id="region-filter" aria-label="按地区筛选"></select>
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </label>
+          </div>
+          <div class="drawer__summary">
+            <span id="directory-result">共 __NODE_COUNT__ 个节点</span>
+            <button class="text-btn" id="filter-reset" type="button" hidden>清空筛选</button>
+          </div>
+        </div>
+        <div class="drawer__list" id="directory-list"></div>
+        <div class="drawer__empty" id="directory-empty" hidden>
+          <span class="drawer__empty-mark" aria-hidden="true"></span>
+          <strong>没有匹配的算力节点</strong>
+          <p>换一个关键词，或清空状态与地区筛选后再试。</p>
+          <button class="button-ghost" id="empty-reset" type="button">清空筛选</button>
+        </div>
+      </aside>
+
+      <div class="modal" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-title" hidden>
+        <header class="modal__head">
+          <div>
+            <p class="modal__kicker">关于这张星图</p>
+            <h2 class="modal__title" id="about-title">算力，正在重新绘制世界。</h2>
+          </div>
+          <button class="icon-btn icon-btn--small" id="about-close" type="button" aria-label="关闭关于弹窗">
+            <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+          </button>
+        </header>
+        <div class="modal__body">
+          <p class="modal__lead">
+            「算力星图」是一份面向公众的全球算力基础设施索引。我们把散落在新闻稿、政府公告、运营商页面与行业数据库里的公开信息，整理成 __NODE_COUNT__ 张可在地球上打开的档案卡：每个光点对应一个真实的数据中心、AI 工厂或超算设施，兼顾全球数据中心走廊与各国国家级算力集群。
+          </p>
+          <div class="about-grid" id="about-grid"></div>
+
+          <section class="about-section">
+            <h3>一条信息的边界</h3>
+            <p>规模口径并不统一：有的披露 IT 负载，有的是园区供电、算力容量或加速卡数量。我们在每张卡片的「规模说明」里保留原始口径，<strong>不做跨项目的简单加总或排名</strong>。标注“第三方估算”的数字来自 Epoch AI 等公开追踪机构，不代表业主披露。</p>
+            <p>状态按公开信息整理：<strong>运营中</strong>含已分期投运的项目；<strong>在建</strong>指已动工或进入调试、但尚未商业运营；<strong>规划中</strong>指已宣布但未开工。长期未检索到投运公告的“在建”项目，在卡片中注明判断依据。</p>
+            <p>坐标定位到城市或园区附近，仅用于宏观浏览，不指向具体机房。部分“未披露”字段，是因为公开来源确实没有给出，而不是遗漏。资料核对日期为 2026 年 12 月 30 日；行业变化很快，发现偏差或更新建议时，请以卡片里的来源链接为准。</p>
+          </section>
+
+          <section class="about-section">
+            <h3>开源组件与素材</h3>
+            <ul class="credit-list">
+              <li><a href="https://threejs.org/" target="_blank" rel="noopener noreferrer">Three.js</a><span>MIT · 自绘 3D 夜光地球、节点光柱、弧线与星空</span></li>
+              <li><a href="https://github.com/observablehq/world-atlas" target="_blank" rel="noopener noreferrer">world-atlas + topojson-client</a><span>ISC · Natural Earth 1:110m 国界数据</span></li>
+              <li><a href="https://github.com/vasturiano/globe.gl" target="_blank" rel="noopener noreferrer">Globe.gl / three-globe</a><span>MIT · 曾评估的现成地球组件，本版为自绘方案</span></li>
+              <li><a href="https://vite.dev/" target="_blank" rel="noopener noreferrer">Vite</a><span>MIT · 静态构建</span></li>
+              <li><span>Manrope · Instrument Serif · IBM Plex Mono</span><span>SIL OFL 1.1 · 本地打包字体</span></li>
+              <li><a href="https://visibleearth.nasa.gov/" target="_blank" rel="noopener noreferrer">NASA Visible Earth / Black Marble</a><span>公有领域影像衍生（来自 three-globe 示例纹理）· 经裁切、调色与压缩</span></li>
+            </ul>
+          </section>
+
+          <section class="about-section">
+            <h3>这不是一张实时监控图</h3>
+            <p>没有接入任何企业的运行监测系统。地球上所有数字都来自公开披露与第三方整理，规模、状态与投运时间会随项目推进而变化。你可以把它当作理解“算力地理”的一本视觉索引，而不是投资、选址或工程决策的唯一依据。</p>
+          </section>
+        </div>
+        <footer class="modal__foot">
+          <span>算力星图 Compute Atlas · v1.0</span>
+          <button class="button-ghost" id="about-done" type="button">开始探索</button>
+        </footer>
+      </div>
+
+      <div class="grain" aria-hidden="true"></div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <noscript>
+        <div class="noscript">「算力星图」需要启用 JavaScript 才能展示三维地球；请启用后重新加载页面。</div>
+      </noscript>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

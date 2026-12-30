@@ -1,0 +1,578 @@
+{
+  "region": "emea",
+  "items": [
+    {
+      "id": "ie-dublin-aws",
+      "name": "AWS Dublin Cruiserath Data Center Campus",
+      "nameZh": "AWS 都柏林 Cruiserath 数据中心园区",
+      "operator": "Amazon Web Services（AWS）",
+      "country": "爱尔兰",
+      "countryCode": "IE",
+      "region": "europe",
+      "city": "都柏林（Mulhuddart，Cruiserath Road）",
+      "lat": 53.398,
+      "lng": -6.37,
+      "status": "planned",
+      "scale": {
+        "headline": "73 MW",
+        "value": 73,
+        "unit": "MW",
+        "note": "三栋数据中心的合计电力负载（combined power load）口径；处于获批待建阶段，IT 负载未单独披露"
+      },
+      "area": "约 65 英亩（约 0.26 km²，园区）",
+      "completion": "未披露（2025-12 获批，截至 2026-12 未见开工信息）",
+      "partners": [],
+      "summary": "AWS 在都柏林北郊 Cruiserath Road 的 65 英亩园区规划三栋数据中心，合计 73MW；2025 年 12 月获最终规划许可，尚未开工。",
+      "details": [
+        "2022 年 12 月以关联公司 Universal Developers LLC 名义提交规划申请，Fingal 议会 2023 年 9 月初批，因五项上诉被规划上诉委员会拖延，2025 年 12 月终获批准。",
+        "2026 年 6 月向爱尔兰环保署（EPA）提交工业排放许可复审申请，2026 年 11 月 EPA 要求补充电池备电等材料。"
+      ],
+      "sources": [
+        {
+          "title": "Amazon secures permission to build three data centres in North Dublin",
+          "publisher": "The Irish Times",
+          "date": "2025-12",
+          "url": "https://www.irishtimes.com/business/2025/12/26/amazon-secures-permission-to-build-three-data-centres-in-north-dublin/"
+        },
+        {
+          "title": "AWS gets greenlight for three data centers in Dublin, Ireland, again",
+          "publisher": "Datacenter Dynamics",
+          "date": "2026-01",
+          "url": "https://www.datacenterdynamics.com/en/news/aws-gets-greenlight-for-three-data-centers-in-dublin-ireland-again/"
+        },
+        {
+          "title": "AWS Secures Final Approval for Major Dublin Data Center Campus",
+          "publisher": "IDCNova",
+          "date": "2026-01",
+          "url": "https://www.idcnova.com/news/AWS-Secures-Final-Approval-for-Major-Dublin-Data-Center-Campus-4772"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "uk-bristol-isambard-ai",
+      "name": "Isambard-AI",
+      "nameZh": "英国 Isambard-AI 超级计算机",
+      "operator": "布里斯托大学 Bristol Centre for Supercomputing（BriCS），系统位于 National Composites Centre",
+      "country": "英国",
+      "countryCode": "GB",
+      "region": "europe",
+      "city": "布里斯托尔（Emersons Green）",
+      "lat": 51.5067,
+      "lng": -2.4553,
+      "status": "operating",
+      "scale": {
+        "headline": "5,448 颗 GH200（AI 算力 >21 EFLOPS）",
+        "value": 5448,
+        "unit": "accelerators",
+        "note": "加速卡口径：5,448 颗 NVIDIA GH200 Grace Hopper 超级芯片（1,362 个计算节点×4）；AI 峰值性能超过 21 exaflops，传统 HPC 约 200 petaflops，已投运"
+      },
+      "area": "未披露",
+      "completion": "2025-07 正式启用；全系统 2025 年年中投运，2025-08 起对科研用户开放",
+      "partners": [
+        "HPE",
+        "NVIDIA",
+        "UKRI"
+      ],
+      "summary": "英国最强 AI 超算，由布里斯托大学运营，部署 5,448 颗 NVIDIA GH200，AI 算力超 21 EFLOPS，2025 年 7 月启用，面向科研与产业开放。",
+      "details": [
+        "平台由 HPE 建造，采用 Cray EX 架构、直液冷与模块化数据中心设计，设计 PUE 约 1.08，配约 25PB 存储。",
+        "2025 年 11 月 TOP500 排名第 11、Green500 排名第 2；采用 100% 可再生电力。"
+      ],
+      "sources": [
+        {
+          "title": "2026: Inside Isambard-AI",
+          "publisher": "University of Bristol",
+          "date": "2026-06",
+          "url": "https://www.bristol.ac.uk/research/centres/bristol-supercomputing/articles/2026/inside-isambard-ai.html"
+        },
+        {
+          "title": "Isambard-AI, the UK's Most Powerful AI Supercomputer, Goes Live",
+          "publisher": "NVIDIA Blog",
+          "date": "2025-07",
+          "url": "https://blogs.nvidia.com/blog/isambard-ai/"
+        },
+        {
+          "title": "Written question 128826: Isambard-AI",
+          "publisher": "UK Parliament",
+          "date": "2026-04",
+          "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-21/128826"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "de-juelich-jupiter",
+      "name": "JUPITER",
+      "nameZh": "德国于利希 JUPITER 超级计算机",
+      "operator": "Forschungszentrum Jülich（Jülich Supercomputing Centre），由 EuroHPC JU 共同出资采购",
+      "country": "德国",
+      "countryCode": "DE",
+      "region": "europe",
+      "city": "于利希",
+      "lat": 50.9074,
+      "lng": 6.412,
+      "status": "operating",
+      "scale": {
+        "headline": "1 EFLOPS（HPL FP64）",
+        "value": 1000,
+        "unit": "PFLOPS",
+        "note": "2025-11 TOP500 实测 HPL 1.000 ExaFLOP/s（双精度）；Booster 模块约 24,000 颗 NVIDIA GH200，FP8 理论峰值超过 40 ExaFLOP/s"
+      },
+      "area": "未披露",
+      "completion": "2025-11 投运（TOP500 2025-11 实测 1 ExaFLOP/s）；2026 年以 JAIF AI Factory 名义向外部用户开放",
+      "partners": [
+        "EuroHPC JU",
+        "Eviden",
+        "NVIDIA"
+      ],
+      "summary": "欧洲首台达到 1 ExaFLOP/s 的超算，2025 年 11 月投运；约 2.4 万颗 GH200，FP8 峰值超 40 EFLOPS，由欧洲高性能计算联合体共同出资。",
+      "details": [
+        "在 2025 年 11 月 TOP500 中凭 1.000 ExaFLOP/s 首次进入 exascale 行列，是欧洲首台、当时全球第 4，并居 Green500 最节能 exascale 系统之列。",
+        "采用 Eviden 供货的模块化数据中心与温水冷却，余热计划接入于利希园区供暖；2026 年起以 JAIF AI Factory 名义向初创企业、中小企业与科研用户提供大模型训练算力。"
+      ],
+      "sources": [
+        {
+          "title": "Europe's First Supercomputer Reaches 1 ExaFLOP/s",
+          "publisher": "Forschungszentrum Jülich",
+          "date": "2025-11",
+          "url": "https://www.fz-juelich.de/en/news/archive/press-release/2025/europes-first-supercomputer-reaches-1-exaflop-s"
+        },
+        {
+          "title": "November 2025 TOP500 List",
+          "publisher": "TOP500",
+          "date": "2025-11",
+          "url": "https://top500.org/lists/top500/2025/11/?page=1"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "fr-bruyeres-mistral",
+      "name": "Mistral AI Training Data Center (Bruyères-le-Châtel)",
+      "nameZh": "Mistral AI 布吕耶尔勒沙泰勒训练数据中心",
+      "operator": "Mistral AI（设施由 Eclairion 持有并运营）",
+      "country": "法国",
+      "countryCode": "FR",
+      "region": "europe",
+      "city": "布吕耶尔勒沙泰勒（Bruyères-le-Châtel，Essonne）",
+      "lat": 48.594,
+      "lng": 2.191,
+      "status": "operating",
+      "scale": {
+        "headline": "44 MW",
+        "value": 44,
+        "unit": "MW",
+        "note": "供电容量（powered capacity）口径，配置 13,800 块 NVIDIA GB300；另有 Epoch AI 估算其 IT 负载约 31 MW，口径不同"
+      },
+      "area": "未披露",
+      "completion": "2026 年上半年投运；2026 年 3 月完成融资，2026 年 12 月仍在运营并计划扩容",
+      "partners": [
+        "Eclairion",
+        "NVIDIA",
+        "Digital Realty（莱叙利斯推理站点）"
+      ],
+      "summary": "Mistral AI 在巴黎以南 Bruyères-le-Châtel 建设自主训练数据中心，供电 44MW、13,800 块 GB300，2026 年投用，为其欧洲算力核心。",
+      "details": [
+        "训练站点由法国数据中心运营商 Eclairion 持有并运营，Mistral 租用并共建自有算力；2026 年 3 月 Mistral 举债 8.3 亿美元（含 2.29 亿欧元法国政府支持贷款）用于该站点与 GPU 采购。",
+        "另有位于莱叙利斯（Les Ulis）的 10MW 推理数据中心，计划 2026 年三季度开放；Mistral 目标 2027 年底欧洲总容量达 200MW。"
+      ],
+      "sources": [
+        {
+          "title": "French AI start-up Mistral raises $830m in debt for Europe data centre",
+          "publisher": "Silicon Republic",
+          "date": "2026-03",
+          "url": "https://www.siliconrepublic.com/start-ups/french-ai-start-up-mistral-raises-830m-in-debt-europe-data-centre"
+        },
+        {
+          "title": "Mistral AI secures €229m in state-backed debt funding",
+          "publisher": "Datacenter Dynamics",
+          "date": "2026-12",
+          "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/"
+        },
+        {
+          "title": "Mistral Bruyères-le-Châtel – AI Data Centers directory",
+          "publisher": "Epoch AI",
+          "date": "2026-11",
+          "url": "https://epoch.ai/data/ai-data-centers/directory/mistral-bruyeres-le-chatel"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "nl-rotterdam-volt",
+      "name": "VOLT AI Gigafactory Rotterdam",
+      "nameZh": "VOLT 鹿特丹 AI 超级工厂园区",
+      "operator": "VOLT（鹿特丹港 AI 数据中心园区开发商）",
+      "country": "荷兰",
+      "countryCode": "NL",
+      "region": "europe",
+      "city": "鹿特丹港",
+      "lat": 51.947,
+      "lng": 4.14,
+      "status": "planned",
+      "scale": {
+        "headline": "600 MW",
+        "value": 600,
+        "unit": "MW",
+        "note": "园区 IT 容量规划（6 栋建筑）口径；一期 2 栋各 100 MW，2026-10 Nebius 签意向书成为首个算力承购方，尚未开工"
+      },
+      "area": "未披露",
+      "completion": "一期 2×100 MW 目标 2026/2027 之交投运；全部 6 栋时间未披露",
+      "partners": [
+        "Nebius（首个算力承购方）"
+      ],
+      "summary": "荷兰鹿特丹港规划的 600MW AI 园区，可容纳 6 栋建筑，2026 年迎来 Nebius 作为首个算力承购方后启动融资与建设，一期 2×100MW。",
+      "details": [
+        "2026 年 10 月 Nebius 与 VOLT 签署意向书（LOI），成为园区首个大算力承购客户；园区规划 6 栋建筑、总 IT 容量 600MW。",
+        "一期 2 栋各 100MW，投资约 70 亿欧元；全部建成后总投资约 170 亿欧元。项目位于鹿特丹港，拟利用港区电力与余热；截至 2026 年 12 月尚未开工，具体地块未披露。"
+      ],
+      "sources": [
+        {
+          "title": "Nebius signs LOI with Volt for data center capacity in Rotterdam, the Netherlands",
+          "publisher": "Datacenter Dynamics",
+          "date": "2026-10",
+          "url": "https://www.datacenterdynamics.com/en/news/nebius-signs-loi-with-volt-for-data-center-capacity-in-rotterdam-the-netherlands/"
+        },
+        {
+          "title": "Volt secures Nebius for Rotterdam AI gigafactory",
+          "publisher": "ET Datacenters",
+          "date": "2026-10",
+          "url": "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/volt-secures-nebius-for-rotterdam-ai-gigafactory/134908785"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "fi-hamina-google",
+      "name": "Google Hamina Data Center",
+      "nameZh": "谷歌哈米纳数据中心",
+      "operator": "Google",
+      "country": "芬兰",
+      "countryCode": "FI",
+      "region": "europe",
+      "city": "哈米纳（Hamina）",
+      "lat": 60.535,
+      "lng": 27.155,
+      "status": "operating",
+      "scale": {
+        "headline": "未披露",
+        "value": null,
+        "unit": null,
+        "note": "站点功率/IT 负载未披露；企业投资口径：2026-09 谷歌宣布未来两年在芬兰投入约 130 亿欧元（覆盖 Hamina 扩产及全国能源与合作项目），不可视为单站点容量"
+      },
+      "area": "未披露（2026-10 另购 Hamina 56 公顷土地用于潜在扩产）",
+      "completion": "2010 年代初投运；2026-09 宣布未来两年在芬兰的新一轮投资",
+      "partners": [],
+      "summary": "谷歌在欧洲运营最久的数据中心之一，由哈米纳纸浆厂改造；2026 年 9 月谷歌宣布未来两年在芬兰追加 130 亿欧元，Hamina 为扩产主力站点。",
+      "details": [
+        "Hamina 数据中心由纸浆厂改造，2010 年代初投运，此后持续扩建。",
+        "2026 年 9 月谷歌宣布未来两年在芬兰投资约 130 亿欧元，用于数据中心、AI 基础设施、清洁能源等，被其称为在欧洲的最大单笔投资。",
+        "2026 年 10 月谷歌在 Hamina 另购 56 公顷土地（约 1070 万欧元）用于潜在扩产；同期芬兰监管机构对 Muhos、Kajaani 的前期施工提出环评要求。"
+      ],
+      "sources": [
+        {
+          "title": "Google deepens its commitment to Finland with a €13 billion investment in AI infrastructure",
+          "publisher": "Google Blog",
+          "date": "2026-09",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-ai-commitment-to-finland/"
+        },
+        {
+          "title": "Google buys 56 hectares in Hamina, Finland amid ongoing issues over Muhos tree felling",
+          "publisher": "Datacenter Dynamics",
+          "date": "2026-10",
+          "url": "https://www.datacenterdynamics.com/en/news/google-buys-56-hectares-in-hamina-finland-amid-ongoing-issues-over-muhos-tree-felling/"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "se-lulea-meta",
+      "name": "Meta Luleå Data Center",
+      "nameZh": "Meta 吕勒奥数据中心",
+      "operator": "Meta",
+      "country": "瑞典",
+      "countryCode": "SE",
+      "region": "europe",
+      "city": "吕勒奥（Luleå，Porsön）",
+      "lat": 65.585,
+      "lng": 22.157,
+      "status": "operating",
+      "scale": {
+        "headline": "未披露",
+        "value": null,
+        "unit": null,
+        "note": "Meta 未披露站点 IT 负载（MW）；公开口径为累计投资超 87 亿瑞典克朗，以及 723.8 MW 新增风/太阳能项目（为 Meta 欧洲数据中心整体匹配的绿色电量，非本站负载）"
+      },
+      "area": "约 83,600 m²（约 8.4 万 m²，媒体 2013 年报道口径）",
+      "completion": "2013-06 投入运营",
+      "partners": [],
+      "summary": "Meta 首家美国以外数据中心，2013 年投运，利用吕勒奥水电与自然冷源；官方未披露功耗，累计投资超 87 亿瑞典克朗，100% 可再生电力匹配。",
+      "details": [
+        "位于吕勒奥 Porsön 工业区，2011 年宣布、2013 年 6 月 12 日投入运营，两栋建筑获 LEED Gold/Platinum 认证。",
+        "利用当地水电与寒冷气候自然冷却；官方说明 723.8MW 新增风光项目为 Meta 欧洲数据中心整体匹配的绿色电量，并非本站负载。",
+        "累计投资超 87 亿瑞典克朗，支持 300 余个运营岗位。"
+      ],
+      "sources": [
+        {
+          "title": "Metas datacenter i Luleå (Swedish fact sheet)",
+          "publisher": "Meta",
+          "date": "2025-02",
+          "url": "https://datacenters.atmeta.com/wp-content/uploads/2025/02/Meta_s-Lulea-Data-Center_SV.pdf"
+        },
+        {
+          "title": "Facebook starts first servers outside the US",
+          "publisher": "Associated Press",
+          "date": "2013-06",
+          "url": "https://apnews.com/article/technology-united-states-sweden-f24d6ff87dae48b4963cf426c8a7bd1f"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "ae-abu-dhabi-stargate",
+      "name": "Stargate UAE / UAE–US AI Campus",
+      "nameZh": "阿联酋-美国 AI 园区（Stargate UAE）",
+      "operator": "G42 旗下 Khazna Data Centers（建设）；OpenAI 与 Oracle（运营）",
+      "country": "阿联酋",
+      "countryCode": "AE",
+      "region": "middle-east",
+      "city": "阿布扎比",
+      "lat": 24.4539,
+      "lng": 54.3773,
+      "status": "construction",
+      "scale": {
+        "headline": "5 GW（园区规划）",
+        "value": 5000,
+        "unit": "MW",
+        "note": "UAE–US AI Campus 园区供电/算力容量规划 5 GW；一期 Stargate UAE 1 GW，首期 200 MW 于 2026-12 进入调试，尚未正式投运"
+      },
+      "area": "约 10 平方英里（约 25.9 km²，园区）",
+      "completion": "首期 200 MW 于 2026-12 进入调试，目标 2026 年内上线；一期 1 GW 及园区 5 GW 分期推进",
+      "partners": [
+        "G42 / Khazna Data Centers",
+        "OpenAI",
+        "Oracle",
+        "NVIDIA",
+        "Cisco",
+        "SoftBank"
+      ],
+      "summary": "阿布扎比 25.9 km² 的 UAE–US AI 园区由 G42 承建、OpenAI 与 Oracle 运营；规划 5GW，首期 200MW 于 2026 年 12 月进入调试。",
+      "details": [
+        "园区占地 10 平方英里（约 25.9 km²），2025 年 5 月由 OpenAI、Oracle、G42、NVIDIA、Cisco、SoftBank 等联合宣布，采用 NVIDIA GB300 系统。",
+        "2026 年 12 月 8 日，首期两栋建筑完成并进入 200MW 调试/试运行阶段；美国商务部 2025 年 11 月批准 G42 出口最多相当于 3.5 万颗 NVIDIA GB300 的算力。"
+      ],
+      "sources": [
+        {
+          "title": "Infrastructure, sovereign investment and research capabilities advancing Abu Dhabi's position as an emerging global AI hub",
+          "publisher": "Abu Dhabi Media Office",
+          "date": "2026-12",
+          "url": "https://www.mediaoffice.abudhabi/en/abu-dhabi-emerging-global-ai-hub/infrastructure-sovereign-investment-and-research-capabilities-advancing-abu-dhabis-position-as-an-emerging-global-ai-hub/"
+        },
+        {
+          "title": "UAE-US AI Campus: Construction of first 200MW completed, commissioning phase begins",
+          "publisher": "Khaleej Times",
+          "date": "2026-12",
+          "url": "https://www.khaleejtimes.com/uae/uae-us-ai-campus-construction-of-first-200mw-completed-commissioning-phase-begins"
+        },
+        {
+          "title": "Introducing Stargate UAE",
+          "publisher": "OpenAI",
+          "date": "2025-05",
+          "url": "https://openai.com/index/introducing-stargate-uae/"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "sa-riyadh-humain",
+      "name": "HUMAIN Al-Saad AI Data Center",
+      "nameZh": "HUMAIN 利雅得 Al-Saad AI 数据中心",
+      "operator": "HUMAIN（沙特公共投资基金 PIF 全资）",
+      "country": "沙特阿拉伯",
+      "countryCode": "SA",
+      "region": "middle-east",
+      "city": "利雅得（Al-Saad 区）",
+      "lat": 24.7136,
+      "lng": 46.6753,
+      "status": "planned",
+      "scale": {
+        "headline": "100 MW",
+        "value": 100,
+        "unit": "MW",
+        "note": "规划 AI 数据中心容量口径，分两个 50 MW 阶段，可选扩建至 200 MW；EPC 招标中，尚未开工"
+      },
+      "area": "约 350,200 m²（约 0.35 km²，园区用地）",
+      "completion": "计划 2027-01 开工，一期 2028-10 投运，2029 年初满容量",
+      "partners": [],
+      "summary": "沙特 PIF 旗下 HUMAIN 在利雅得 Al-Saad 规划 100MW AI 数据中心，分两期各 50MW，EPC 招标中，预计 2027 年 1 月开工。",
+      "details": [
+        "2026 年 9 月 HUMAIN 发布 100MW 数据中心 EPC 招标，11 月 8 日截止；预计 2027 年 1 月开工、2028 年 10 月一期投运、2029 年初满容量。",
+        "项目占地 350,200 m²，规划两期各 50MW，可选扩建至 200MW，估算 EPC 合同约 10 亿美元。",
+        "HUMAIN 2025 年 8 月已宣布在利雅得与达曼各建 100MW 园区，但截至 2026 年 9 月尚无投运确认；2026 年 12 月公司称首批园区将于 2027 年一季度推出，全国 7 个园区在开发中。"
+      ],
+      "sources": [
+        {
+          "title": "Humain tenders 100MW Riyadh AI data centre",
+          "publisher": "MEED",
+          "date": "2026-10",
+          "url": "https://www.meed.com/humain-tenders-100mw-riyadh-ai-data-centre"
+        },
+        {
+          "title": "Humain tenders Riyadh data centre",
+          "publisher": "Utilities Middle East",
+          "date": "2026-10",
+          "url": "https://www.utilities-me.com/news/humain-tenders-riyadh-data-centre"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "il-beit-shemesh-mega-nebius",
+      "name": "Nebius / Mega DC Israel AI Data Center Cluster",
+      "nameZh": "Nebius 以色列 AI 数据中心集群（拜特谢梅什/马斯米亚）",
+      "operator": "Mega DC（Mega Or 子公司）建设，Nebius 承租运营",
+      "country": "以色列",
+      "countryCode": "IL",
+      "region": "middle-east",
+      "city": "拜特谢梅什（Beit Shemesh）",
+      "lat": 31.7514,
+      "lng": 34.9886,
+      "status": "construction",
+      "scale": {
+        "headline": "80 MW",
+        "value": 80,
+        "unit": "MW",
+        "note": "Nebius 承租容量口径：马斯米亚 22 MW + 拜特谢梅什 58 MW（拜特谢梅什变电站规划可扩至 220 MW），建设中"
+      },
+      "area": "未披露",
+      "completion": "马斯米亚 2026 年三季度交付；拜特谢梅什自 2026 年三季度起分期交付至 2027 年一季度",
+      "partners": [
+        "Mega Or / Mega DC",
+        "Nebius"
+      ],
+      "summary": "Nebius 与 Mega DC 签订 80MW 租约，在马斯米亚与拜特谢梅什两站建设 AI 数据中心，总投资约 8.8 亿美元，2026 年三季度起分期交付。",
+      "details": [
+        "两处站点分别位于马斯米亚（22MW）与拜特谢梅什（58MW），总投资约 8.8 亿美元，由 Mega Or 子公司 Mega DC 建设。",
+        "拜特谢梅什正在建设 220MW 变电站，远期可支撑扩容；马斯米亚预计 2026 年三季度交付，拜特谢梅什分期交付至 2027 年一季度。",
+        "以色列另有 Mega DC Hadera（340MW）、Anan Beit Shemesh（220MW）等在推进项目；2026 年底报道 NVIDIA 计划未来四年向以色列四家数据中心租赁公司供应约 20 万颗 GPU/CPU。"
+      ],
+      "sources": [
+        {
+          "title": "Nebius signs 80MW data center lease with Mega Or in Israel",
+          "publisher": "Datacenter Dynamics",
+          "date": "2026-01",
+          "url": "https://www.datacenterdynamics.com/en/news/nebius-signs-80mw-data-center-lease-with-mega-or-in-israel/"
+        },
+        {
+          "title": "Mega Or to provide data center services to Nebius",
+          "publisher": "Globes",
+          "date": "2026-01",
+          "url": "https://en.globes.co.il/en/article-mega-or-to-provide-data-center-services-to-nebius-1001531296"
+        },
+        {
+          "title": "Rechenzentren in Israel",
+          "publisher": "GTAI（德国联邦外贸与投资署）",
+          "date": "2026-06",
+          "url": "https://www.gtai.de/de/trade/israel/branchen/rechenzentren-1763190"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "za-cape-town-teraco-ct2",
+      "name": "Teraco CT2 Hyperconnected Data Centre (Brackenfell)",
+      "nameZh": "Teraco CT2 数据中心（开普敦 Brackenfell）",
+      "operator": "Teraco – A Digital Realty Company",
+      "country": "南非",
+      "countryCode": "ZA",
+      "region": "africa",
+      "city": "开普敦（Brackenfell）",
+      "lat": -33.9074,
+      "lng": 18.6794,
+      "status": "operating",
+      "scale": {
+        "headline": "50 MW",
+        "value": 50,
+        "unit": "MW",
+        "note": "CT2 全部关键 IT 负载（critical IT load）口径，扩建后达 50 MW（新增约 32 MW、8 个数据厅）"
+      },
+      "area": "未披露（CT2 扩建新增 8 个数据厅、3 层）",
+      "completion": "CT2 扩建 2025-11 完成",
+      "partners": [
+        "Digital Realty（母公司）"
+      ],
+      "summary": "Teraco 在开普敦 Brackenfell 的 CT2 于 2025 年 11 月完成扩建，关键 IT 负载达 50MW，新增 8 个数据厅并支持液冷，服务云与 AI 负荷。",
+      "details": [
+        "CT2 位于开普敦北部 Brackenfell（Brackengate 2，57 Tiber Road），是 Teraco 开普敦园区的延伸。",
+        "2025 年 11 月完成扩建，新增 8 个数据厅共约 32MW，使 CT2 总关键 IT 负载达 50MW，支持液-液冷却以承载高密度 AI 训练与推理。"
+      ],
+      "sources": [
+        {
+          "title": "Teraco completes CT2 data centre expansion, increasing Cape Town's hyperscale capacity to 50MW",
+          "publisher": "Teraco",
+          "date": "2025-11",
+          "url": "https://www.teraco.co.za/news/teraco-completes-ct2-data-centre-expansion/"
+        },
+        {
+          "title": "Cape Town Data Centre Locations (CT2 Brackenfell address and GPS)",
+          "publisher": "Teraco",
+          "date": "未标注",
+          "url": "https://www.teraco.co.za/data-centre-locations/cape-town/"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    },
+    {
+      "id": "ng-lagos-kasi-cloud",
+      "name": "Kasi Cloud LOS1 Data Center Campus",
+      "nameZh": "Kasi Cloud 拉各斯 LOS1 数据中心园区",
+      "operator": "Kasi Cloud Datacenters",
+      "country": "尼日利亚",
+      "countryCode": "NG",
+      "region": "africa",
+      "city": "拉各斯（Lekki，Maiyegun）",
+      "lat": 6.435,
+      "lng": 3.47,
+      "status": "construction",
+      "scale": {
+        "headline": "100 MW（园区规划）",
+        "value": 100,
+        "unit": "MW",
+        "note": "园区全面建成后的 IT 负载规划约 100 MW；首个数据厅约 5.2–5.4 MW；2026-05 竣工并进入运营准备，首批客户计划 2027-01 接入，截至 2026-12 尚未商业运营"
+      },
+      "area": "约 4 公顷（约 0.04 km²，园区）",
+      "completion": "2026-05 竣工并进入运营准备（commissioning）；首批客户计划 2027-01 接入",
+      "partners": [
+        "尼日利亚主权投资局（NSIA）"
+      ],
+      "summary": "Kasi Cloud 在拉各斯 Lekki 占地 4 公顷的园区，规划约 100MW，毗邻 6 个海缆登陆站；2026 年 5 月竣工，首批客户预计 2027 年 1 月接入。",
+      "details": [
+        "园区位于拉各斯 Lekki 的 Maiyegun，2022 年开工，毗邻 Equiano、2Africa 等 6 个海底光缆登陆站。",
+        "2026 年 5 月 NSIA 宣布 LOS1 竣工并进入运营准备，被称为西非首个超大规模就绪、支持 AI 且运营商中立的数据中心平台。",
+        "总投资约 2.5 亿美元，为 AI 负载重新设计高密度方案；首个数据厅约 5.2–5.4MW，首批客户计划 2027 年 1 月接入。"
+      ],
+      "sources": [
+        {
+          "title": "Kasi Cloud Datacenters Commissions West Africa's First Hyperscale-Ready, AI-Capable Data Centre Campus in Lagos",
+          "publisher": "Nigeria Sovereign Investment Authority (NSIA)",
+          "date": "2026-05",
+          "url": "https://nsia.com.ng/kasi-cloud-datacenters-commissions-west-africas-first-hyperscaleready-ai-capable-data-centre-campus-in-lagos/"
+        },
+        {
+          "title": "Kasi Cloud Datacenters completes hyperscale AI data centre in Lagos",
+          "publisher": "Developing Telecoms",
+          "date": "2026-05",
+          "url": "https://developingtelecom.com/telecom-technology/data-centres-networks/20281-kasi-cloud-datacenters-completes-hyperscale-ai-data-centre-in-lagos.html"
+        },
+        {
+          "title": "Firm redesigns $250m data centre for AI computing",
+          "publisher": "Punch",
+          "date": "2026-12",
+          "url": "https://punchng.com/firm-redesigns-250m-data-centre-for-ai-computing/"
+        }
+      ],
+      "verifiedAt": "2026-12-30"
+    }
+  ]
+}
